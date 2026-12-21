@@ -1,0 +1,301 @@
+<style id="shd-video-portfolio-styles">
+#shd-home .shd-video-library{position:relative;overflow:hidden;padding:clamp(16px,2.4vw,28px);border:1px solid rgba(237,189,104,.34);border-radius:24px;background:linear-gradient(145deg,rgba(13,25,39,.98),rgba(22,35,49,.97) 55%,rgba(33,28,31,.98));box-shadow:0 20px 55px rgba(0,0,0,.2)}
+#shd-home .shd-video-library:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.16;background-image:repeating-linear-gradient(0deg,transparent 0 34px,rgba(255,255,255,.07) 35px,transparent 36px),linear-gradient(115deg,rgba(180,46,48,.26),transparent 36%,rgba(32,112,164,.18));}
+#shd-home .shd-video-library>*{position:relative;z-index:1}
+#shd-home .shd-video-library-topline{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:17px;color:#b8c5d2;font-size:10px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+#shd-home .shd-video-library-label{display:flex;align-items:center;gap:9px;color:#f0c77e}
+#shd-home .shd-video-library-label i{width:8px;height:8px;border-radius:50%;background:#df4249;box-shadow:0 0 0 4px rgba(223,66,73,.14),0 0 14px rgba(223,66,73,.65)}
+#shd-home .shd-video-library-hint{letter-spacing:.04em;text-transform:none;font-weight:600;color:#9eafbf}
+#shd-home .shd-video-tabs{display:flex;gap:8px;padding:6px;border:1px solid rgba(255,255,255,.1);border-radius:15px;background:rgba(0,0,0,.22);margin-bottom:20px}
+#shd-home .shd-video-tab{display:flex;align-items:center;justify-content:center;gap:10px;flex:1;min-width:0;padding:13px 15px;border:1px solid transparent;border-radius:11px;background:transparent;color:#c5d1dc;font:inherit;font-size:13px;font-weight:800;cursor:pointer;transition:background .2s,border-color .2s,color .2s,transform .2s}
+#shd-home .shd-video-tab:hover{color:#fff;background:rgba(255,255,255,.07)}
+#shd-home .shd-video-tab.is-active{color:#fff;border-color:rgba(237,189,104,.44);background:linear-gradient(100deg,rgba(158,43,47,.65),rgba(27,65,91,.76));box-shadow:0 5px 18px rgba(0,0,0,.16)}
+#shd-home .shd-video-tab-icon{display:grid;place-items:center;width:27px;height:27px;border-radius:8px;background:rgba(255,255,255,.1);color:#f3c779;font-size:14px}
+#shd-home .shd-video-tab em{font-style:normal;font-size:10px;color:#f4d18c;background:rgba(237,189,104,.13);padding:4px 7px;border-radius:20px}
+#shd-home .shd-video-panel[hidden]{display:none!important}
+#shd-home .shd-video-panel-head{display:flex;justify-content:space-between;align-items:end;gap:14px;margin:2px 0 15px}
+#shd-home .shd-video-panel-head h3{margin:0;color:#fff;font-size:clamp(19px,2.4vw,25px);font-weight:850;letter-spacing:-.02em}
+#shd-home .shd-video-panel-head p{margin:5px 0 0;color:#afbfce;font-size:12px;line-height:1.55}
+#shd-home .shd-video-count{flex:0 0 auto;color:#eac47d;border:1px solid rgba(237,189,104,.32);background:rgba(237,189,104,.09);padding:7px 10px;border-radius:30px;font-size:10px;font-weight:800}
+#shd-home .shd-video-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+#shd-home .shd-video-card{appearance:none;display:flex;flex-direction:column;min-width:0;padding:0;overflow:hidden;text-align:left;border:1px solid rgba(255,255,255,.13);border-radius:14px;background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(0,0,0,.15));color:#fff;cursor:pointer;box-shadow:0 8px 18px rgba(0,0,0,.13);transition:transform .22s,border-color .22s,box-shadow .22s}
+#shd-home .shd-video-card:hover{transform:translateY(-4px);border-color:rgba(237,189,104,.7);box-shadow:0 14px 28px rgba(0,0,0,.28)}
+#shd-home .shd-video-card:focus-visible{outline:3px solid #f0c77e;outline-offset:3px}
+#shd-home .shd-video-card[hidden],#shd-home .shd-video-more[hidden]{display:none!important}
+#shd-home .shd-video-thumb{position:relative;display:block;width:100%;aspect-ratio:16/9;overflow:hidden;background:#182330}
+#shd-home .shd-video-thumb img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .45s;}
+#shd-home .shd-video-card:hover .shd-video-thumb img{transform:scale(1.055)}
+#shd-home .shd-video-thumb:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(180deg,transparent,rgba(0,0,0,.6));pointer-events:none}
+#shd-home .shd-video-play{position:absolute;z-index:2;left:50%;top:50%;transform:translate(-50%,-50%);width:45px;height:45px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.74);border-radius:50%;background:rgba(10,20,31,.78);box-shadow:0 5px 18px rgba(0,0,0,.35);transition:transform .2s,background .2s}
+#shd-home .shd-video-play svg{width:17px;height:17px;fill:#fff;margin-left:2px}
+#shd-home .shd-video-card:hover .shd-video-play{transform:translate(-50%,-50%) scale(1.09);background:linear-gradient(135deg,#bd3038,#215b85)}
+#shd-home .shd-video-card-body{display:flex;flex-direction:column;gap:5px;padding:11px 12px 13px;min-height:67px}
+#shd-home .shd-video-card-title{color:#fff;font-size:12px;font-weight:800;line-height:1.38}
+#shd-home .shd-video-card-desc{color:#b6c3d0;font-size:10px;line-height:1.4}
+#shd-home .shd-video-more{display:flex;align-items:center;justify-content:center;gap:10px;margin:18px auto 0;padding:11px 19px;border:1px solid rgba(237,189,104,.4);border-radius:30px;background:rgba(255,255,255,.06);color:#f1cf8e;font:inherit;font-size:12px;font-weight:800;cursor:pointer;transition:.2s}
+#shd-home .shd-video-more:hover{background:rgba(237,189,104,.14);border-color:#e8bc6f}
+#shd-home .shd-video-more span{font-size:17px;line-height:1}
+#shd-home .shd-video-library-footer{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:22px;padding-top:16px;border-top:1px solid rgba(255,255,255,.11);color:#9eafbf;font-size:10px;letter-spacing:.04em}
+#shd-home .shd-video-library-footer a{color:#f0c77e!important;text-decoration:none;font-weight:800;white-space:nowrap}
+#shd-home .shd-video-footer-wave{display:flex;align-items:center;gap:3px;height:16px}
+#shd-home .shd-video-footer-wave i{display:block;width:3px;border-radius:3px;background:linear-gradient(#e9bd70,#d5484a);height:35%}
+#shd-home .shd-video-footer-wave i:nth-child(2n){height:70%}#shd-home .shd-video-footer-wave i:nth-child(3n){height:100%}#shd-home .shd-video-footer-wave i:nth-child(4n){height:48%}
+#shd-home .shd-video-modal{display:none;position:fixed;inset:0;z-index:999999;align-items:center;justify-content:center;padding:clamp(10px,3vw,30px)}
+#shd-home .shd-video-modal.is-open{display:flex}
+#shd-home .shd-video-modal-backdrop{position:absolute;inset:0;background:rgba(1,7,14,.88);backdrop-filter:blur(8px)}
+#shd-home .shd-video-modal-dialog{position:relative;z-index:1;width:min(1040px,100%);max-height:94vh;overflow:auto;border:1px solid rgba(237,189,104,.42);border-radius:18px;background:linear-gradient(145deg,#17283a,#0c1521 76%,#211b20);box-shadow:0 28px 90px rgba(0,0,0,.55)}
+#shd-home .shd-video-modal-head{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:16px 19px;border-bottom:1px solid rgba(255,255,255,.1)}
+#shd-home .shd-video-modal-kicker{display:block;margin-bottom:4px;color:#e6bb72;font-size:9px;font-weight:900;letter-spacing:.17em}
+#shd-home .shd-video-modal-head h3{margin:0;color:#fff;font-size:16px;line-height:1.35}
+#shd-home .shd-video-modal-close{flex:0 0 38px;width:38px;height:38px;border:1px solid rgba(255,255,255,.18);border-radius:50%;background:rgba(255,255,255,.07);color:#fff;font-size:27px;line-height:1;cursor:pointer}
+#shd-home .shd-video-modal-close:hover{background:rgba(190,48,55,.8)}
+#shd-home .shd-video-player-wrap{position:relative;width:100%;aspect-ratio:16/9;background:#000}
+#shd-home .shd-video-player-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+#shd-home .shd-video-modal-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 18px;color:#aebdca;font-size:10px;line-height:1.4}
+#shd-home .shd-video-modal-foot a{color:#f0c77e!important;font-weight:800;text-decoration:none;white-space:nowrap}
+#shd-home .shd-video-modal-foot a:hover{text-decoration:underline}
+#shd-home[data-theme="light"] .shd-video-library{background:linear-gradient(145deg,#17283a,#243c50 58%,#382c2d);border-color:rgba(143,92,18,.32);box-shadow:0 18px 42px rgba(24,43,60,.16)}
+#shd-home[data-theme="light"] .shd-video-library-topline{color:#d1dce5}
+#shd-home[data-theme="light"] .shd-video-tab{color:#cbd6e0}
+#shd-home[data-theme="light"] .shd-video-tab.is-active{color:#fff}
+#shd-home[data-theme="light"] .shd-video-panel-head h3{color:#fff}
+#shd-home[data-theme="light"] .shd-video-panel-head p{color:#d1dbe4}
+#shd-home[data-theme="light"] .shd-video-card{background:linear-gradient(180deg,#23384a,#152637);border-color:rgba(23,45,65,.2)}
+#shd-home[data-theme="light"] .shd-video-card-title{color:#fff}
+#shd-home[data-theme="light"] .shd-video-card-desc{color:#c5d1dc}
+#shd-home[data-theme="light"] .shd-video-more{background:#fff;color:#784f12;border-color:rgba(143,92,18,.35)}
+#shd-home[data-theme="light"] .shd-video-library-footer{border-color:rgba(255,255,255,.15);color:#d1dbe4}
+@media(max-width:980px){#shd-home .shd-video-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){#shd-home .shd-video-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}#shd-home .shd-video-library{padding:14px;border-radius:18px}#shd-home .shd-video-tabs{gap:5px;padding:4px}#shd-home .shd-video-tab{padding:11px 7px;gap:6px;font-size:11px}#shd-home .shd-video-tab em{font-size:9px;padding:3px 6px}#shd-home .shd-video-tab-icon{width:23px;height:23px}#shd-home .shd-video-card-body{padding:9px 9px 10px;min-height:62px}#shd-home .shd-video-card-title{font-size:11px}#shd-home .shd-video-card-desc{font-size:9px}#shd-home .shd-video-play{width:38px;height:38px}#shd-home .shd-video-library-footer{flex-wrap:wrap;font-size:9px}#shd-home .shd-video-modal-foot{align-items:flex-start;flex-direction:column}}
+@media(max-width:390px){#shd-home .shd-video-library-topline{font-size:8px}#shd-home .shd-video-library-hint{font-size:9px}#shd-home .shd-video-panel-head{align-items:flex-start}#shd-home .shd-video-count{font-size:9px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){#shd-home .shd-video-card,#shd-home .shd-video-thumb img,#shd-home .shd-video-play{transition:none}}
+
+/* Floating video library over the page's city panorama. The panel remains
+   readable while the city image is visible around it, like a suspended studio screen. */
+#shd-home .shd-home-portfolio-section{
+  position:relative!important;
+  isolation:isolate!important;
+  overflow:visible!important;
+  padding-top:clamp(64px,8vw,104px)!important;
+  padding-bottom:clamp(68px,8vw,108px)!important;
+  background-color:#101a27!important;
+  background-image:
+    linear-gradient(180deg,rgba(5,12,21,.48),rgba(5,12,21,.60)),
+    var(--shd-city-bg)!important;
+  background-position:center,center 52%!important;
+  background-repeat:no-repeat!important;
+  background-size:cover!important;
+  background-attachment:fixed!important;
+}
+#shd-home .shd-home-portfolio-section:before{
+  content:""!important;
+  position:absolute!important;
+  inset:0!important;
+  z-index:-1!important;
+  pointer-events:none!important;
+  opacity:1!important;
+  background:linear-gradient(90deg,rgba(4,10,18,.28),rgba(5,12,20,.12) 48%,rgba(4,10,18,.30))!important;
+}
+#shd-home .shd-home-portfolio-section>.shd-home-wrap{
+  position:relative!important;
+  z-index:1!important;
+}
+#shd-home .shd-video-library{
+  width:100%!important;
+  margin:clamp(18px,3vw,34px) auto 0!important;
+  transform:translateY(-7px)!important;
+  border:1px solid rgba(237,189,104,.48)!important;
+  border-radius:25px!important;
+  background:linear-gradient(145deg,rgba(11,22,35,.94),rgba(18,34,49,.92) 55%,rgba(31,27,31,.94))!important;
+  box-shadow:0 34px 78px rgba(0,0,0,.42),0 10px 24px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.11)!important;
+  -webkit-backdrop-filter:blur(14px) saturate(1.12)!important;
+  backdrop-filter:blur(14px) saturate(1.12)!important;
+}
+#shd-home .shd-video-library:after{
+  content:"";
+  position:absolute;
+  top:0;left:8%;right:8%;height:2px;
+  background:linear-gradient(90deg,transparent,#df5150 24%,#edbd68 50%,#4c9bd0 76%,transparent);
+  opacity:.88;pointer-events:none;
+}
+#shd-home[data-theme="light"] .shd-home-portfolio-section{
+  background-color:#dbe5ed!important;
+  background-image:
+    linear-gradient(180deg,rgba(234,242,248,.26),rgba(228,237,245,.42)),
+    var(--shd-city-bg-day)!important;
+  background-position:center,center 52%!important;
+  background-repeat:no-repeat!important;
+  background-size:cover!important;
+  background-attachment:fixed!important;
+}
+#shd-home[data-theme="light"] .shd-home-portfolio-section:before{
+  background:linear-gradient(90deg,rgba(255,255,255,.18),rgba(255,255,255,.02) 50%,rgba(255,255,255,.22))!important;
+}
+#shd-home[data-theme="light"] .shd-video-library{
+  background:linear-gradient(145deg,rgba(17,39,58,.96),rgba(31,57,76,.94) 56%,rgba(55,43,43,.95))!important;
+  border-color:rgba(237,189,104,.58)!important;
+  box-shadow:0 36px 82px rgba(19,43,63,.34),0 12px 26px rgba(19,43,63,.22),inset 0 1px 0 rgba(255,255,255,.13)!important;
+}
+@media(max-width:760px){
+  #shd-home .shd-home-portfolio-section{background-attachment:scroll!important;padding-top:54px!important;padding-bottom:58px!important}
+  #shd-home[data-theme="light"] .shd-home-portfolio-section{background-attachment:scroll!important}
+  #shd-home .shd-video-library{transform:none!important;margin-top:18px!important}
+}
+</style> <script id="shd-video-portfolio-script">
+(function(){
+  'use strict';
+  const voiceWorks = [{"title":"Промо к сезону Вселенной Чикаго","descr":"","video":"https://vkvideo.ru/video-21911014_456240607","img":"https://static.tildacdn.com/tild3033-3431-4066-b266-343436666264/_23.jpg"},{"title":"Реклама для ресторана комика Сергея Орлова","descr":"","video":"https://vk.com/clip-21911014_456241225","img":"https://static.tildacdn.com/tild3366-3462-4431-b464-623936633230/2.webp"},{"title":"Анатомия Доктора Dre","descr":"Скетч с известными рэпперами","video":"https://vkvideo.ru/video-21911014_456240998","img":"https://static.tildacdn.com/tild3535-6437-4631-b061-666361633735/photo_2024-03-21_13-.jpg"},{"title":"Обронил деньги на улице. Пранк","descr":"Перевод и озвучка американского блогера","video":"https://vkvideo.ru/video-21911014_456240911","img":"https://static.tildacdn.com/tild3937-6132-4662-b565-316366373337/photo_2023-11-29_16-.jpg"},{"title":"Промо к сезону Вселенной Чикаго","descr":"","video":"https://vkvideo.ru/video-21911014_456240920","img":"https://static.tildacdn.com/tild3539-3836-4938-b434-326263643132/photo_2024-02-18_01-.jpg"},{"title":"Сериал Wayne. Отрывок","descr":"","video":"https://vkvideo.ru/video-21911014_456239662","img":"https://static.tildacdn.com/tild3165-6138-4663-a630-383565633564/photo.jpg"},{"title":"Греческий фильм \"Стелиос\"","descr":"Озвучка промо к фильму","video":"https://vkvideo.ru/video-21911014_456241183","img":"https://static.tildacdn.com/tild3339-3132-4130-a162-333838613232/photo.jpg"},{"title":"Озвучка сериала \"Человек против пчелы\"","descr":"","video":"https://vkvideo.ru/video-21911014_456240932","img":"https://static.tildacdn.com/tild6264-6337-4733-a561-396265373734/photo.webp"},{"title":"\"Вкус любви\" Греция","descr":"Трейлер к фильму","video":"https://vkvideo.ru/video-21911014_456240603","img":"https://static.tildacdn.com/tild3732-3763-4164-a662-663132633762/_2.webp"},{"title":"Люби так будто завтра никогда не наступит","descr":"Греческий сериал","video":"https://vkvideo.ru/video-21911014_456240601","img":"https://static.tildacdn.com/tild6463-3663-4565-b139-326636393035/photo.webp"},{"title":"Подруги навсегда","descr":"Греческий фильм","video":"https://vkvideo.ru/video-21911014_456240596","img":"https://static.tildacdn.com/tild3833-6436-4633-a534-633136343866/photo.jpg"},{"title":"Южный Чикаго","descr":"Озвученный сериал","video":"https://vkvideo.ru/video-21911014_456240214","img":"https://static.tildacdn.com/tild3266-6130-4464-b562-346630663135/photo.webp"},{"title":"Южный Чикаго","descr":"Озвученный сериал","video":"https://vkvideo.ru/video-21911014_456240322","img":"https://static.tildacdn.com/tild6165-3332-4063-b564-373632323537/_2.webp"},{"title":"Провал \\ La brea","descr":"Озвученный сериал","video":"https://vkvideo.ru/video-21911014_456240585","img":"https://static.tildacdn.com/tild3632-6631-4132-b562-373161663266/photo.webp"},{"title":"Провал \\ La brea","descr":"Трейлер к сериалу","video":"https://vkvideo.ru/video-21911014_456240359","img":"https://static.tildacdn.com/tild6136-3431-4235-b037-363531366136/_2.jpg"},{"title":"Киса, но не кошка","descr":"Мультсериал","video":"https://vkvideo.ru/video-21911014_456239588","img":"https://static.tildacdn.com/tild6431-3833-4263-b032-326539383339/photo.jpg"},{"title":"Страна пожаров. Трейлер","descr":"Озвученный сериал","video":"https://vkvideo.ru/video-21911014_456240559","img":"https://static.tildacdn.com/tild6235-3437-4266-a331-326334626338/_.jpg"},{"title":"Человек против пчелы","descr":"Трейлер к сериалу","video":"https://vkvideo.ru/video-21911014_456240561","img":"https://static.tildacdn.com/tild6161-6333-4333-a166-623563656330/photo.jpg"},{"title":"Бёрни Мак шоу","descr":"Озвученный сериал","video":"https://kinescope.io/pTK3fG39JtRis5tYrx9EsR/plJvCQ3q","img":"https://static.tildacdn.com/tild3030-3132-4536-b762-323439316139/_3.webp"},{"title":"Влог Биг Фута","descr":"Озвучка коротких роликов","video":"https://vk.com/clip-21911014_456241190","img":"https://static.tildacdn.com/tild6231-3639-4064-a434-366636376434/photo.webp"},{"title":"Полиция Чикаго","descr":"Сериал","video":"https://vk.com/video-21911014_456241167","img":"https://static.tildacdn.com/tild6230-6536-4038-a136-366365346261/i.webp"},{"title":"Пожарные Чикаго","descr":"Сериал","video":"https://vk.com/video-21911014_456241177","img":"https://static.tildacdn.com/tild3932-6631-4032-b364-633530343730/c70akqrir4ssllu13el0.webp"},{"title":"Медики Чикаго","descr":"Сериал","video":"https://vk.com/video-21911014_456240745","img":"https://static.tildacdn.com/tild6561-3830-4531-b636-656537306335/AAAABUwSAFduVe2A9_Xt.webp"},{"title":"Братья Вайанс","descr":"Сериал","video":"https://vk.com/video-21911014_456241317","img":"https://static.tildacdn.com/tild3234-3731-4635-b736-373761396464/35__2.webp"}];
+  const rapWorks = [{"title":"Cypress Hill на русском","descr":"Переведено, уложено в рифму и озвучено","video":"https://vkvideo.ru/video775321_456239680","img":"https://static.tildacdn.com/tild3338-6666-4536-b462-383632346638/photo.jpg"},{"title":"Rick Ross на русском","descr":"","video":"https://vkvideo.ru/video775321_456239681","img":"https://static.tildacdn.com/tild3739-3661-4830-b865-613165336165/_.jpg"},{"title":"Dr. Dre на русском","descr":"","video":"https://vkvideo.ru/video775321_456239686","img":"https://static.tildacdn.com/tild3761-3761-4736-b961-633564346436/dre_2.webp"},{"title":"The KLF на русском","descr":"","video":"https://vkvideo.ru/video775321_456239689","img":"https://static.tildacdn.com/tild3335-3963-4839-b236-343461316438/photo.webp"},{"title":"Греческий рэп на русском","descr":"","video":"https://vkvideo.ru/video775321_456239699","img":"https://static.tildacdn.com/tild3432-3334-4933-b266-366463653264/photo.jpg"},{"title":"Frensh Montana на русском","descr":"Million diamonds freestyle на русском","video":"https://vkvideo.ru/video775321_456239691","img":"https://static.tildacdn.com/tild6364-3131-4937-a336-333130343631/photo.jpg"},{"title":"Everybody dance на русском","descr":"","video":"https://vkvideo.ru/video775321_456239693","img":"https://static.tildacdn.com/tild3834-3036-4638-a262-613061336230/photo.webp"},{"title":"Tag Team на русском","descr":"","video":"https://vkvideo.ru/video775321_456239695","img":"https://static.tildacdn.com/tild6239-6361-4536-b734-636633393734/photo.jpg"},{"title":"Греческий рэп на русском","descr":"","video":"https://vkvideo.ru/video775321_456239698","img":"https://static.tildacdn.com/tild6664-3161-4365-b438-636337333136/photo.webp"},{"title":"Шадинский - Не звони мне","descr":"","video":"https://vkvideo.ru/video775321_456239730","img":"https://static.tildacdn.com/tild3061-3766-4433-a131-363562383763/_.webp"},{"title":"Греческий рэп на русском","descr":"","video":"https://vkvideo.ru/video775321_456239701","img":"https://static.tildacdn.com/tild3635-6334-4435-a539-373965633839/photo.webp"},{"title":"Шадинский - Твой день","descr":"Уложил в рифму и зачитал","video":"https://vkvideo.ru/video775321_456239703","img":"https://static.tildacdn.com/tild6562-6438-4032-b538-643734383733/photo.jpg"},{"title":"Шадинский - Близко не принимай","descr":"Уложил в рифму и зачитал","video":"https://vkvideo.ru/video775321_456239714","img":"https://static.tildacdn.com/tild3262-3638-4663-b432-383234636132/photo.jpg"},{"title":"Фонк на русском","descr":"","video":"https://vkvideo.ru/video775321_456239729","img":"https://static.tildacdn.com/tild3538-6333-4661-a265-353766336439/photo.jpg"},{"title":"Rick Ross на русском","descr":"Шадинский - Будь сильным","video":"https://vkvideo.ru/video775321_456239742","img":"https://static.tildacdn.com/tild3430-6562-4537-a333-323338343565/photo.webp"},{"title":"Doechii на русском","descr":"Denial is a river","video":"https://vkvideo.ru/video775321_456239749","img":"https://static.tildacdn.com/tild6439-3965-4066-b031-306632653735/photo.webp"},{"title":"Freestyle на русском","descr":"","video":"https://vkvideo.ru/video775321_456239746","img":"https://static.tildacdn.com/tild3466-6565-4664-b139-333933663134/photo.webp"}];
+  const root = document.getElementById('shd-home');
+  if (!root || root.dataset.videoPortfolioReady === 'yes') return;
+  root.dataset.videoPortfolioReady = 'yes';
+
+  const voiceGrid = document.getElementById('shd-voice-grid');
+  const rapGrid = document.getElementById('shd-rap-grid');
+  const modal = document.getElementById('shd-video-modal');
+  // Tilda blocks and animated page wrappers can create stacking contexts that sit
+  // above the iframe. Move the modal to <body> so the provider's controls receive clicks.
+  if (modal && modal.parentElement !== document.body) {
+    modal.classList.add('shd-video-modal-portal');
+    document.body.appendChild(modal);
+    if (!document.getElementById('shd-video-modal-portal-css')) {
+      const portalStyle = document.createElement('style');
+      portalStyle.id = 'shd-video-modal-portal-css';
+      portalStyle.textContent = `
+        .shd-video-modal-portal{display:none!important;position:fixed!important;inset:0!important;z-index:2147483000!important;align-items:center!important;justify-content:center!important;padding:clamp(10px,3vw,30px)!important;pointer-events:auto!important}
+        .shd-video-modal-portal.is-open{display:flex!important}
+        .shd-video-modal-portal .shd-video-modal-backdrop{position:absolute!important;inset:0!important;z-index:0!important;pointer-events:auto!important;background:rgba(1,7,14,.9)!important;backdrop-filter:blur(8px)!important}
+        .shd-video-modal-portal .shd-video-modal-dialog{position:relative!important;z-index:1!important;pointer-events:auto!important;width:min(1040px,100%)!important;max-height:94vh!important;overflow:auto!important;border:1px solid rgba(237,189,104,.42)!important;border-radius:18px!important;background:linear-gradient(145deg,#17283a,#0c1521 76%,#211b20)!important;box-shadow:0 28px 90px rgba(0,0,0,.55)!important}
+        .shd-video-modal-portal .shd-video-modal-head{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:15px!important;padding:16px 19px!important;border-bottom:1px solid rgba(255,255,255,.1)!important}
+        .shd-video-modal-portal .shd-video-modal-kicker{display:block!important;margin-bottom:4px!important;color:#e6bb72!important;font-size:9px!important;font-weight:900!important;letter-spacing:.17em!important}
+        .shd-video-modal-portal .shd-video-modal-head h3{margin:0!important;color:#fff!important;font-size:16px!important;line-height:1.35!important}
+        .shd-video-modal-portal .shd-video-modal-close{flex:0 0 38px!important;width:38px!important;height:38px!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:50%!important;background:rgba(255,255,255,.07)!important;color:#fff!important;font-size:27px!important;line-height:1!important;cursor:pointer!important;pointer-events:auto!important}
+        .shd-video-modal-portal .shd-video-player-wrap{position:relative!important;width:100%!important;aspect-ratio:16/9!important;background:#000!important;pointer-events:auto!important;isolation:isolate!important}
+        .shd-video-modal-portal .shd-video-player-wrap iframe{position:absolute!important;inset:0!important;display:block!important;width:100%!important;height:100%!important;border:0!important;z-index:2!important;pointer-events:auto!important}
+        .shd-video-modal-portal .shd-video-modal-foot{display:flex!important;justify-content:space-between!important;align-items:center!important;gap:12px!important;padding:12px 18px!important;color:#aebdca!important;font-size:10px!important;line-height:1.4!important}
+        .shd-video-modal-portal .shd-video-modal-foot a{position:relative!important;z-index:3!important;color:#f0c77e!important;font-weight:800!important;text-decoration:none!important;white-space:nowrap!important;pointer-events:auto!important}
+        @media(max-width:650px){.shd-video-modal-portal{padding:8px!important}.shd-video-modal-portal .shd-video-modal-dialog{width:100%!important;max-height:96vh!important;border-radius:12px!important}.shd-video-modal-portal .shd-video-modal-foot{align-items:flex-start!important;flex-direction:column!important}}
+      `;
+      document.head.appendChild(portalStyle);
+    }
+  }
+  const frame = document.getElementById('shd-video-player');
+  const title = document.getElementById('shd-video-modal-title');
+  const original = document.getElementById('shd-video-original');
+  const dialog = modal ? modal.querySelector('.shd-video-modal-dialog') : null;
+  let lastFocus = null;
+
+  function esc(value){
+    return String(value == null ? '' : value).replace(/[&<>"']/g, function(ch){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];
+    });
+  }
+  function cardMarkup(item, index){
+    return '<button class="shd-video-card" type="button" data-shd-video-index="'+index+'" aria-label="Смотреть: '+esc(item.title)+'">'+
+      '<span class="shd-video-thumb"><img src="'+esc(item.img)+'" alt="" loading="lazy" decoding="async"><span class="shd-video-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></span>'+
+      '<span class="shd-video-card-body"><span class="shd-video-card-title">'+esc(item.title)+'</span>'+(item.descr?'<span class="shd-video-card-desc">'+esc(item.descr)+'</span>':'')+'</span></button>';
+  }
+  function renderGrid(container, items, moreButton){
+    if (!container) return;
+    container.innerHTML = items.map(cardMarkup).join('');
+    const cards = Array.from(container.querySelectorAll('.shd-video-card'));
+    const initial = 8;
+    cards.forEach(function(card, index){ if(index >= initial) card.hidden = true; });
+    if (moreButton){
+      moreButton.hidden = items.length <= initial;
+      moreButton.setAttribute('aria-expanded','false');
+      moreButton.innerHTML = 'Показать все '+items.length+' работ <span aria-hidden="true">＋</span>';
+      moreButton.addEventListener('click', function(){
+        // Determine the next state first, then make the visible cards match it.
+        // collapsed -> show all; expanded -> hide everything after the first 8.
+        const willExpand = moreButton.getAttribute('aria-expanded') !== 'true';
+        cards.forEach(function(card,index){
+          card.hidden = !willExpand && index >= initial;
+        });
+        moreButton.setAttribute('aria-expanded', willExpand ? 'true' : 'false');
+        moreButton.innerHTML = willExpand
+          ? 'Свернуть <span aria-hidden="true">−</span>'
+          : 'Показать все '+items.length+' работ <span aria-hidden="true">＋</span>';
+      });
+    }
+  }
+  function toEmbed(url){
+    if (!url) return '';
+    if (/video_ext\.php/i.test(url)) return url;
+    let match = url.match(/(?:video|clip)-(\d+)_(\d+)/i);
+    if (match) return 'https://vkvideo.ru/video_ext.php?oid=-'+match[1]+'&id='+match[2]+'&hd=2&autoplay=0&mute=0';
+    match = url.match(/(?:video|clip)(\d+)_(\d+)/i);
+    if (match) return 'https://vkvideo.ru/video_ext.php?oid='+match[1]+'&id='+match[2]+'&hd=2&autoplay=0&mute=0';
+    // Kinescope entry is kept exactly as supplied by the existing page.
+    return url;
+  }
+  function openVideo(item){
+    if (!modal || !frame || !item) return;
+    lastFocus = document.activeElement;
+    title.textContent = item.title || 'Просмотр видео';
+    original.href = item.video;
+    original.textContent = item.video.indexOf('kinescope.io') !== -1 ? 'Открыть на Kinescope ↗' : 'Открыть оригинал в VK ↗';
+    frame.setAttribute('allow','autoplay; encrypted-media; fullscreen; picture-in-picture; screen-wake-lock');
+    frame.setAttribute('allowfullscreen','');
+    frame.src = toEmbed(item.video);
+    modal.classList.add('is-open');
+    modal.setAttribute('aria-hidden','false');
+    document.body.style.overflow = 'hidden';
+    const close = modal.querySelector('.shd-video-modal-close');
+    if(close) close.focus();
+  }
+  function closeVideo(){
+    if (!modal || !frame) return;
+    modal.classList.remove('is-open');
+    modal.setAttribute('aria-hidden','true');
+    frame.src = '';
+    document.body.style.overflow = '';
+    if(lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
+  }
+  function bindGrid(container, items){
+    if(!container) return;
+    container.addEventListener('click',function(event){
+      const button = event.target.closest('.shd-video-card[data-shd-video-index]');
+      if(!button) return;
+      const index = Number(button.getAttribute('data-shd-video-index'));
+      if(Number.isInteger(index) && items[index]) openVideo(items[index]);
+    });
+  }
+  renderGrid(voiceGrid, voiceWorks, document.getElementById('shd-voice-more'));
+  renderGrid(rapGrid, rapWorks, document.getElementById('shd-rap-more'));
+  bindGrid(voiceGrid, voiceWorks);
+  bindGrid(rapGrid, rapWorks);
+
+  const tabs = Array.from(root.querySelectorAll('[data-shd-tab]'));
+  const panels = {voice:document.getElementById('shd-panel-voice'),rap:document.getElementById('shd-panel-rap')};
+  tabs.forEach(function(tab){
+    tab.addEventListener('click',function(){
+      const key = tab.getAttribute('data-shd-tab');
+      tabs.forEach(function(other){
+        const active = other === tab;
+        other.classList.toggle('is-active',active);
+        other.setAttribute('aria-selected',active?'true':'false');
+        other.tabIndex = active ? 0 : -1;
+      });
+      Object.keys(panels).forEach(function(panelKey){
+        if(panels[panelKey]){
+          const active = panelKey === key;
+          panels[panelKey].hidden = !active;
+          panels[panelKey].classList.toggle('is-active',active);
+        }
+      });
+    });
+    tab.addEventListener('keydown',function(event){
+      if(event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+      event.preventDefault();
+      const current = tabs.indexOf(tab);
+      const next = tabs[(current + (event.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+      next.focus(); next.click();
+    });
+  });
+  modal.querySelectorAll('[data-shd-close="true"]').forEach(function(element){element.addEventListener('click',closeVideo);});
+  document.addEventListener('keydown',function(event){
+    if(event.key === 'Escape' && modal.classList.contains('is-open')) closeVideo();
+  });
+})();
+</script>
