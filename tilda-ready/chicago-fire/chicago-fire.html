@@ -1,0 +1,684 @@
+<style id="shd-fire-catalog-v2-styles">
+#shd-fire-page{
+  --fire-ink:#f3f5f7;--fire-muted:#b8c5d0;--fire-line:rgba(255,255,255,.13);
+  --fire-panel:rgba(13,25,38,.91);--fire-panel-2:rgba(22,35,49,.92);
+  --fire-gold:#efc47e;--fire-red:#df5651;--fire-blue:#66a6d3;
+  position:relative;isolation:isolate;width:100%;margin:0 auto;color:var(--fire-ink);
+  font-family:Arial,Helvetica,sans-serif;line-height:1.55;background:transparent!important;overflow:visible
+}
+#shd-fire-page *{box-sizing:border-box}
+#shd-fire-page a{color:inherit;text-decoration:none}
+#shd-fire-page button{font:inherit}
+#shd-fire-page .fire-wrap{width:min(1120px,calc(100% - 42px));margin:0 auto}
+#shd-fire-page:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-color:#0a1420;background-image:linear-gradient(180deg,rgba(5,12,21,.68),rgba(8,17,28,.76) 48%,rgba(7,14,23,.78)),url("https://optim.tildacdn.com/tila3065-3338-4966-b438-643938666335/-/format/webp/city-night.webp");background-position:center,center 45%;background-size:cover;background-repeat:no-repeat}
+#shd-fire-page[data-theme="light"]{--fire-ink:#20364a;--fire-muted:#50677b;--fire-line:rgba(35,61,83,.15);--fire-panel:rgba(255,255,255,.94);--fire-panel-2:rgba(239,244,248,.95);--fire-gold:#86501e}
+#shd-fire-page[data-theme="light"]:before{background-color:#e4edf3;background-image:linear-gradient(180deg,rgba(241,246,250,.66),rgba(231,239,245,.74) 48%,rgba(239,243,247,.76)),url("https://optim.tildacdn.com/tila3865-6466-4562-b261-616365333361/-/format/webp/city-day.webp");background-position:center,center 45%;background-size:cover;background-repeat:no-repeat}
+#shd-fire-page .fire-header{position:sticky;top:0;z-index:30;background:rgba(5,13,22,.92);border-bottom:1px solid rgba(237,189,104,.2);box-shadow:0 8px 26px rgba(0,0,0,.18);backdrop-filter:blur(16px) saturate(1.15);-webkit-backdrop-filter:blur(16px) saturate(1.15)}
+#shd-fire-page .fire-nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:8px 0}
+#shd-fire-page .fire-brand{display:flex;align-items:center;gap:10px;min-width:0;flex:0 1 auto}
+#shd-fire-page .fire-brand img{display:block;width:46px;height:46px;object-fit:contain;flex:0 0 46px;padding:3px;border:1px solid rgba(255,255,255,.5);border-radius:11px;background:#fff}
+#shd-fire-page .fire-brand-name{display:block;color:#f5f2eb;font-weight:900;font-size:12px;letter-spacing:.04em;line-height:1.2}
+#shd-fire-page .fire-brand-sub{display:block;margin-top:4px;color:#bdc9d4;font-size:9px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+#shd-fire-page .fire-menu{display:flex;align-items:center;justify-content:flex-end;gap:clamp(9px,1.5vw,19px);flex-wrap:wrap;color:#d9e0e7;font-size:11px;font-weight:750}
+#shd-fire-page .fire-menu a{transition:color .18s ease}
+#shd-fire-page .fire-menu a:hover{color:#f4ca89}
+#shd-fire-page .fire-menu-cta{padding:8px 12px;border:1px solid rgba(233,189,122,.48);border-radius:999px;color:#f4ca89!important;background:rgba(233,189,122,.06)}
+#shd-fire-page .fire-theme-toggle{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:6px 10px;border:1px solid rgba(255,255,255,.18);border-radius:999px;background:rgba(255,255,255,.07);color:#f5f2eb;font-size:10px;font-weight:800;cursor:pointer;white-space:nowrap}
+#shd-fire-page .fire-breadcrumbs{padding:17px 0 0;color:#c5d0d9;font-size:11px}
+#shd-fire-page .fire-breadcrumbs a{color:#efc47e;text-decoration:underline;text-underline-offset:3px}
+#shd-fire-page .fire-breadcrumbs span{padding:0 7px;color:#8998a7}
+#shd-fire-page .fire-hero{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(230px,.55fr);gap:22px;align-items:stretch;padding:30px 0 24px}
+#shd-fire-page .fire-hero-main{padding:clamp(22px,3vw,34px);border:1px solid rgba(235,205,163,.22);border-radius:22px;background:linear-gradient(120deg,rgba(5,13,22,.89),rgba(9,19,30,.76));box-shadow:0 18px 48px rgba(0,0,0,.24);backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px)}
+#shd-fire-page .fire-kicker{display:flex;align-items:center;gap:9px;color:#efc477;font-size:10px;font-weight:900;letter-spacing:.15em;text-transform:uppercase}
+#shd-fire-page .fire-kicker:before{content:"";width:23px;height:3px;flex:0 0 23px;background:linear-gradient(90deg,#df5651 0 53%,#66a6d3 53%);border-radius:3px}
+#shd-fire-page .fire-title{margin:14px 0 12px;color:#fff;font-size:clamp(38px,5.4vw,62px);font-weight:950;line-height:.98;letter-spacing:-.05em}
+#shd-fire-page .fire-title span{color:#f0c47e}
+#shd-fire-page .fire-lead{max-width:660px;margin:0;color:#e0e7ed;font-size:clamp(15px,1.7vw,18px);line-height:1.6}
+#shd-fire-page .fire-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+#shd-fire-page .fire-pill{display:inline-flex;align-items:center;min-height:28px;padding:5px 9px;border:1px solid rgba(255,255,255,.2);border-radius:999px;background:rgba(255,255,255,.06);color:#edf1f4;font-size:10px;font-weight:750}
+#shd-fire-page .fire-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+#shd-fire-page .fire-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:43px;padding:11px 16px;border-radius:999px;font-size:12px;font-weight:850;transition:transform .18s ease,filter .18s ease}
+#shd-fire-page .fire-btn:hover{transform:translateY(-1px);filter:brightness(1.06)}
+#shd-fire-page .fire-btn-primary{color:#171b20!important;background:#efc47e;border:1px solid #efc47e;box-shadow:0 7px 20px rgba(0,0,0,.16)}
+#shd-fire-page .fire-btn-secondary{color:#f4f2ec!important;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.055)}
+#shd-fire-page .fire-hero-side{display:flex;flex-direction:column;justify-content:space-between;gap:16px;padding:21px;border:1px solid rgba(237,189,104,.27);border-radius:22px;background:radial-gradient(ellipse at 82% 15%,rgba(223,86,81,.16),transparent 40%),linear-gradient(145deg,rgba(17,31,45,.96),rgba(8,17,27,.95));box-shadow:0 18px 45px rgba(0,0,0,.23)}
+#shd-fire-page .fire-side-top{color:#c3ced7;font-size:9px;font-weight:850;letter-spacing:.14em;text-transform:uppercase}
+#shd-fire-page .fire-season-num{color:#f0c47e;font-size:clamp(58px,7vw,90px);font-weight:950;line-height:.83;letter-spacing:-.08em}
+#shd-fire-page .fire-side-title{color:#fff;font-size:17px;font-weight:900;line-height:1.15}
+#shd-fire-page .fire-side-note{margin-top:5px;color:#bbc7d1;font-size:11px;line-height:1.5}
+#shd-fire-page .fire-side-bottom{padding-top:12px;border-top:1px solid rgba(255,255,255,.13);color:#c1ccd5;font-size:10px;line-height:1.5}
+#shd-fire-page .fire-section{padding:19px 0 23px;scroll-margin-top:88px}
+#shd-fire-page .fire-panel{padding:clamp(20px,3vw,30px);border:1px solid rgba(237,189,104,.22);border-radius:21px;background:var(--fire-panel);box-shadow:0 20px 50px rgba(0,0,0,.19);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+#shd-fire-page .fire-section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:19px;padding-bottom:14px;border-bottom:1px solid var(--fire-line)}
+#shd-fire-page .fire-section-head h2{margin:8px 0 0;color:#fff;font-size:clamp(24px,3.2vw,34px);font-weight:950;line-height:1.08;letter-spacing:-.04em}
+#shd-fire-page .fire-section-head p{max-width:430px;margin:0;color:var(--fire-muted);font-size:12px;line-height:1.6}
+#shd-fire-page .fire-muted{color:var(--fire-muted)}
+#shd-fire-page .fire-episode-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+#shd-fire-page .fire-episode-card{min-width:0;padding:20px;border:1px solid var(--fire-line);border-radius:16px;background:var(--fire-panel-2)}
+#shd-fire-page .fire-episode-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:13px}
+#shd-fire-page .fire-episode-range{color:var(--fire-gold);font-size:12px;font-weight:900;letter-spacing:.09em}
+#shd-fire-page .fire-status{display:inline-flex;align-items:center;gap:7px;padding:5px 8px;border:1px solid var(--fire-line);border-radius:999px;color:var(--fire-muted);font-size:9px;font-weight:800;white-space:nowrap}
+#shd-fire-page .fire-status:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--fire-gold)}
+#shd-fire-page .fire-status.is-schedule:before{background:var(--fire-blue)}
+#shd-fire-page .fire-episode-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:16px}
+#shd-fire-page .fire-episode-row{display:flex;align-items:center;gap:12px;min-width:0;padding:12px 14px;border:1px solid var(--fire-line);border-radius:12px;background:var(--fire-panel-2)}
+#shd-fire-page .fire-episode-number{flex:0 0 52px;color:var(--fire-gold);font-size:12px;font-weight:950;letter-spacing:.04em}
+#shd-fire-page .fire-episode-info{min-width:0}
+#shd-fire-page .fire-episode-info strong{display:block;color:var(--fire-ink);font-size:12px;font-weight:850;line-height:1.35}
+#shd-fire-page .fire-episode-info span{display:block;margin-top:3px;color:var(--fire-muted);font-size:10px;line-height:1.4}
+#shd-fire-page .fire-next-episode{margin-top:12px;padding:13px 15px;border:1px solid rgba(102,166,211,.26);border-radius:13px;background:rgba(102,166,211,.07);color:var(--fire-muted);font-size:11px;line-height:1.6}
+#shd-fire-page .fire-next-episode strong{color:var(--fire-ink)}
+#shd-fire-page .fire-episode-card h3{margin:0 0 7px;color:var(--fire-ink);font-size:17px;font-weight:900;line-height:1.2}
+#shd-fire-page .fire-episode-card p{margin:0;color:var(--fire-muted);font-size:12px;line-height:1.65}
+#shd-fire-page .fire-note{margin-top:14px;padding:13px 15px;border:1px solid rgba(237,189,104,.24);border-radius:13px;background:rgba(237,189,104,.07);color:var(--fire-muted);font-size:11px;line-height:1.6}
+#shd-fire-page .fire-note strong{color:var(--fire-ink)}
+#shd-fire-page .fire-archive-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+#shd-fire-page .fire-archive-card{padding:18px 20px;border:1px solid var(--fire-line);border-radius:16px;background:var(--fire-panel-2)}
+#shd-fire-page .fire-archive-card h3{margin:0 0 7px;color:var(--fire-ink);font-size:16px;font-weight:900}
+#shd-fire-page .fire-archive-card p{margin:0;color:var(--fire-muted);font-size:12px;line-height:1.6}
+#shd-fire-page .fire-inline-link{display:inline-block;margin-top:12px;color:var(--fire-gold);font-size:11px;font-weight:850;text-decoration:underline!important;text-underline-offset:3px}
+#shd-fire-page .fire-linked-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+#shd-fire-page .fire-linked-card{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:17px 19px;border:1px solid var(--fire-line);border-radius:15px;background:var(--fire-panel-2)}
+#shd-fire-page .fire-linked-card strong{display:block;color:var(--fire-ink);font-size:14px;line-height:1.25}
+#shd-fire-page .fire-linked-card span{display:block;margin-top:4px;color:var(--fire-muted);font-size:10px}
+#shd-fire-page .fire-linked-card b{color:var(--fire-gold);font-size:20px}
+#shd-fire-page .fire-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;counter-reset:fire-step}
+#shd-fire-page .fire-step{min-width:0;padding:18px;border:1px solid var(--fire-line);border-radius:15px;background:var(--fire-panel-2);counter-increment:fire-step}
+#shd-fire-page .fire-step:before{content:"0" counter(fire-step);display:block;margin-bottom:12px;color:var(--fire-gold);font-size:11px;font-weight:950;letter-spacing:.13em}
+#shd-fire-page .fire-step h3{margin:0 0 6px;color:var(--fire-ink);font-size:14px;font-weight:900}
+#shd-fire-page .fire-step p{margin:0;color:var(--fire-muted);font-size:11px;line-height:1.6}
+#shd-fire-page .fire-access-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+#shd-fire-page .fire-access-card{padding:20px;border:1px solid var(--fire-line);border-radius:16px;background:var(--fire-panel-2)}
+#shd-fire-page .fire-access-card.is-featured{border-color:rgba(223,86,81,.42)}
+#shd-fire-page .fire-access-label{color:var(--fire-gold);font-size:9px;font-weight:900;letter-spacing:.13em;text-transform:uppercase}
+#shd-fire-page .fire-access-card h3{margin:8px 0;color:var(--fire-ink);font-size:16px;font-weight:900;line-height:1.25}
+#shd-fire-page .fire-price{margin:11px 0 9px;color:var(--fire-gold);font-size:34px;font-weight:950;line-height:1;letter-spacing:-.05em}
+#shd-fire-page .fire-price small{font-size:14px;letter-spacing:0}
+#shd-fire-page .fire-access-card p{margin:0 0 14px;color:var(--fire-muted);font-size:11px;line-height:1.6}
+#shd-fire-page .fire-access-card .fire-btn{width:100%}
+#shd-fire-page .fire-faq{display:grid;gap:8px}
+#shd-fire-page .fire-faq details{border:1px solid var(--fire-line);border-radius:13px;background:var(--fire-panel-2);overflow:hidden}
+#shd-fire-page .fire-faq summary{position:relative;padding:15px 44px 15px 16px;color:var(--fire-ink);font-size:12px;font-weight:850;line-height:1.5;cursor:pointer;list-style:none}
+#shd-fire-page .fire-faq summary::-webkit-details-marker{display:none}
+#shd-fire-page .fire-faq summary:after{content:"＋";position:absolute;right:16px;top:50%;transform:translateY(-50%);color:var(--fire-gold);font-size:17px}
+#shd-fire-page .fire-faq details[open] summary:after{content:"−"}
+#shd-fire-page .fire-faq-answer{padding:0 16px 15px;color:var(--fire-muted);font-size:11px;line-height:1.65}
+#shd-fire-page .fire-faq-answer p{margin:0 0 7px}
+#shd-fire-page .fire-faq-answer p:last-child{margin-bottom:0}
+#shd-fire-page .fire-faq-answer a{color:var(--fire-gold);text-decoration:underline;text-underline-offset:3px}
+#shd-fire-page .fire-footer{margin-top:23px;padding:22px 0 26px;border-top:2px solid transparent;border-image:linear-gradient(90deg,#df5651 0 47%,#bd8b59 50%,#66a6d3 100%) 1;background:rgba(5,10,17,.92)}
+#shd-fire-page .fire-footer-row{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+#shd-fire-page .fire-footer small{color:#aab6c0;font-size:10px}
+#shd-fire-page .fire-footer-links{display:flex;gap:15px;flex-wrap:wrap;color:#d1d9e0;font-size:10px;font-weight:800}
+#shd-fire-page .fire-footer-links a:hover{color:#f0c47d}
+#shd-fire-page .fire-backtop{position:fixed;right:19px;bottom:19px;z-index:25;display:grid;place-items:center;width:42px;height:42px;border:1px solid rgba(237,189,104,.38);border-radius:13px;background:rgba(11,20,30,.93);color:#f2c77f;font-size:20px;box-shadow:0 9px 25px rgba(0,0,0,.24);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(7px);transition:opacity .2s ease,transform .2s ease,visibility .2s ease}
+#shd-fire-page .fire-backtop.is-visible{opacity:1;visibility:visible;transform:translateY(0)}
+#shd-fire-page a:focus-visible,#shd-fire-page button:focus-visible,#shd-fire-page summary:focus-visible{outline:3px solid #efc47e;outline-offset:3px}
+/* Light theme */
+#shd-fire-page[data-theme="light"] .fire-header{background:rgba(247,249,251,.94);border-bottom-color:rgba(36,59,80,.17);box-shadow:0 8px 24px rgba(32,54,73,.09)}
+#shd-fire-page[data-theme="light"] .fire-brand-name{color:#17364e}
+#shd-fire-page[data-theme="light"] .fire-brand-sub{color:#536b80}
+#shd-fire-page[data-theme="light"] .fire-menu{color:#243a4f}
+#shd-fire-page[data-theme="light"] .fire-menu a{color:#243a4f}
+#shd-fire-page[data-theme="light"] .fire-menu a:hover{color:#963d31}
+#shd-fire-page[data-theme="light"] .fire-menu-cta{color:#7b352c!important;background:#fff;border-color:rgba(123,53,44,.3)}
+#shd-fire-page[data-theme="light"] .fire-theme-toggle{background:#fff;color:#1b3348;border-color:rgba(27,51,72,.22)}
+#shd-fire-page[data-theme="light"] .fire-breadcrumbs{color:#304b61}
+#shd-fire-page[data-theme="light"] .fire-breadcrumbs a{color:#8f3e2d}
+#shd-fire-page[data-theme="light"] .fire-hero-main{background:linear-gradient(120deg,rgba(255,255,255,.93),rgba(245,248,250,.9));border-color:rgba(70,91,110,.18);box-shadow:0 18px 42px rgba(23,47,67,.12)}
+#shd-fire-page[data-theme="light"] .fire-title{color:#17364e}
+#shd-fire-page[data-theme="light"] .fire-title span{color:#963d31}
+#shd-fire-page[data-theme="light"] .fire-lead{color:#354e63}
+#shd-fire-page[data-theme="light"] .fire-pill{color:#334b60;background:rgba(255,255,255,.75);border-color:rgba(48,71,92,.18)}
+#shd-fire-page[data-theme="light"] .fire-btn-secondary{color:#24394d!important;border-color:rgba(36,57,77,.25);background:rgba(255,255,255,.75)}
+#shd-fire-page[data-theme="light"] .fire-hero-side{background:linear-gradient(145deg,rgba(255,255,255,.96),rgba(236,242,247,.95));border-color:rgba(45,76,101,.2);box-shadow:0 17px 38px rgba(23,47,67,.12)}
+#shd-fire-page[data-theme="light"] .fire-side-top,#shd-fire-page[data-theme="light"] .fire-side-note,#shd-fire-page[data-theme="light"] .fire-side-bottom{color:#50677b}
+#shd-fire-page[data-theme="light"] .fire-side-title{color:#19374d}
+#shd-fire-page[data-theme="light"] .fire-panel{border-color:rgba(45,76,101,.18);background:rgba(255,255,255,.93);box-shadow:0 17px 42px rgba(23,47,67,.1)}
+#shd-fire-page[data-theme="light"] .fire-section-head h2,#shd-fire-page[data-theme="light"] .fire-episode-card h3,#shd-fire-page[data-theme="light"] .fire-archive-card h3,#shd-fire-page[data-theme="light"] .fire-linked-card strong,#shd-fire-page[data-theme="light"] .fire-step h3,#shd-fire-page[data-theme="light"] .fire-access-card h3{color:#1d354a}
+#shd-fire-page[data-theme="light"] .fire-episode-card,#shd-fire-page[data-theme="light"] .fire-archive-card,#shd-fire-page[data-theme="light"] .fire-linked-card,#shd-fire-page[data-theme="light"] .fire-step,#shd-fire-page[data-theme="light"] .fire-access-card,#shd-fire-page[data-theme="light"] .fire-faq details{background:linear-gradient(145deg,#fff,#edf3f7);border-color:rgba(45,76,101,.16)}
+#shd-fire-page[data-theme="light"] .fire-note{background:#fbf4e8;border-color:rgba(143,91,41,.2);color:#4b6175}
+#shd-fire-page[data-theme="light"] .fire-note strong{color:#243e54}
+#shd-fire-page[data-theme="light"] .fire-episode-row{background:linear-gradient(145deg,#fff,#edf3f7);border-color:rgba(45,76,101,.16)}
+#shd-fire-page[data-theme="light"] .fire-episode-info strong{color:#1d354a}
+#shd-fire-page[data-theme="light"] .fire-next-episode{background:#edf5fa;border-color:rgba(53,110,153,.2);color:#4b6175}
+#shd-fire-page[data-theme="light"] .fire-next-episode strong{color:#243e54}
+#shd-fire-page[data-theme="light"] .fire-faq summary{color:#20394f}
+#shd-fire-page[data-theme="light"] .fire-footer{background:rgba(13,26,38,.94)}
+@media(max-width:850px){
+  #shd-fire-page .fire-nav{align-items:flex-start;flex-wrap:wrap;gap:9px;padding:9px 0}
+  #shd-fire-page .fire-menu{width:100%;justify-content:flex-start;gap:8px 14px}
+  #shd-fire-page .fire-hero{grid-template-columns:minmax(0,1.2fr) minmax(190px,.8fr);gap:14px}
+  #shd-fire-page .fire-hero-side{padding:17px}
+}
+@media(max-width:620px){
+  #shd-fire-page .fire-wrap{width:calc(100% - 28px)}
+  #shd-fire-page .fire-brand img{width:40px;height:40px;flex-basis:40px}
+  #shd-fire-page .fire-brand-name{font-size:10px}
+  #shd-fire-page .fire-brand-sub{font-size:8px;letter-spacing:.08em}
+  #shd-fire-page .fire-menu{gap:7px 12px;font-size:10px}
+  #shd-fire-page .fire-menu-cta{padding:6px 9px}
+  #shd-fire-page .fire-breadcrumbs{padding-top:12px;font-size:10px}
+  #shd-fire-page .fire-hero{grid-template-columns:1fr;padding:20px 0 12px;gap:10px}
+  #shd-fire-page .fire-hero-main{padding:20px 17px;border-radius:17px}
+  #shd-fire-page .fire-title{font-size:clamp(37px,11vw,50px)}
+  #shd-fire-page .fire-lead{font-size:14px}
+  #shd-fire-page .fire-hero-side{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:5px 14px;padding:13px 16px;border-radius:16px}
+  #shd-fire-page .fire-side-top{grid-column:1/-1}
+  #shd-fire-page .fire-season-num{grid-row:2/4;font-size:55px}
+  #shd-fire-page .fire-side-title{align-self:end;font-size:14px}
+  #shd-fire-page .fire-side-note{align-self:start;margin:0}
+  #shd-fire-page .fire-side-bottom{grid-column:1/-1;padding-top:8px}
+  #shd-fire-page .fire-section{padding:11px 0 15px}
+  #shd-fire-page .fire-panel{padding:18px 15px;border-radius:17px}
+  #shd-fire-page .fire-section-head{display:block;margin-bottom:15px}
+  #shd-fire-page .fire-section-head p{margin-top:8px}
+  #shd-fire-page .fire-episode-grid,#shd-fire-page .fire-episode-list,#shd-fire-page .fire-archive-grid,#shd-fire-page .fire-linked-grid,#shd-fire-page .fire-access-grid{grid-template-columns:1fr}
+  #shd-fire-page .fire-episode-card,#shd-fire-page .fire-archive-card,#shd-fire-page .fire-access-card{padding:16px}
+  #shd-fire-page .fire-steps{grid-template-columns:1fr}
+  #shd-fire-page .fire-step{padding:15px}
+  #shd-fire-page .fire-actions{flex-direction:column}
+  #shd-fire-page .fire-actions .fire-btn{width:100%}
+  #shd-fire-page .fire-footer-row{display:block}
+  #shd-fire-page .fire-footer-links{margin-top:12px;gap:12px}
+}
+@media(prefers-reduced-motion:reduce){#shd-fire-page *{scroll-behavior:auto!important;transition:none!important}}
+</style>
+
+<style id="shd-fire-page-homepage-skin-v5">
+/*
+  SHADINSKY HOME PAGE VISUAL SYSTEM — adapted from website 2.0_1.html.
+  The actual city photographs remain on the page root, not on a negative-z
+  pseudo-element. Sections and cards scroll above this fixed panorama.
+*/
+#shd-fire-page{
+  --fire-ink:#f4f2ec;
+  --fire-muted:#c4d0dc;
+  --fire-line:rgba(237,189,104,.29);
+  --fire-gold:#edbd68;
+  --fire-gold-2:#f2ca83;
+  --fire-red:#e34d4e;
+  --fire-blue:#4c9bd0;
+  position:relative!important;
+  isolation:isolate!important;
+  width:100%!important;
+  min-height:100vh!important;
+  margin:0 auto!important;
+  color:var(--fire-ink)!important;
+  font-family:Arial,Helvetica,sans-serif!important;
+  line-height:1.55!important;
+  overflow:visible!important;
+  background-color:#101a27!important;
+  background-image:
+    linear-gradient(90deg,rgba(4,8,15,.20),rgba(4,8,15,.08) 50%,rgba(4,8,15,.18)),
+    linear-gradient(0deg,rgba(5,10,17,.24),transparent 46%,rgba(5,10,17,.06)),
+    url("https://optim.tildacdn.com/tila3065-3338-4966-b438-643938666335/-/format/webp/city-night.webp")!important;
+  background-position:center,center,center 52%!important;
+  background-repeat:no-repeat!important;
+  background-size:cover!important;
+  background-attachment:fixed!important;
+}
+#shd-fire-page *{box-sizing:border-box}
+#shd-fire-page a{color:inherit;text-decoration:none}
+#shd-fire-page button{font:inherit}
+#shd-fire-page .fire-wrap{width:min(1160px,calc(100% - 44px))!important;margin:0 auto!important}
+/* Do not use the former negative-z fixed pseudo background. */
+#shd-fire-page:before{display:none!important;content:none!important}
+#shd-fire-page>main,#shd-fire-page>footer{position:relative!important;z-index:1!important}
+
+/* Sticky navigation: same translucent glass bar as the homepage. */
+#shd-fire-page .fire-header{
+  position:sticky!important;top:0!important;z-index:10000!important;
+  background:rgba(6,13,22,.86)!important;
+  border-bottom:1px solid rgba(237,189,104,.24)!important;
+  box-shadow:0 10px 32px rgba(0,0,0,.18)!important;
+  -webkit-backdrop-filter:blur(16px) saturate(1.2)!important;
+  backdrop-filter:blur(16px) saturate(1.2)!important;
+}
+#shd-fire-page .fire-nav{min-height:78px!important;padding:10px 0!important;gap:clamp(12px,2vw,24px)!important}
+#shd-fire-page .fire-brand{gap:12px!important}
+#shd-fire-page .fire-brand img{
+  width:58px!important;height:58px!important;flex:0 0 58px!important;
+  object-fit:contain!important;padding:3px!important;border-radius:12px!important;
+  border:1px solid rgba(255,255,255,.62)!important;background:rgba(255,255,255,.96)!important;
+  box-shadow:0 4px 14px rgba(0,0,0,.18)!important;
+}
+#shd-fire-page .fire-brand-name{color:#f5f2eb!important;font-size:13px!important;font-weight:900!important;letter-spacing:.045em!important;line-height:1.2!important}
+#shd-fire-page .fire-brand-sub{margin-top:5px!important;color:#bdc9d4!important;font-size:9px!important;letter-spacing:.13em!important}
+#shd-fire-page .fire-menu{display:flex!important;align-items:center!important;justify-content:flex-end!important;gap:clamp(10px,1.8vw,22px)!important;flex-wrap:wrap!important;color:#d9e0e7!important;font-size:12px!important;font-weight:750!important}
+#shd-fire-page .fire-menu a{transition:color .18s ease,border-color .18s ease}
+#shd-fire-page .fire-menu a:hover{color:#f6d69d!important}
+#shd-fire-page .fire-menu-cta{padding:9px 14px!important;border:1px solid rgba(233,189,122,.55)!important;border-radius:999px!important;color:#f4ca89!important;background:rgba(233,189,122,.06)!important}
+#shd-fire-page .fire-theme-toggle{min-height:36px!important;padding:7px 11px!important;border:1px solid rgba(255,255,255,.2)!important;border-radius:999px!important;background:rgba(255,255,255,.07)!important;color:#f5f2eb!important;font-size:11px!important;font-weight:800!important;cursor:pointer!important;transition:transform .18s ease,border-color .18s ease!important}
+#shd-fire-page .fire-theme-toggle:hover{border-color:var(--fire-gold)!important;transform:translateY(-1px)!important}
+
+/* Hero: the city image stays open behind two separate raised glass panels. */
+#shd-fire-page .fire-breadcrumbs{padding:19px 0 0!important;color:#d0d9e1!important;font-size:11px!important;letter-spacing:.025em!important}
+#shd-fire-page .fire-breadcrumbs a{color:#f0c47e!important;border-bottom:1px solid rgba(240,196,127,.38)!important}
+#shd-fire-page .fire-breadcrumbs span{padding:0 8px!important;color:#9aa8b5!important}
+#shd-fire-page .fire-hero{gap:clamp(18px,2.4vw,27px)!important;padding:clamp(32px,4.4vw,54px) 0 clamp(38px,5vw,62px)!important}
+#shd-fire-page .fire-hero-main{
+  position:relative!important;isolation:isolate!important;overflow:hidden!important;
+  padding:clamp(26px,3.8vw,44px)!important;
+  border:1px solid rgba(235,205,163,.25)!important;border-radius:24px!important;
+  background:linear-gradient(112deg,rgba(5,12,20,.43) 0%,rgba(5,12,20,.30) 62%,rgba(5,12,20,.19) 100%)!important;
+  box-shadow:0 24px 70px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.09)!important;
+  -webkit-backdrop-filter:blur(5px) saturate(1.08)!important;backdrop-filter:blur(5px) saturate(1.08)!important;
+}
+#shd-fire-page .fire-hero-main:before,
+#shd-fire-page .fire-panel:before{
+  content:""!important;position:absolute!important;left:8%!important;right:8%!important;top:0!important;height:3px!important;
+  pointer-events:none!important;background:linear-gradient(90deg,transparent,#df5150 24%,#edbd68 50%,#4c9bd0 76%,transparent)!important;opacity:.92!important;
+}
+#shd-fire-page .fire-hero-main>*{position:relative!important;z-index:1!important}
+#shd-fire-page .fire-kicker{color:#efc477!important;text-shadow:0 2px 12px rgba(0,0,0,.45)!important}
+#shd-fire-page .fire-kicker:before{width:28px!important;height:3px!important;background:linear-gradient(90deg,#e34d4e 0 50%,#4c9bd0 50% 100%)!important;box-shadow:0 0 14px rgba(228,75,80,.30)!important}
+#shd-fire-page .fire-title{color:#f7f5ef!important;font-size:clamp(42px,6.1vw,76px)!important;text-shadow:0 4px 28px rgba(0,0,0,.55)!important}
+#shd-fire-page .fire-title span{color:#f2c77f!important}
+#shd-fire-page .fire-lead{color:#e1e7ed!important;text-shadow:0 2px 14px rgba(0,0,0,.5)!important}
+#shd-fire-page .fire-pill{border-color:rgba(255,255,255,.22)!important;background:rgba(255,255,255,.075)!important;color:#edf1f4!important}
+#shd-fire-page .fire-btn{min-height:48px!important;padding:13px 20px!important;font-size:13px!important;font-weight:850!important;transition:transform .22s ease,box-shadow .22s ease,filter .22s ease!important}
+#shd-fire-page .fire-btn:hover{transform:translateY(-3px)!important;filter:brightness(1.05)!important}
+#shd-fire-page .fire-btn-primary{color:#171b20!important;background:linear-gradient(135deg,#edbd68,#f6d69d)!important;border:1px solid rgba(255,231,190,.48)!important;box-shadow:0 9px 25px rgba(0,0,0,.24)!important}
+#shd-fire-page .fire-btn-primary:hover{box-shadow:0 14px 30px rgba(0,0,0,.30)!important}
+#shd-fire-page .fire-btn-secondary{color:#f4f2ec!important;border:1px solid rgba(255,255,255,.32)!important;background:rgba(7,13,21,.38)!important;-webkit-backdrop-filter:blur(8px)!important;backdrop-filter:blur(8px)!important}
+#shd-fire-page .fire-hero-side{
+  position:relative!important;isolation:isolate!important;overflow:hidden!important;
+  border:1px solid rgba(221,177,128,.42)!important;border-radius:24px!important;
+  background:radial-gradient(ellipse at 86% 12%,rgba(227,77,78,.18),transparent 34%),radial-gradient(ellipse at 0% 100%,rgba(76,155,208,.15),transparent 38%),linear-gradient(145deg,rgba(13,27,42,.88),rgba(11,19,30,.80) 65%,rgba(37,27,29,.84))!important;
+  box-shadow:0 24px 58px rgba(0,0,0,.30),inset 0 0 0 5px rgba(255,255,255,.025),inset 0 1px 0 rgba(255,255,255,.1)!important;
+  -webkit-backdrop-filter:blur(13px) saturate(1.12)!important;backdrop-filter:blur(13px) saturate(1.12)!important;
+}
+#shd-fire-page .fire-hero-side:before{content:""!important;position:absolute!important;left:18px!important;right:18px!important;top:14px!important;height:3px!important;border-radius:4px!important;background:linear-gradient(90deg,#e34d4e 0 48%,#4c9bd0 52% 100%)!important;box-shadow:0 0 15px rgba(228,75,80,.2)!important}
+#shd-fire-page .fire-hero-side:after{content:""!important;position:absolute!important;width:220px!important;height:220px!important;right:-84px!important;top:-85px!important;border:1px solid rgba(237,189,104,.23)!important;border-radius:50%!important;box-shadow:0 0 0 22px rgba(237,189,104,.035),0 0 0 48px rgba(237,189,104,.025)!important;pointer-events:none!important}
+#shd-fire-page .fire-side-top,#shd-fire-page .fire-side-title,#shd-fire-page .fire-side-note,#shd-fire-page .fire-season-num,#shd-fire-page .fire-side-bottom{position:relative!important;z-index:1!important}
+#shd-fire-page .fire-season-num{color:#f2c77f!important;text-shadow:0 7px 28px rgba(0,0,0,.27)!important}
+#shd-fire-page .fire-side-bottom{border-top-color:rgba(255,255,255,.14)!important}
+
+/* Sections remain transparent: the root city panorama is visible in the gaps. */
+#shd-fire-page .fire-section{position:relative!important;padding:clamp(30px,4.4vw,58px) 0!important;scroll-margin-top:112px!important;background:transparent!important}
+#shd-fire-page .fire-section>.fire-wrap{position:relative!important;z-index:1!important}
+/* Same floating glass shell as the main page's services/projects/process/about wrappers. */
+#shd-fire-page .fire-panel{
+  position:relative!important;isolation:isolate!important;overflow:hidden!important;
+  padding:clamp(25px,4vw,48px)!important;
+  border:1px solid rgba(237,189,104,.29)!important;border-radius:28px!important;
+  background:linear-gradient(145deg,rgba(19,31,45,.91),rgba(10,19,30,.87) 60%,rgba(26,30,37,.89))!important;
+  box-shadow:0 30px 76px rgba(0,0,0,.35),0 8px 22px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.11)!important;
+  -webkit-backdrop-filter:blur(15px) saturate(1.12)!important;backdrop-filter:blur(15px) saturate(1.12)!important;
+}
+#shd-fire-page .fire-panel:after{content:""!important;position:absolute!important;z-index:-1!important;inset:0!important;pointer-events:none!important;opacity:.7!important;background:linear-gradient(110deg,rgba(209,64,69,.08),transparent 30%,transparent 68%,rgba(60,133,185,.09))!important}
+#shd-fire-page .fire-panel>*{position:relative!important;z-index:1!important}
+#shd-fire-page .fire-section-head{position:relative!important;z-index:1!important;margin-bottom:26px!important;padding-bottom:18px!important;border-bottom:1px solid rgba(255,255,255,.13)!important}
+#shd-fire-page .fire-section-head h2{color:#fff!important;text-shadow:0 2px 18px rgba(0,0,0,.2)!important}
+#shd-fire-page .fire-section-head p{color:#c0ccd8!important}
+#shd-fire-page .fire-muted{color:#c4d0dc!important}
+
+/* Individually raised cards: the same elevation and hover lift as the homepage. */
+#shd-fire-page .fire-episode-grid,
+#shd-fire-page .fire-archive-grid,
+#shd-fire-page .fire-linked-grid,
+#shd-fire-page .fire-steps,
+#shd-fire-page .fire-access-grid{position:relative!important;z-index:1!important;gap:15px!important}
+#shd-fire-page .fire-episode-card,
+#shd-fire-page .fire-archive-card,
+#shd-fire-page .fire-linked-card,
+#shd-fire-page .fire-step,
+#shd-fire-page .fire-access-card,
+#shd-fire-page .fire-faq details{
+  position:relative!important;isolation:isolate!important;overflow:hidden!important;
+  border:1px solid rgba(237,189,104,.27)!important;border-radius:18px!important;
+  background:linear-gradient(145deg,rgba(255,255,255,.085),rgba(255,255,255,.025) 60%,rgba(0,0,0,.13))!important;
+  box-shadow:0 15px 32px rgba(0,0,0,.20),inset 0 1px 0 rgba(255,255,255,.09)!important;
+  -webkit-backdrop-filter:blur(10px) saturate(1.08)!important;backdrop-filter:blur(10px) saturate(1.08)!important;
+  transition:transform .24s ease,box-shadow .24s ease,border-color .24s ease!important;
+}
+#shd-fire-page .fire-episode-card:before,
+#shd-fire-page .fire-archive-card:before,
+#shd-fire-page .fire-step:before,
+#shd-fire-page .fire-access-card:before{content:""!important;position:absolute!important;top:0!important;left:20px!important;right:20px!important;height:2px!important;background:linear-gradient(90deg,transparent,#d54d50,#e8bd70,#4b96c2,transparent)!important;opacity:.85!important}
+#shd-fire-page .fire-episode-card:hover,
+#shd-fire-page .fire-archive-card:hover,
+#shd-fire-page .fire-linked-card:hover,
+#shd-fire-page .fire-step:hover,
+#shd-fire-page .fire-access-card:hover,
+#shd-fire-page .fire-faq details:hover{
+  transform:translateY(-5px)!important;border-color:rgba(237,189,104,.55)!important;
+  box-shadow:0 23px 42px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.12)!important;
+}
+#shd-fire-page .fire-episode-row{background:linear-gradient(145deg,rgba(18,31,46,.76),rgba(11,21,33,.70))!important;border-color:rgba(237,189,104,.19)!important;box-shadow:0 7px 18px rgba(0,0,0,.12)!important}
+#shd-fire-page .fire-note{background:linear-gradient(110deg,rgba(237,189,104,.10),rgba(255,255,255,.025))!important;border-color:rgba(237,189,104,.28)!important}
+#shd-fire-page .fire-access-card.is-featured{border-color:rgba(237,189,104,.55)!important;box-shadow:0 20px 42px rgba(0,0,0,.28),inset 0 0 0 1px rgba(237,189,104,.10)!important}
+#shd-fire-page .fire-faq{position:relative!important;z-index:1!important;gap:12px!important}
+#shd-fire-page .fire-faq details{border-radius:16px!important}
+#shd-fire-page .fire-faq summary{color:#f5f2eb!important}
+#shd-fire-page .fire-faq-answer{color:#c6d1dc!important}
+#shd-fire-page .fire-faq-answer strong{color:#fff!important}
+#shd-fire-page .fire-inline-link{color:#f2ca83!important}
+
+/* Footer is another floating strip, not a flat full-width background. */
+#shd-fire-page .fire-footer{
+  position:relative!important;z-index:1!important;
+  width:min(1160px,calc(100% - 44px))!important;margin:25px auto 28px!important;
+  padding:20px 24px!important;border:1px solid rgba(237,189,104,.24)!important;
+  border-top:3px solid transparent!important;
+  border-image:linear-gradient(90deg,#e34d4e 0 47%,#bd8b59 50%,#4c9bd0 100%) 1!important;
+  border-radius:17px!important;background:rgba(8,16,26,.76)!important;
+  box-shadow:0 18px 42px rgba(0,0,0,.24)!important;
+  -webkit-backdrop-filter:blur(14px)!important;backdrop-filter:blur(14px)!important;
+}
+#shd-fire-page .fire-backtop{z-index:10001!important;background:linear-gradient(145deg,#22364a,#0d1927)!important;border:1px solid rgba(237,189,104,.58)!important;box-shadow:0 12px 30px rgba(0,0,0,.28)!important}
+
+/* Day theme: daylight city image remains visible behind pale floating glass. */
+#shd-fire-page[data-theme="light"]{
+  --fire-ink:#20364a;--fire-muted:#50677b;--fire-line:rgba(35,61,83,.15);--fire-gold:#86501e;
+  color:var(--fire-ink)!important;
+  background-color:#dbe5ed!important;
+  background-image:
+    linear-gradient(90deg,rgba(255,250,242,.12),rgba(255,250,242,.035) 50%,rgba(255,250,242,.14)),
+    linear-gradient(0deg,rgba(255,250,242,.18),transparent 48%,rgba(255,250,242,.08)),
+    url("https://optim.tildacdn.com/tila3865-6466-4562-b261-616365333361/-/format/webp/city-day.webp")!important;
+  background-position:center,center,center 52%!important;background-repeat:no-repeat!important;background-size:cover!important;background-attachment:fixed!important;
+}
+#shd-fire-page[data-theme="light"] .fire-header{background:rgba(246,249,252,.90)!important;border-bottom-color:rgba(36,59,80,.18)!important;box-shadow:0 10px 32px rgba(32,54,73,.10)!important}
+#shd-fire-page[data-theme="light"] .fire-brand-name{color:#17364e!important}
+#shd-fire-page[data-theme="light"] .fire-brand-sub{color:#536b80!important}
+#shd-fire-page[data-theme="light"] .fire-brand img{border-color:rgba(36,59,80,.18)!important}
+#shd-fire-page[data-theme="light"] .fire-menu,#shd-fire-page[data-theme="light"] .fire-menu a{color:#243a4f!important}
+#shd-fire-page[data-theme="light"] .fire-menu a:hover{color:#963d31!important}
+#shd-fire-page[data-theme="light"] .fire-menu-cta{color:#85510b!important;border-color:rgba(169,109,22,.38)!important;background:rgba(255,255,255,.58)!important}
+#shd-fire-page[data-theme="light"] .fire-theme-toggle{background:#fff!important;color:#1b3348!important;border-color:rgba(27,51,72,.25)!important;box-shadow:0 3px 12px rgba(15,35,53,.08)!important}
+#shd-fire-page[data-theme="light"] .fire-breadcrumbs{color:#29465e!important;text-shadow:0 1px 2px rgba(255,255,255,.85)!important}
+#shd-fire-page[data-theme="light"] .fire-breadcrumbs a{color:#7d3b27!important}
+#shd-fire-page[data-theme="light"] .fire-hero-main{background:linear-gradient(112deg,rgba(255,252,246,.72),rgba(255,252,246,.58) 62%,rgba(255,252,246,.42))!important;border-color:rgba(47,69,87,.18)!important;box-shadow:0 20px 55px rgba(27,48,67,.16),inset 0 1px 0 rgba(255,255,255,.55)!important}
+#shd-fire-page[data-theme="light"] .fire-kicker{color:#8d4827!important;text-shadow:none!important}
+#shd-fire-page[data-theme="light"] .fire-title{color:#17364e!important;text-shadow:none!important}
+#shd-fire-page[data-theme="light"] .fire-title span{color:#963d31!important}
+#shd-fire-page[data-theme="light"] .fire-lead{color:#30475c!important;text-shadow:none!important}
+#shd-fire-page[data-theme="light"] .fire-pill{color:#334b60!important;background:rgba(255,255,255,.72)!important;border-color:rgba(48,71,92,.2)!important}
+#shd-fire-page[data-theme="light"] .fire-btn-secondary{color:#24394d!important;border-color:rgba(36,57,77,.28)!important;background:rgba(255,255,255,.78)!important}
+#shd-fire-page[data-theme="light"] .fire-hero-side{background:linear-gradient(145deg,rgba(255,255,255,.88),rgba(231,239,246,.84) 64%,rgba(249,242,233,.82))!important;border-color:rgba(45,76,101,.22)!important;box-shadow:0 17px 38px rgba(23,47,67,.15)!important}
+#shd-fire-page[data-theme="light"] .fire-side-top,#shd-fire-page[data-theme="light"] .fire-side-note,#shd-fire-page[data-theme="light"] .fire-side-bottom{color:#50677b!important}
+#shd-fire-page[data-theme="light"] .fire-side-title{color:#18364e!important}
+#shd-fire-page[data-theme="light"] .fire-season-num{color:#85461f!important;text-shadow:none!important}
+#shd-fire-page[data-theme="light"] .fire-side-bottom{border-top-color:rgba(36,59,80,.15)!important}
+#shd-fire-page[data-theme="light"] .fire-panel{background:linear-gradient(145deg,rgba(255,255,255,.91),rgba(235,241,246,.87) 60%,rgba(247,243,235,.88))!important;border-color:rgba(50,79,103,.22)!important;box-shadow:0 28px 68px rgba(22,46,66,.19),0 8px 22px rgba(22,46,66,.11),inset 0 1px 0 rgba(255,255,255,.96)!important}
+#shd-fire-page[data-theme="light"] .fire-section-head{border-bottom-color:rgba(38,63,84,.14)!important}
+#shd-fire-page[data-theme="light"] .fire-section-head h2{color:#183248!important;text-shadow:none!important}
+#shd-fire-page[data-theme="light"] .fire-section-head p{color:#4a6175!important}
+#shd-fire-page[data-theme="light"] .fire-episode-card,
+#shd-fire-page[data-theme="light"] .fire-archive-card,
+#shd-fire-page[data-theme="light"] .fire-linked-card,
+#shd-fire-page[data-theme="light"] .fire-step,
+#shd-fire-page[data-theme="light"] .fire-access-card,
+#shd-fire-page[data-theme="light"] .fire-faq details{background:linear-gradient(145deg,rgba(255,255,255,.96),rgba(235,242,247,.93) 68%,rgba(248,242,235,.92))!important;border-color:rgba(45,79,106,.20)!important;box-shadow:0 13px 28px rgba(31,59,80,.11),inset 0 1px 0 rgba(255,255,255,.95)!important}
+#shd-fire-page[data-theme="light"] .fire-episode-card:hover,
+#shd-fire-page[data-theme="light"] .fire-archive-card:hover,
+#shd-fire-page[data-theme="light"] .fire-linked-card:hover,
+#shd-fire-page[data-theme="light"] .fire-step:hover,
+#shd-fire-page[data-theme="light"] .fire-access-card:hover,
+#shd-fire-page[data-theme="light"] .fire-faq details:hover{box-shadow:0 22px 40px rgba(31,59,80,.18),inset 0 1px 0 #fff!important}
+#shd-fire-page[data-theme="light"] .fire-episode-row{background:linear-gradient(145deg,#fff,#edf3f7)!important;border-color:rgba(45,76,101,.16)!important}
+#shd-fire-page[data-theme="light"] .fire-note{background:linear-gradient(110deg,rgba(237,189,104,.15),rgba(255,255,255,.72))!important;border-color:rgba(169,109,22,.22)!important;color:#526779!important}
+#shd-fire-page[data-theme="light"] .fire-note strong{color:#20364a!important}
+#shd-fire-page[data-theme="light"] .fire-faq summary{color:#18354c!important}
+#shd-fire-page[data-theme="light"] .fire-faq-answer{color:#4e6478!important}
+#shd-fire-page[data-theme="light"] .fire-faq-answer strong{color:#18354c!important}
+#shd-fire-page[data-theme="light"] .fire-inline-link{color:#85510b!important}
+#shd-fire-page[data-theme="light"] .fire-footer{background:rgba(247,250,252,.82)!important;border-color:rgba(43,75,99,.20)!important;box-shadow:0 18px 42px rgba(23,47,66,.12)!important}
+#shd-fire-page[data-theme="light"] .fire-footer small{color:#536b7e!important}
+#shd-fire-page[data-theme="light"] .fire-footer-links{color:#29445a!important}
+#shd-fire-page[data-theme="light"] .fire-backtop{background:linear-gradient(145deg,#fff,#e7eef4)!important;color:#173b57!important;border-color:rgba(36,74,103,.38)!important;box-shadow:0 12px 30px rgba(23,47,66,.24),inset 0 1px 0 #fff!important}
+
+/* Responsive layout: keep floating surfaces and full-width panorama on phones. */
+@media(max-width:900px){
+  #shd-fire-page .fire-nav{align-items:flex-start!important;flex-direction:column!important;padding:12px 0!important}
+  #shd-fire-page .fire-menu{justify-content:flex-start!important;gap:12px 16px!important}
+  #shd-fire-page .fire-hero{grid-template-columns:1fr!important}
+  #shd-fire-page .fire-hero-side{min-height:220px!important}
+}
+@media(max-width:680px){
+  #shd-fire-page{background-attachment:scroll!important;background-position:center,center,center 48%!important}
+  #shd-fire-page[data-theme="light"]{background-attachment:scroll!important}
+  #shd-fire-page .fire-wrap{width:calc(100% - 28px)!important}
+  #shd-fire-page .fire-brand img{width:48px!important;height:48px!important;flex-basis:48px!important}
+  #shd-fire-page .fire-brand-name{font-size:12px!important}
+  #shd-fire-page .fire-brand-sub{font-size:9px!important;letter-spacing:.08em!important}
+  #shd-fire-page .fire-menu{font-size:11px!important;gap:9px 14px!important}
+  #shd-fire-page .fire-menu-cta{padding:7px 11px!important}
+  #shd-fire-page .fire-theme-toggle{min-height:32px!important;padding:6px 9px!important;font-size:10px!important}
+  #shd-fire-page .fire-breadcrumbs{padding-top:15px!important;font-size:10px!important}
+  #shd-fire-page .fire-hero{grid-template-columns:1fr!important;gap:15px!important;padding:24px 0 38px!important}
+  #shd-fire-page .fire-hero-main{padding:22px 18px!important;border-radius:19px!important}
+  #shd-fire-page .fire-title{font-size:clamp(40px,11vw,58px)!important}
+  #shd-fire-page .fire-lead{font-size:15px!important}
+  #shd-fire-page .fire-section{padding:25px 0 31px!important}
+  #shd-fire-page .fire-panel{padding:21px 17px!important;border-radius:21px!important}
+  #shd-fire-page .fire-section-head{display:block!important;margin-bottom:17px!important;padding-bottom:14px!important}
+  #shd-fire-page .fire-section-head p{margin-top:8px!important}
+  #shd-fire-page .fire-episode-grid,#shd-fire-page .fire-episode-list,#shd-fire-page .fire-archive-grid,#shd-fire-page .fire-linked-grid,#shd-fire-page .fire-access-grid{grid-template-columns:1fr!important}
+  #shd-fire-page .fire-episode-card,#shd-fire-page .fire-archive-card,#shd-fire-page .fire-access-card{padding:16px!important}
+  #shd-fire-page .fire-steps{grid-template-columns:1fr!important}
+  #shd-fire-page .fire-step{padding:15px!important}
+  #shd-fire-page .fire-actions{flex-direction:column!important}
+  #shd-fire-page .fire-actions .fire-btn{width:100%!important}
+  #shd-fire-page .fire-footer{width:calc(100% - 28px)!important;padding:17px 16px!important;margin-bottom:15px!important}
+  #shd-fire-page .fire-footer-row{display:block!important}
+  #shd-fire-page .fire-footer-links{margin-top:12px!important;gap:12px!important}
+}
+@media(prefers-reduced-motion:reduce){#shd-fire-page *{scroll-behavior:auto!important;transition:none!important}}
+</style>
+
+<div id="shd-fire-page" data-theme="dark">
+  <header class="fire-header" id="fire-top">
+    <div class="fire-wrap fire-nav">
+      <a class="fire-brand" href="https://shadinsky.ru/shadinsky" aria-label="Главная страница проекта «Озвучено по версии Шадинского»">
+        <img src="https://optim.tildacdn.com/tila6264-6539-4163-b166-306530626535/-/resize/640x/-/format/webp/brand-logo.webp" alt="Логотип «Озвучено по версии Шадинского»" width="46" height="46" decoding="async">
+        <span class="fire-brand-name">Студия перевода и озвучки<span class="fire-brand-sub">Chicago Fire · 15 сезон</span></span>
+      </a>
+      <nav class="fire-menu" aria-label="Навигация по странице">
+        <a href="#fire-episodes">Серии</a>
+        <a href="#fire-archive">Архив</a>
+        <a href="#fire-howto">Как смотреть</a>
+        <a href="#fire-access">Подписка</a>
+        <a class="fire-menu-cta" href="https://shadinsky.ru/donate">Оформить доступ ↗</a>
+        <button class="fire-theme-toggle" type="button" id="fire-theme-toggle" aria-label="Включить светлую тему" aria-pressed="false" title="Переключить тему"><span class="fire-theme-icon" aria-hidden="true">☀</span><span class="fire-theme-label">Светлая тема</span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="fire-wrap">
+      <nav class="fire-breadcrumbs" aria-label="Хлебные крошки"><a href="https://shadinsky.ru/shadinsky">Главная</a><span>›</span>Пожарные Чикаго</nav>
+      <section class="fire-hero" aria-labelledby="fire-title">
+        <div class="fire-hero-main">
+          <div class="fire-kicker">Chicago Fire · сезон 15</div>
+          <h1 class="fire-title" id="fire-title">Пожарные <span>Чикаго</span></h1>
+          <p class="fire-lead">Пятнадцатый сезон сериала в русской озвучке проекта «Озвучено по версии Шадинского». Здесь собраны сведения о сериях, предыдущих сезонах и способах просмотра.</p>
+          <div class="fire-meta"><span class="fire-pill">Chicago Fire</span><span class="fire-pill">Сезон 15</span><span class="fire-pill">Русская озвучка</span></div>
+          <div class="fire-actions"><a class="fire-btn fire-btn-primary" href="#fire-access">Оформить подписку</a><a class="fire-btn fire-btn-secondary" href="#fire-episodes">Перейти к сериям ↓</a><a class="fire-btn fire-btn-secondary" href="#fire-howto">Как получить доступ</a></div>
+        </div>
+        <aside class="fire-hero-side" aria-label="Информация о сезоне">
+          <div class="fire-side-top">Текущий сезон</div>
+          <div class="fire-season-num" aria-hidden="true">15</div>
+          <div><div class="fire-side-title">Chicago Fire</div><div class="fire-side-note">Серии добавляются по мере выхода и готовности русской версии.</div></div>
+          <div class="fire-side-bottom">После подтверждения поддержки доступ направляется через закрытый Telegram-канал.</div>
+        </aside>
+      </section>
+    </div>
+
+    <section class="fire-section" id="fire-episodes">
+      <div class="fire-wrap"><div class="fire-panel">
+        <div class="fire-section-head"><div><div class="fire-kicker">Сезон 15</div><h2>Серии и доступ</h2></div><p>Условия для первых восьми серий и для дальнейших выпусков сезона.</p></div>
+        <div class="fire-episode-grid">
+          <article class="fire-episode-card">
+            <div class="fire-episode-top"><span class="fire-episode-range">15×01 — 15×08</span><span class="fire-status">Бонусные серии</span></div>
+            <h3>Первые восемь серий</h3>
+            <p>Предоставляются в подарок при поддержке серий начиная с 9-й. Условие действует до 31 марта 2027 года.</p>
+          </article>
+          <article class="fire-episode-card">
+            <div class="fire-episode-top"><span class="fire-episode-range">15×09 и далее</span><span class="fire-status is-schedule">Следующие выпуски</span></div>
+            <h3>Продолжение сезона</h3>
+            <p>Для получения доступа к новым сериям выберите пакет «Пожарные Чикаго» или общий пакет двух сериалов.</p>
+          </article>
+        </div>
+        <div class="fire-note"><strong>Список эфирных эпизодов:</strong> даты относятся к показу оригинальных серий на NBC. Это не отметка о готовности русской озвучки: наличие конкретного выпуска в проекте уточняйте в Telegram до перевода.</div>
+        <div class="fire-episode-list" aria-label="Эпизоды 15 сезона и даты выхода">
+          <div class="fire-episode-row"><span class="fire-episode-number">15×01</span><div class="fire-episode-info"><strong title="New Blood">Свежая кровь</strong><span>7 октября 2026</span></div></div>
+          <div class="fire-episode-row"><span class="fire-episode-number">15×02</span><div class="fire-episode-info"><strong title="Rattle the Cage">Встряхнуть клетку</strong><span>14 октября 2026</span></div></div>
+          <div class="fire-episode-row"><span class="fire-episode-number">15×03</span><div class="fire-episode-info"><strong title="Take the Hit">Принять удар</strong><span>21 октября 2026</span></div></div>
+          <div class="fire-episode-row"><span class="fire-episode-number">15×04</span><div class="fire-episode-info"><strong title="A Perfect Arson">Идеальный поджог</strong><span>28 октября 2026</span></div></div>
+          <div class="fire-episode-row"><span class="fire-episode-number">15×05</span><div class="fire-episode-info"><strong title="Three Hundred">Триста</strong><span>4 ноября 2026</span></div></div>
+          <div class="fire-episode-row"><span class="fire-episode-number">15×06</span><div class="fire-episode-info"><strong title="Over the Edge">За гранью</strong><span>11 ноября 2026</span></div></div>
+          <div class="fire-episode-row"><span class="fire-episode-number">15×07</span><div class="fire-episode-info"><strong title="No Love Lost">Терпеть друг друга не могут</strong><span>18 ноября 2026</span></div></div>
+          <div class="fire-episode-row"><span class="fire-episode-number">15×08</span><div class="fire-episode-info"><strong title="Sanctuary">Убежище</strong><span>9 декабря 2026 · финал первой части сезона</span></div></div>
+        </div>
+        <div class="fire-next-episode"><strong>Следующая серия по текущему расписанию:</strong> 15×09 «Пожарная часть 2.0» — 6 января 2027 года. Дата выхода может измениться.</div>
+      </div></div>
+    </section>
+
+    <section class="fire-section" id="fire-archive">
+      <div class="fire-wrap"><div class="fire-panel">
+        <div class="fire-section-head"><div><div class="fire-kicker">Архив</div><h2>Предыдущие сезоны</h2></div><p>Если нужен не текущий сезон, сначала уточните наличие нужных серий и условия доступа.</p></div>
+        <div class="fire-archive-grid">
+          <article class="fire-archive-card"><h3>Сезон 14 и более ранние</h3><p>Архивные сезоны доступны по запросу. Напишите, какой сезон и какие серии нужны; поддержка подтвердит наличие и действующие условия.</p><a class="fire-inline-link" href="https://t.me/shadinsky_podpiska" target="_blank" rel="noopener">Уточнить наличие в Telegram ↗</a></article>
+          <article class="fire-archive-card"><h3>Кроссоверы One Chicago</h3><p>Если сюжет продолжается в «Полиции Чикаго» или «Медиках Чикаго», части кроссовера лучше смотреть в порядке выхода.</p><a class="fire-inline-link" href="https://shadinsky.ru/chicago_pd">Перейти к «Полиции Чикаго» ↗</a></article>
+        </div>
+        <div class="fire-linked-grid" style="margin-top:13px">
+          <a class="fire-linked-card" href="https://shadinsky.ru/chicago_pd"><span><strong>Полиция Чикаго · 14 сезон</strong><span>Связанный сериал текущего сезона</span></span><b aria-hidden="true">→</b></a>
+          <a class="fire-linked-card" href="https://shadinsky.ru/"><span><strong>Пакеты поддержки</strong><span>Условия просмотра и варианты для одного или двух сериалов</span></span><b aria-hidden="true">→</b></a>
+        </div>
+      </div></div>
+    </section>
+
+    <section class="fire-section" id="fire-howto">
+      <div class="fire-wrap"><div class="fire-panel">
+        <div class="fire-section-head"><div><div class="fire-kicker">Просмотр</div><h2>Как получить серии</h2></div><p>После оформления доступ выдаётся через закрытый Telegram-канал. Серии можно смотреть онлайн или скачать.</p></div>
+        <div class="fire-steps">
+          <article class="fire-step"><h3>Выберите пакет</h3><p>Определитесь, нужен ли только 15 сезон «Пожарных Чикаго» или оба текущих сериала — вместе с «Полицией Чикаго».</p></article>
+          <article class="fire-step"><h3>Оформите поддержку</h3><p>Перейдите на страницу оформления и выберите соответствующий пакет и способ перевода.</p></article>
+          <article class="fire-step"><h3>Отправьте чек</h3><p>Напишите в Telegram, приложите подтверждение перевода и укажите выбранный пакет. После проверки вам направят ссылку на канал.</p></article>
+        </div>
+        <div class="fire-actions"><a class="fire-btn fire-btn-primary" href="https://shadinsky.ru/donate">Страница оформления ↗</a><a class="fire-btn fire-btn-secondary" href="https://t.me/shadinsky_podpiska" target="_blank" rel="noopener">Написать в поддержку ↗</a></div>
+      </div></div>
+    </section>
+
+    <section class="fire-section" id="fire-access">
+      <div class="fire-wrap"><div class="fire-panel">
+        <div class="fire-section-head"><div><div class="fire-kicker">Условия сезона 15</div><h2>Варианты поддержки</h2></div><p>Доступны отдельный пакет «Пожарные Чикаго» и общий пакет вместе с «Полицией Чикаго».</p></div>
+        <div class="fire-access-grid">
+          <article class="fire-access-card"><div class="fire-access-label">Один сериал</div><h3>Пожарные Чикаго · 15 сезон</h3><div class="fire-price">4 500 <small>₽</small></div><p>Пакет для просмотра пятнадцатого сезона «Пожарных Чикаго».</p><a class="fire-btn fire-btn-primary" href="https://shadinsky.ru/donate">Оформить поддержку ↗</a></article>
+          <article class="fire-access-card is-featured"><div class="fire-access-label">Два сериала</div><h3>Пожарные Чикаго 15 + Полиция Чикаго 14</h3><div class="fire-price">6 000 <small>₽</small></div><p>Общий пакет для просмотра обоих текущих сериалов вселенной Чикаго.</p><a class="fire-btn fire-btn-primary" href="https://shadinsky.ru/donate">Оформить общий пакет ↗</a></article>
+        </div>
+        <div class="fire-note"><strong>Бонус:</strong> первые восемь серий соответствующего сезона предоставляются в подарок при поддержке серий начиная с 9-й и до 31 марта 2027 года. Перед переводом ознакомьтесь с полными условиями на странице оформления.</div>
+      </div></div>
+    </section>
+
+    <section class="fire-section" id="fire-faq">
+      <div class="fire-wrap"><div class="fire-panel">
+        <div class="fire-section-head"><div><div class="fire-kicker">Помощь зрителям</div><h2>Частые вопросы</h2></div><p>Подписка на текущие серии, прошлые сезоны, кроссоверы, просмотр и поддержка проекта</p></div>
+        <div class="fire-faq">
+          <details><summary>Как посмотреть Пожарные Чикаго 15 и Полиция Чикаго 14 серии 1–8</summary><div class="fire-faq-answer">
+            <p>При поддержке серий с 9-й и до конца марта первые восемь серий соответствующего сезона предоставляются в подарок.</p>
+            <ul><li>один сериал на выбор — <strong>4 500 ₽</strong>;</li><li>оба сериала — <strong>6 000 ₽</strong>.</li></ul>
+            <p>Серии доступны после подтверждения поддержки. Перед переводом проверьте выбранный пакет и актуальные условия на странице оформления.</p>
+            <p><a href="https://shadinsky.ru/">Все пакеты поддержки →</a> · <a href="https://shadinsky.ru/donate" rel="noopener" target="_blank">Перейти к оформлению →</a></p>
+          </div></details>
+          <details><summary>Как посмотреть Пожарные Чикаго 14 и Полиция Чикаго 13</summary><div class="fire-faq-answer">
+            <p>Для предыдущих сезонов на сайте указаны следующие варианты поддержки:</p>
+            <ul><li>один сериал на выбор — <strong>1 200 ₽</strong>;</li><li>оба сериала — <strong>2 000 ₽</strong>.</li></ul>
+            <p>Перед переводом напишите в поддержку и подтвердите наличие нужного сезона. После подтверждения можно перейти к способам оплаты.</p>
+            <p><a href="https://t.me/shadinsky_podpiska" rel="noopener" target="_blank">Уточнить наличие в Telegram →</a> · <a href="https://shadinsky.ru/donate" rel="noopener" target="_blank">Способы оплаты →</a></p>
+          </div></details>
+          <details><summary>Где можно посмотреть серии?</summary><div class="fire-faq-answer">
+            <p>После подтверждения поддержки зрителю направляется ссылка на соответствующий закрытый Telegram-канал — в зависимости от выбранного сериала и сезона.</p>
+            <p>Серии можно смотреть онлайн или скачать. Полученные серии остаются доступны зрителю согласно условиям выбранного предложения.</p>
+            <p><a href="https://t.me/shadinsky_podpiska" rel="noopener" target="_blank">Связаться с поддержкой →</a></p>
+          </div></details>
+          <details><summary>Как посмотреть сезоны Чикаго 2012–2025</summary><div class="fire-faq-answer">
+            <p>Для более раннего архива на исходной странице были указаны пакетные варианты поддержки:</p>
+            <ul><li>один сезон — <strong>1 000 ₽</strong>;</li><li>два сезона — <strong>1 500 ₽</strong>;</li><li>три сезона — <strong>2 000 ₽</strong>;</li><li>пять сезонов — <strong>3 000 ₽</strong>.</li></ul>
+            <p>Напишите, какие именно сериалы и сезоны вам нужны. Поддержка проверит наличие и подтвердит актуальную сумму до перевода.</p>
+            <p><a href="https://t.me/shadinsky_podpiska" rel="noopener" target="_blank">Запросить нужные сезоны →</a></p>
+          </div></details>
+          <details><summary>Как посмотреть кроссовер «Март 2026»?</summary><div class="fire-faq-answer">
+            <p>На исходной странице для этого кроссовера были указаны такие варианты поддержки:</p>
+            <ul><li>одна серия кроссовера — <strong>600 ₽</strong>;</li><li>две серии — <strong>1 000 ₽</strong>.</li></ul>
+            <p>Поскольку кроссовер относится к архиву, сначала уточните доступность и актуальные условия у поддержки.</p>
+            <p><a href="https://t.me/shadinsky_podpiska" rel="noopener" target="_blank">Уточнить в Telegram →</a></p>
+          </div></details>
+          <details><summary>Как посмотреть любой другой кроссовер?</summary><div class="fire-faq-answer">
+            <p>В исходных условиях были указаны следующие варианты:</p>
+            <ul><li>одна серия — <strong>600 ₽</strong>;</li><li>две серии — <strong>1 000 ₽</strong>;</li><li>три серии — <strong>1 300 ₽</strong>.</li></ul>
+            <p>Наличие конкретного кроссовера и действующую стоимость необходимо подтвердить до перевода.</p>
+            <p><a href="https://t.me/shadinsky_podpiska" rel="noopener" target="_blank">Уточнить наличие →</a></p>
+          </div></details>
+          <details><summary>Я ваш фанат. Хочу лучшего предложения!</summary><div class="fire-faq-answer">
+            <p>В прежних условиях для большой поддержки проекта были предусмотрены особые варианты:</p>
+            <ul><li>от <strong>15 000 ₽</strong> — сезоны 2024/25 или 2025/26 и видео с пожеланиями по версии Шадинского;</li><li>от <strong>20 000 ₽</strong> — сезоны 2022–2025 и видео с пожеланиями;</li><li>от <strong>50 000 ₽</strong> — пожизненная поддержка новых сезонов, прошлые сезоны и видео с пожеланиями.</li></ul>
+            <p>Эти специальные предложения требуют подтверждения актуальности и состава до оплаты.</p>
+            <p><a href="https://t.me/shadinsky_podpiska" rel="noopener" target="_blank">Обсудить индивидуальные условия →</a></p>
+          </div></details>
+          <details><summary>Ничего не понятно. Можно поподробнее?</summary><div class="fire-faq-answer">
+            <p>Напишите в техническую поддержку. Укажите, какой сериал или сезон хотите посмотреть, и что именно осталось непонятно. Вам помогут выбрать подходящий вариант и объяснят порядок получения доступа.</p>
+            <p><a href="https://t.me/shadinsky_podpiska" rel="noopener" target="_blank">Написать в техподдержку →</a></p>
+          </div></details>
+          <details><summary>ХОЧУ ЗАДОНАТИТЬ! ДАЙТЕ РЕКВИЗИТЫ!</summary><div class="fire-faq-answer">
+            <p>Перейдите на официальную страницу оформления: там размещаются актуальные способы поддержки и реквизиты. Не используйте реквизиты из старых публикаций или пересланных сообщений — перед переводом сверьте сумму, способ оплаты и условия.</p>
+            <p>Учитывайте возможную комиссию банка или платёжного сервиса. Если есть сомнения, сначала уточните детали у поддержки.</p>
+            <p><a href="https://shadinsky.ru/donate" rel="noopener" target="_blank">Перейти к оформлению и реквизитам →</a> · <a href="https://t.me/shadinsky_podpiska" rel="noopener" target="_blank">Задать вопрос →</a></p>
+          </div></details>
+          <details><summary>Что такое донат?</summary><div class="fire-faq-answer">
+            <p>Донат — добровольная финансовая поддержка проекта «Озвучено по версии Шадинского». Она помогает продолжать работу над переводом, адаптацией, записью голосов, монтажом и постпродакшном.</p>
+            <p>Перед поддержкой ознакомьтесь с условиями выбранного предложения: в них указано, какой контент и на каких условиях предоставляется. Если что-то непонятно, сначала обратитесь в поддержку.</p>
+            <p><a href="https://shadinsky.ru/donate" rel="noopener" target="_blank">Условия и оформление →</a></p>
+          </div></details>
+        </div>
+        <p class="fire-note">Стоимость и наличие архивных сезонов, кроссоверов и специальных предложений могут меняться. Перед переводом обязательно подтвердите актуальные условия у поддержки. Реквизиты публикуются на официальной странице оформления.</p>
+      </div></div>
+    </section>
+  </main>
+
+  <footer class="fire-footer"><div class="fire-wrap fire-footer-row"><small>© 2008–2026 «Озвучено по версии Шадинского»</small><nav class="fire-footer-links" aria-label="Дополнительная навигация"><a href="https://shadinsky.ru/shadinsky">Главная</a><a href="https://shadinsky.ru/">Пакеты поддержки</a><a href="https://shadinsky.ru/chicago_pd">Полиция Чикаго</a><a href="https://t.me/shadinsky_podpiska" target="_blank" rel="noopener">Telegram</a></nav></div></footer>
+  <button class="fire-backtop" id="fire-backtop" type="button" aria-label="Наверх" title="Наверх">↑</button>
+</div>
+
+<script id="shd-fire-page-script">
+(function(){
+  'use strict';
+  var root=document.getElementById('shd-fire-page');
+  if(!root || root.dataset.initialized==='true') return;
+  root.dataset.initialized='true';
+  var toggle=root.querySelector('#fire-theme-toggle');
+  var backtop=root.querySelector('#fire-backtop');
+  var storageKey='shd-home-theme';
+  function applyTheme(theme){
+    var light=theme==='light';
+    root.setAttribute('data-theme',light?'light':'dark');
+    if(toggle){
+      toggle.setAttribute('aria-pressed',light?'true':'false');
+      toggle.setAttribute('aria-label',light?'Включить тёмную тему':'Включить светлую тему');
+      toggle.setAttribute('title',light?'Переключить на тёмную тему':'Переключить на светлую тему');
+      var icon=toggle.querySelector('.fire-theme-icon');
+      var label=toggle.querySelector('.fire-theme-label');
+      if(icon) icon.textContent=light?'☾':'☀';
+      if(label) label.textContent=light?'Тёмная тема':'Светлая тема';
+    }
+  }
+  var saved='dark';
+  try{var stored=window.localStorage.getItem(storageKey);if(stored==='light'||stored==='dark')saved=stored;}catch(e){}
+  applyTheme(saved);
+  if(toggle){toggle.addEventListener('click',function(){var next=root.getAttribute('data-theme')==='light'?'dark':'light';applyTheme(next);try{window.localStorage.setItem(storageKey,next);}catch(e){}});}
+  function updateBacktop(){if(backtop)backtop.classList.toggle('is-visible',window.scrollY>420);}
+  window.addEventListener('scroll',updateBacktop,{passive:true});
+  updateBacktop();
+  if(backtop)backtop.addEventListener('click',function(){window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});});
+})();
+</script>
+<style id="shd-unified-header-typography-v1">
+/* SHADINSKY SHARED HEADER TYPOGRAPHY v1.0 — dimensions and menu layout untouched. */
+#shd-fire-page .fire-brand-name{font-family:Arial,Helvetica,sans-serif!important;font-size:13px!important;font-weight:800!important;letter-spacing:.02em!important;line-height:1.2!important}
+#shd-fire-page .fire-brand-sub{font-family:Arial,Helvetica,sans-serif!important;font-size:9px!important;font-weight:700!important;letter-spacing:.10em!important;line-height:1.25!important}
+#shd-fire-page .fire-menu{font-family:Arial,Helvetica,sans-serif!important;font-size:12px!important;font-weight:700!important;letter-spacing:0!important;line-height:1.25!important}
+#shd-fire-page .fire-menu-cta,#shd-fire-page .fire-theme-toggle{font-family:Arial,Helvetica,sans-serif!important;font-size:12px!important;font-weight:800!important;letter-spacing:0!important;line-height:1.15!important}
+</style>
