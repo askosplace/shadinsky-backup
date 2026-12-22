@@ -727,3 +727,24 @@
 }
 @media(prefers-reduced-motion:reduce){#shd-viewer-root .svr-backtop{transition:none!important}}
 </style>
+
+<style id="shd-faq-flag-stripes-v1">
+/* Match the red-blue vertical FAQ accent used on /shadinsky. */
+#shd-viewer-root .svr-faq details{
+  position:relative!important;
+}
+#shd-viewer-root .svr-faq details:before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:0;
+  bottom:0;
+  width:3px;
+  background:linear-gradient(180deg,#e34d4e 0 48%,#4c9bd0 52% 100%);
+  pointer-events:none;
+  z-index:2;
+}
+#shd-viewer-root .svr-faq summary{
+  padding-left:27px!important;
+}
+</style>
