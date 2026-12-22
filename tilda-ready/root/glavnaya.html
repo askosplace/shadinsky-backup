@@ -623,12 +623,17 @@ document.addEventListener('DOMContentLoaded',t_setvisRecs);}})();</script></head
   padding:16px 18px!important;
 }
 #shd-viewer-root .svr-telegram-copy{
-  display:block!important;
+  display:flex!important;
   flex:1 1 auto!important;
+  flex-direction:column!important;
+  align-items:flex-start!important;
+  justify-content:center!important;
   min-width:0!important;
+  gap:5px!important;
 }
 #shd-viewer-root .svr-telegram-copy strong{
   display:block!important;
+  width:100%!important;
   margin:0!important;
   font-size:16px!important;
   line-height:1.25!important;
@@ -636,7 +641,8 @@ document.addEventListener('DOMContentLoaded',t_setvisRecs);}})();</script></head
 }
 #shd-viewer-root .svr-telegram-copy p{
   display:block!important;
-  margin:5px 0 0!important;
+  width:100%!important;
+  margin:0!important;
   font-size:11px!important;
   line-height:1.45!important;
   white-space:normal!important;
