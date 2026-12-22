@@ -184,20 +184,6 @@
   #shd-fire-page .fire-footer-links{margin-top:12px;gap:12px}
 }
 @media(prefers-reduced-motion:reduce){#shd-fire-page *{scroll-behavior:auto!important;transition:none!important}}
-/* FINAL HEADER GLASS OVERRIDE — stronger transparency, above Tilda defaults. */
-html body #shd-fire-page > header#fire-top.fire-header{
-  background:rgba(6,13,22,.42)!important;
-  background-image:none!important;
-  -webkit-backdrop-filter:blur(16px) saturate(1.2)!important;
-  backdrop-filter:blur(16px) saturate(1.2)!important;
-}
-html body #shd-fire-page[data-theme="light"] > header#fire-top.fire-header{
-  background:rgba(246,249,252,.58)!important;
-  background-image:none!important;
-}
-html body #shd-fire-page > header#fire-top.fire-header > .fire-wrap.fire-nav{
-  background:transparent!important;
-}
 </style>
 
 <style id="shd-fire-page-homepage-skin-v5">
@@ -766,5 +752,35 @@ html body #shd-fire-page > header#fire-top.fire-header > .fire-wrap.fire-nav{
 }
 #shd-fire-page .fire-access-card > .fire-btn{
   margin-top:auto!important;
+}
+</style>
+
+<style id="shd-fire-header-final-v2">
+/* One authoritative header rule, deliberately placed after every page stylesheet. */
+html body #shd-fire-page header#fire-top.fire-header{
+  background:rgba(6,13,22,.42)!important;
+  background-image:none!important;
+  border-bottom:1px solid rgba(237,189,104,.22)!important;
+  box-shadow:0 10px 32px rgba(0,0,0,.18)!important;
+  -webkit-backdrop-filter:blur(12px) saturate(1.12)!important;
+  backdrop-filter:blur(12px) saturate(1.12)!important;
+}
+html body #shd-fire-page[data-theme="light"] header#fire-top.fire-header{
+  background:rgba(246,249,252,.58)!important;
+  background-image:none!important;
+  border-bottom-color:rgba(36,59,80,.18)!important;
+  box-shadow:0 10px 32px rgba(32,54,73,.10)!important;
+}
+html body #shd-fire-page header#fire-top.fire-header .fire-nav{
+  background:transparent!important;
+  background-image:none!important;
+}
+/* Tilda's wrapper around this one T123 block must not add a pale backing layer. */
+html body .t-rec:has(#shd-fire-page),
+html body .t-rec:has(#shd-fire-page) .t123,
+html body .t-rec:has(#shd-fire-page) .t-container_100,
+html body .t-rec:has(#shd-fire-page) .t-width_100{
+  background:transparent!important;
+  background-image:none!important;
 }
 </style>
