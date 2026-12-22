@@ -1,67 +1,64 @@
-# Shadinsky website — Tilda deployment package
+# Shadinsky website — Tilda source package
 
 Canonical source repository: https://github.com/askosplace/shadinsky-backup
 
-## Four-page architecture
+## Current page map
 
-- `/` — viewer hub: current series, support packages, viewing steps, payment guidance and FAQ.
-- `/shadinsky` — studio and author homepage.
+- `/glavnaya` — viewer-facing home page. Current clean full-page Tilda export: `tilda-ready/root/glavnaya.html`.
+- `/shadinsky` — studio and author homepage. Current full-page export: `tilda-ready/studio/shadinsky.html`.
 - `/chicago_fire` — Chicago Fire page.
 - `/chicago_pd` — Chicago P.D. page.
 - `/donate` — payment methods and final payment instructions.
+- `/` — the earlier standalone viewer T123 implementation is retained separately in `tilda-ready/root/root-viewer-tilda-package.zip`; do not confuse it with the current `/glavnaya` export.
 
 ## Unified header typography
 
-All four pages use Roboto (with Arial / Helvetica fallback) for header typography. The Tilda project head already loads Roboto, so this update does not add another external font dependency.
+All current page headers use Roboto with Arial/Helvetica fallback. The studio and `/glavnaya` full-page exports load Roboto in their page head. The Chicago Fire and Chicago P.D. custom HTML blocks now load the same Roboto family using a CSS `@import` at the beginning of their first style block. This was necessary because their standalone Tilda blocks previously named Roboto in CSS but did not actually load the font, so browsers fell back to Arial.
 
-Typography values remain consistent: brand 13px/800, subtitle 9px/700, navigation 12px/700, CTA and theme controls 12px/800.
-- Brand name: 13px, weight 800, tracking 0.02em.
-- Brand subtitle: 9px, weight 700, tracking 0.10em.
-- Navigation: 12px, weight 700.
-- Header CTA and theme control: 12px, weight 800.
-
-The shared Roboto standard is applied to the studio, Chicago Fire, Chicago P.D. and root viewer headers. Logo dimensions, header height, menu arrangement, responsive breakpoints, page content and visual systems are preserved.
+Header typography values are consistent: brand 13px/800, subtitle 9px/700, navigation 12px/700, CTA and theme controls 12px/800. Logo dimensions, header height, menu layout and responsive breakpoints are not changed by the font-loading fix.
 
 ## Tilda-ready files
 
-### Root viewer page `/`
-- `tilda-ready/root/root-viewer-tilda-package.zip` — contains the complete `root-viewer-tilda-t123.html` T123 code file. Download and extract before pasting into Tilda.
-- A direct HTML download is also provided in this ChatGPT conversation.
+### Viewer home page `/glavnaya`
+- `tilda-ready/root/glavnaya.html` — clean full-page export of the current Tilda page. This is a source/reference export, not a single T123 block to paste as-is into one block.
+- `tilda-ready/root/header-typography-override.html` — standalone typography override retained for the older root T123 implementation only.
+- `tilda-ready/root/root-viewer-tilda-package.zip` — earlier standalone root-viewer T123 implementation; retained for rollback/reference.
 
-For this typography update, keep the current root viewer block and add the separate T123 block `tilda-ready/root/header-typography-override.html` after it. This small override changes only the root header typography; it does not replace the viewer page or its ZIP package. Do not remove page SEO settings, Tilda counters, analytics or unrelated global blocks.
+The original upload named `tilda-ready/studio/glavnaya.html` accidentally contained a truncated copy of the studio page followed by the complete Glavnaya page and a leftover studio tail. It has been split: the clean Glavnaya document now lives at `tilda-ready/root/glavnaya.html`. Git history preserves the original upload.
 
 ### Studio page `/shadinsky`
-Paste these five files in this exact order, replacing the contents of the five existing T123 blocks:
-1. `tilda-ready/studio/01-global-css-part-a.html` — `rec2981947901`
-2. `tilda-ready/studio/02-global-css-part-b.html` — `rec7107799201`
-3. `tilda-ready/studio/03-main-page-content.html` — `rec7107802001`
-4. `tilda-ready/studio/04-video-library.html` — `rec7111879201`
-5. `tilda-ready/studio/05-theme-overrides-and-interactions.html` — `rec7107809501`
+- `tilda-ready/studio/shadinsky.html` — current full-page Tilda export and canonical source for future edits to the published studio page.
+- The five Tilda block excerpts remain available for targeted changes to the existing custom blocks, in this exact order:
+  1. `tilda-ready/studio/01-global-css-part-a.html` — `rec2981947901`
+  2. `tilda-ready/studio/02-global-css-part-b.html` — `rec7107799201`
+  3. `tilda-ready/studio/03-main-page-content.html` — `rec7107802001`
+  4. `tilda-ready/studio/04-video-library.html` — `rec7111879201`
+  5. `tilda-ready/studio/05-theme-overrides-and-interactions.html` — `rec7107809501`
+
+Use the full-page export as the current reference. Use the five excerpts only when changing the corresponding existing Tilda blocks; do not paste the whole full-page export into a single T123 block.
 
 ### Chicago Fire `/chicago_fire`
-- `tilda-ready/chicago-fire/chicago-fire.html` — full HTML/CSS/JS for the page's custom Tilda HTML block.
+- `tilda-ready/chicago-fire/chicago-fire.html` — complete code for the page's custom HTML/T123 block. It now imports Roboto itself.
 
 ### Chicago P.D. `/chicago_pd`
-- `tilda-ready/chicago-pd/chicago-pd.html` — full HTML/CSS/JS for the page's custom Tilda HTML block.
+- `tilda-ready/chicago-pd/chicago-pd.html` — complete code for the page's custom HTML/T123 block. It now imports Roboto itself.
 
-The exported Chicago HTML files do not contain their Tilda record IDs. Locate the corresponding custom HTML/T123 code block by comparing its existing content in Tilda; do not infer a record ID.
+The Chicago exports do not include their Tilda record IDs. Locate the corresponding custom HTML/T123 block by matching its existing contents in Tilda; do not infer a record ID.
 
 ## Source and rollback
 
-Full page source files remain at the repository root:
-- `website 2.0_1.html`
-- `chicago-fire-15-homepage-style-v6.html`
-- `chicago-pd-14-homepage-style-v2-logo-link.html`
+- `tilda-ready/studio/shadinsky.html` and `tilda-ready/root/glavnaya.html` are the current full-page source exports for their respective pages.
+- `website 2.0_1.html` is an earlier studio source snapshot; use `tilda-ready/studio/shadinsky.html` as the current baseline.
+- `chicago-fire-15-homepage-style-v6.html` mirrors the current Chicago Fire block source.
+- `chicago-pd-14-homepage-style-v2-logo-link.html` mirrors the current Chicago P.D. block source.
+- Pre-unified-header snapshot branch: `backup/pre-unified-header-2026-12-22`.
 
-A pre-update snapshot branch is preserved:
-`backup/pre-unified-header-2026-12-22`
-
-Git history keeps all prior commits. A GitHub commit does not publish to Tilda: copy the matching code into Tilda and publish manually.
+Git history preserves previous versions. A GitHub commit does not publish to Tilda; page changes must still be copied into Tilda and published there.
 
 ## Important links
 
+- Viewer home: https://shadinsky.ru/glavnaya
 - Studio: https://shadinsky.ru/shadinsky
-- Viewer hub: https://shadinsky.ru/
 - Chicago Fire: https://shadinsky.ru/chicago_fire
 - Chicago P.D.: https://shadinsky.ru/chicago_pd
 - Payments: https://shadinsky.ru/donate
@@ -69,4 +66,4 @@ Git history keeps all prior commits. A GitHub commit does not publish to Tilda: 
 
 ## Verification
 
-Source-level checks include page structure, page-specific IDs, unchanged scripts, current internal routes and the unified header typography. Recheck published Tilda pages on desktop and mobile in both themes after installation.
+Source-level checks include page boundaries, page-specific root IDs, current internal routes and header typography. After deploying changed files, verify the published pages on desktop and mobile, in both light and dark themes.
