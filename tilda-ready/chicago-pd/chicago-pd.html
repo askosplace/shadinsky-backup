@@ -787,3 +787,24 @@ html body .t-rec:has(#shd-pd-page) .t-width_100{
   background-image:none!important;
 }
 </style>
+
+<style id="pd-faq-flag-stripes-v1">
+/* Match the red-blue vertical FAQ accent used on /shadinsky. */
+#shd-pd-page .pd-faq details{
+  position:relative!important;
+}
+#shd-pd-page .pd-faq details:before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:0;
+  bottom:0;
+  width:3px;
+  background:linear-gradient(180deg,#e34d4e 0 48%,#4c9bd0 52% 100%);
+  pointer-events:none;
+  z-index:2;
+}
+#shd-pd-page .pd-faq summary{
+  padding-left:27px!important;
+}
+</style>
