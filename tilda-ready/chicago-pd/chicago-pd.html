@@ -570,6 +570,18 @@
         <div class="pd-access-grid">
           <article class="pd-access-card"><div class="pd-access-label">Один сериал</div><h3>Полиция Чикаго · 14 сезон</h3><div class="pd-price">4 500 <small>₽</small></div><p>Пакет для просмотра четырнадцатого сезона «Полиции Чикаго».</p><a class="pd-btn pd-btn-primary" href="https://shadinsky.ru/donate">Оформить поддержку ↗</a></article>
           <article class="pd-access-card is-featured"><div class="pd-access-label">Два сериала</div><h3>Пожарные Чикаго 15 + Полиция Чикаго 14</h3><div class="pd-price">6 000 <small>₽</small></div><p>Общий пакет для просмотра обоих текущих сериалов вселенной Чикаго.</p><a class="pd-btn pd-btn-primary" href="https://shadinsky.ru/donate">Оформить общий пакет ↗</a></article>
+          <article class="pd-access-card is-king">
+            <div class="pd-access-label">Максимальная поддержка</div>
+            <h3>Chicago King</h3>
+            <div class="pd-price">12 000 <small>₽</small></div>
+            <p>Пакет для тех, кто хочет поддержать оба проекта на максимальном уровне.</p>
+            <ul class="pd-access-benefits">
+              <li>Оба сериала Чикаго</li>
+              <li>Статус «Топ Донатер»</li>
+              <li>Дополнительные привилегии поддержки</li>
+            </ul>
+            <a class="pd-btn pd-btn-primary" href="https://shadinsky.ru/donate">Стать Chicago King ↗</a>
+          </article>
         </div>
         <div class="pd-note"><strong>Бонус:</strong> первые восемь серий соответствующего сезона предоставляются в подарок при поддержке серий начиная с 9-й и до 31 марта 2027 года. Перед переводом ознакомьтесь с полными условиями на странице оформления.</div>
       </div></div>
@@ -682,4 +694,53 @@
 #shd-pd-page .pd-brand-sub{font-family:'Roboto',Arial,Helvetica,sans-serif!important;font-size:9px!important;font-weight:700!important;letter-spacing:.10em!important;line-height:1.25!important}
 #shd-pd-page .pd-menu{font-family:'Roboto',Arial,Helvetica,sans-serif!important;font-size:12px!important;font-weight:700!important;letter-spacing:0!important;line-height:1.25!important}
 #shd-pd-page .pd-menu-cta,#shd-pd-page .pd-theme-toggle{font-family:'Roboto',Arial,Helvetica,sans-serif!important;font-size:12px!important;font-weight:800!important;letter-spacing:0!important;line-height:1.15!important}
+</style>
+ 
+<style id="shd-pd-chicago-king-card-v1">
+/* Chicago King support tier. Isolated to the access cards only. */
+#shd-pd-page .pd-access-grid{
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+}
+#shd-pd-page .pd-access-card.is-king{
+  border-color:rgba(237,189,104,.78)!important;
+  background:linear-gradient(145deg,rgba(237,189,104,.13),rgba(255,255,255,.035) 62%,rgba(0,0,0,.13))!important;
+  box-shadow:0 20px 42px rgba(0,0,0,.28),inset 0 0 0 1px rgba(237,189,104,.17)!important;
+}
+#shd-pd-page .pd-access-card.is-king .pd-access-label{
+  color:#f1c979!important;
+}
+#shd-pd-page .pd-access-card.is-king:before{
+  opacity:1!important;
+  background:linear-gradient(90deg,transparent,#e7b85f,#fff0c2,#e7b85f,transparent)!important;
+}
+#shd-pd-page .pd-access-benefits{
+  display:grid!important;
+  gap:6px!important;
+  margin:0 0 15px!important;
+  padding:0 0 0 17px!important;
+  color:var(--pd-muted)!important;
+  font-size:11px!important;
+  line-height:1.5!important;
+}
+#shd-pd-page[data-theme="light"] .pd-access-card.is-king{
+  background:linear-gradient(145deg,#fff8e9,#f2f5f7 65%,#fff)!important;
+  border-color:rgba(169,109,22,.55)!important;
+  box-shadow:0 17px 34px rgba(31,59,80,.15),inset 0 1px 0 #fff!important;
+}
+#shd-pd-page[data-theme="light"] .pd-access-card.is-king .pd-access-label{
+  color:#75440b!important;
+}
+#shd-pd-page[data-theme="light"] .pd-access-benefits{
+  color:#40566a!important;
+}
+@media(max-width:900px){
+  #shd-pd-page .pd-access-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  }
+}
+@media(max-width:620px){
+  #shd-pd-page .pd-access-grid{
+    grid-template-columns:1fr!important;
+  }
+}
 </style>
