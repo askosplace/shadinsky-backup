@@ -12,13 +12,15 @@ Canonical source repository: https://github.com/askosplace/shadinsky-backup
 
 ## Unified header typography
 
-All four pages use Arial / Helvetica with the same header typography:
+All four pages use Roboto (with Arial / Helvetica fallback) for header typography. The Tilda project head already loads Roboto, so this update does not add another external font dependency.
+
+Typography values remain consistent: brand 13px/800, subtitle 9px/700, navigation 12px/700, CTA and theme controls 12px/800.
 - Brand name: 13px, weight 800, tracking 0.02em.
 - Brand subtitle: 9px, weight 700, tracking 0.10em.
 - Navigation: 12px, weight 700.
 - Header CTA and theme control: 12px, weight 800.
 
-Only typography and explicitly identified obsolete routes were changed. Logo dimensions, header height, menu arrangement, responsive breakpoints, page-specific content and visual systems are preserved.
+The shared Roboto standard is applied to the studio, Chicago Fire, Chicago P.D. and root viewer headers. Logo dimensions, header height, menu arrangement, responsive breakpoints, page content and visual systems are preserved.
 
 ## Tilda-ready files
 
@@ -26,7 +28,7 @@ Only typography and explicitly identified obsolete routes were changed. Logo dim
 - `tilda-ready/root/root-viewer-tilda-package.zip` — contains the complete `root-viewer-tilda-t123.html` T123 code file. Download and extract before pasting into Tilda.
 - A direct HTML download is also provided in this ChatGPT conversation.
 
-Replace the old root-page content with this block only after identifying the old content blocks in Tilda. Do not remove page SEO settings, Tilda counters, analytics or unrelated global blocks.
+For this typography update, keep the current root viewer block and add the separate T123 block `tilda-ready/root/header-typography-override.html` after it. This small override changes only the root header typography; it does not replace the viewer page or its ZIP package. Do not remove page SEO settings, Tilda counters, analytics or unrelated global blocks.
 
 ### Studio page `/shadinsky`
 Paste these five files in this exact order, replacing the contents of the five existing T123 blocks:
