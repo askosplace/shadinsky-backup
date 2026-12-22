@@ -21,6 +21,7 @@ Navigation typography values are consistent: brand 13px/800, subtitle 9px/700, n
 
 ### Viewer home page `/glavnaya`
 - `tilda-ready/root/glavnaya.html` — clean full-page export of the current Tilda page. This is a source/reference export, not a single T123 block to paste as-is into one block.
+- `tilda-ready/root/glavnaya-hero-impact-override.html` — small CSS fragment for the existing T123 block `rec7144610001`; add it inside that block if updating only the hero heading font.
 - `tilda-ready/root/header-typography-override.html` — standalone typography override retained for the older root T123 implementation only.
 - `tilda-ready/root/root-viewer-tilda-package.zip` — earlier standalone root-viewer T123 implementation; retained for rollback/reference.
 

@@ -28,3 +28,9 @@
   font-family:'Roboto',Arial,Helvetica,sans-serif!important;font-size:12px!important;font-weight:800!important;
   letter-spacing:0!important;line-height:1.15!important;
 }
+
+/* Shared display face for the main hero headings on the studio and viewer pages. */
+#shd-home .shd-home-h1,
+#shd-viewer-root h1.svr-h1{
+  font-family:Impact,"Arial Narrow",Arial,sans-serif!important;
+}
