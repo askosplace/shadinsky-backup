@@ -184,6 +184,20 @@
   #shd-pd-page .pd-footer-links{margin-top:12px;gap:12px}
 }
 @media(prefers-reduced-motion:reduce){#shd-pd-page *{scroll-behavior:auto!important;transition:none!important}}
+/* FINAL HEADER GLASS OVERRIDE — stronger transparency, above Tilda defaults. */
+html body #shd-pd-page > header#pd-top.pd-header{
+  background:rgba(6,13,22,.42)!important;
+  background-image:none!important;
+  -webkit-backdrop-filter:blur(16px) saturate(1.2)!important;
+  backdrop-filter:blur(16px) saturate(1.2)!important;
+}
+html body #shd-pd-page[data-theme="light"] > header#pd-top.pd-header{
+  background:rgba(246,249,252,.58)!important;
+  background-image:none!important;
+}
+html body #shd-pd-page > header#pd-top.pd-header > .pd-wrap.pd-nav{
+  background:transparent!important;
+}
 </style>
 
 <style id="shd-pd-page-homepage-skin-v5">
