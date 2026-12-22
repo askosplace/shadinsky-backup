@@ -1,0 +1,30 @@
+/* SHADINSKY SHARED HEADER TYPOGRAPHY v1.0
+   Matching typography only. Logo dimensions, header geometry and menu layout are intentionally untouched. */
+#shd-home .shd-home-brand-name,
+#shd-fire-page .fire-brand-name,
+#shd-pd-page .pd-brand-name,
+#shd-viewer-root .svr-brand-copy{
+  font-family:Arial,Helvetica,sans-serif!important;font-size:13px!important;font-weight:800!important;
+  letter-spacing:.02em!important;line-height:1.2!important;
+}
+#shd-home .shd-home-brand-sub,
+#shd-fire-page .fire-brand-sub,
+#shd-pd-page .pd-brand-sub,
+#shd-viewer-root .svr-brand-copy small{
+  font-family:Arial,Helvetica,sans-serif!important;font-size:9px!important;font-weight:700!important;
+  letter-spacing:.10em!important;line-height:1.25!important;
+}
+#shd-home .shd-home-menu,
+#shd-fire-page .fire-menu,
+#shd-pd-page .pd-menu,
+#shd-viewer-root .svr-menu{
+  font-family:Arial,Helvetica,sans-serif!important;font-size:12px!important;font-weight:700!important;
+  letter-spacing:0!important;line-height:1.25!important;
+}
+#shd-home .shd-home-menu-cta,#shd-home .shd-home-theme-toggle,
+#shd-fire-page .fire-menu-cta,#shd-fire-page .fire-theme-toggle,
+#shd-pd-page .pd-menu-cta,#shd-pd-page .pd-theme-toggle,
+#shd-viewer-root .svr-nav-cta,#shd-viewer-root .svr-theme{
+  font-family:Arial,Helvetica,sans-serif!important;font-size:12px!important;font-weight:800!important;
+  letter-spacing:0!important;line-height:1.15!important;
+}
