@@ -1,30 +1,11 @@
-# Shadinsky — Tilda T123 blocks
+# Legacy folder notice
 
-Эти пять файлов извлечены из исходной резервной копии `website 2.0.html` без изменения контента, ссылок, массива видео и логики плеера.
+The current, verified Tilda-ready files are maintained under `/tilda-ready/`.
 
-## Порядок установки
+Use:
+- `/tilda-ready/studio/` for the five blocks on `/shadinsky`
+- `/tilda-ready/chicago-fire/` for `/chicago_fire`
+- `/tilda-ready/chicago-pd/` for `/chicago_pd`
+- `/tilda-ready/root/` for `/`
 
-В Tilda открой страницу `/shadinsky` и последовательно замени содержимое пяти HTML-блоков T123:
-
-1. `01-global-css-part-a.html`
-2. `02-global-css-part-b.html`
-3. `03-main-page-content.html`
-4. `04-video-library.html`
-5. `05-theme-overrides-and-interactions.html`
-
-Порядок важен. Вставляй содержимое каждого файла целиком в соответствующий T123-блок, не добавляя внешние теги `html`, `head` или `body`.
-
-## Что проверено в исходнике
-
-- Найдено ровно пять T123-блоков.
-- Все внутренние ссылки-якоря ведут на существующие ID.
-- Дублирующихся ID нет.
-- Переключатель темы присутствует; его скрипт меняет `data-theme` и сохраняет выбор в `localStorage`.
-- Скрипт видеотеки содержит 41 запись; исходные адреса видео и ссылки «Открыть оригинал» сохранены.
-- Видеоплеер открывает модальное окно и назначает iframe-адрес при выборе карточки.
-
-## Изменение в этой версии
-
-В конце пятого блока добавлено правило для липкой шапки: `position: sticky`, `top: 0`, повышенный `z-index`. В исходной копии шапка имела только `position: relative`, поэтому при прокрутке уходила вверх.
-
-Это статическая проверка исходного HTML и CSS/JS. Доступ к опубликованной странице из среды проверки не открылся, поэтому фактическую работу на опубликованном сайте после установки нужно проверить в браузере.
+The files in this folder are retained as a compatibility mirror. Prefer the `tilda-ready` paths for new installations and updates.
