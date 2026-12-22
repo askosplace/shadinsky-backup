@@ -34,3 +34,9 @@
 #shd-viewer-root h1.svr-h1{
   font-family:Impact,"Arial Narrow",Arial,sans-serif!important;
 }
+
+/* Positive tracking keeps the Impact hero title readable on Glavnaya. */
+#shd-viewer-root h1.svr-h1,
+#shd-viewer-root h1.svr-h1 span{
+  letter-spacing:0.015em!important;
+}
