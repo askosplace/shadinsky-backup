@@ -13,9 +13,9 @@ Canonical source repository: https://github.com/askosplace/shadinsky-backup
 
 ## Unified header typography
 
-All current page headers use Roboto with Arial/Helvetica fallback. The studio and `/glavnaya` full-page exports load Roboto in their page head. The Chicago Fire and Chicago P.D. custom HTML blocks now load the same Roboto family using a CSS `@import` at the beginning of their first style block. This was necessary because their standalone Tilda blocks previously named Roboto in CSS but did not actually load the font, so browsers fell back to Arial.
+All current navigation headers use Roboto with Arial/Helvetica fallback. The main hero headings on `/shadinsky` and `/glavnaya` both use Impact with Arial Narrow/Arial fallback. The studio and `/glavnaya` full-page exports load Roboto in their page head. The Chicago Fire and Chicago P.D. custom HTML blocks now load the same Roboto family using a CSS `@import` at the beginning of their first style block. This was necessary because their standalone Tilda blocks previously named Roboto in CSS but did not actually load the font, so browsers fell back to Arial.
 
-Header typography values are consistent: brand 13px/800, subtitle 9px/700, navigation 12px/700, CTA and theme controls 12px/800. Logo dimensions, header height, menu layout and responsive breakpoints are not changed by the font-loading fix.
+Navigation typography values are consistent: brand 13px/800, subtitle 9px/700, navigation 12px/700, CTA and theme controls 12px/800. The hero heading font family is unified separately: Impact, followed by Arial Narrow/Arial fallbacks. Existing heading sizes, responsive clamps, line heights, logo dimensions, header height, menu layout and breakpoints are preserved.
 
 ## Tilda-ready files
 
