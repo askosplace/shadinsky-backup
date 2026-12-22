@@ -23,8 +23,10 @@ Only typography and explicitly identified obsolete routes were changed. Logo dim
 ## Tilda-ready files
 
 ### Root viewer page `/`
-- `tilda-ready/root/root-viewer-t123.html` — one complete T123 HTML block.
-- Replace the old root-page content with this block only after identifying the old content blocks in Tilda. Do not remove page SEO settings, Tilda counters, analytics or unrelated global blocks.
+- `tilda-ready/root/root-viewer-tilda-package.zip` — contains the complete `root-viewer-tilda-t123.html` T123 code file. Download and extract before pasting into Tilda.
+- A direct HTML download is also provided in this ChatGPT conversation.
+
+Replace the old root-page content with this block only after identifying the old content blocks in Tilda. Do not remove page SEO settings, Tilda counters, analytics or unrelated global blocks.
 
 ### Studio page `/shadinsky`
 Paste these five files in this exact order, replacing the contents of the five existing T123 blocks:
@@ -65,4 +67,4 @@ Git history keeps all prior commits. A GitHub commit does not publish to Tilda: 
 
 ## Verification
 
-Source-level checks include page structure, page-specific IDs, unchanged scripts, updated internal links and the unified header typography. Recheck published Tilda pages on desktop and mobile in both themes after installation.
+Source-level checks include page structure, page-specific IDs, unchanged scripts, current internal routes and the unified header typography. Recheck published Tilda pages on desktop and mobile in both themes after installation.
