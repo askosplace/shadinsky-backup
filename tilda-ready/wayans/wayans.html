@@ -455,8 +455,8 @@
           </div>
         </div>
         <aside class="way-hero-art" aria-label="Промопостер сериала «Братья Вайанс»">
-          <img class="way-hero-photo" src="https://optim.tildacdn.com/tila3438-6236-4662-b264-373163376666/-/format/webp/cl1qSXjncid40bTUC3Th.jpg.webp" alt="Оригинальный промопостер сериала The Wayans Bros." width="900" height="1200" fetchpriority="high">
-          <div class="way-art-label">The Wayans Bros.</div>
+          <img class="way-hero-photo" src="https://raw.githubusercontent.com/askosplace/shadinsky-backup/main/assets/wayans/logo-bv-cropped.svg" alt="Логотип «Братья Вайанс»" width="806" height="353" fetchpriority="high">
+          <div class="way-art-label">Озвучено по версии Шадинского</div>
         </aside>
       </section>
 
@@ -786,5 +786,54 @@
 #shd-wayans-page[data-theme="light"] button:focus-visible,
 #shd-wayans-page[data-theme="light"] summary:focus-visible{
   outline-color:#174f91!important;
+}
+</style>
+
+<style id="shd-wayans-hero-brand-v9">
+/* Replace the English portrait poster with the cropped Russian show logo. */
+#shd-wayans-page .way-hero-art{
+  align-items:center!important;justify-content:center!important;
+  min-height:420px!important;padding:58px 22px 104px!important;
+  background:
+    radial-gradient(ellipse at 50% 42%,rgba(255,216,61,.16),transparent 52%),
+    radial-gradient(ellipse at 12% 100%,rgba(216,61,56,.16),transparent 38%),
+    linear-gradient(145deg,rgba(8,20,34,.97),rgba(17,48,76,.94) 56%,rgba(7,17,29,.98))!important;
+  border-color:rgba(255,216,61,.55)!important;
+}
+#shd-wayans-page .way-hero-art:before{
+  content:"СЕРИАЛ · 1995—1999"!important;
+  position:absolute!important;z-index:2!important;top:24px!important;left:18px!important;right:18px!important;
+  color:#e7d5a5!important;font-family:Roboto,Arial,sans-serif!important;
+  font-size:9px!important;font-weight:900!important;letter-spacing:.2em!important;
+  text-align:center!important;text-transform:uppercase!important;
+}
+#shd-wayans-page .way-hero-photo{
+  display:block!important;width:100%!important;height:auto!important;min-height:0!important;
+  max-height:225px!important;object-fit:contain!important;object-position:center!important;
+  margin:12px 0 24px!important;padding:0!important;
+  background:transparent!important;border:0!important;border-radius:8px!important;
+  box-shadow:0 18px 42px rgba(0,0,0,.26)!important;
+}
+#shd-wayans-page .way-art-label{
+  left:17px!important;right:17px!important;bottom:20px!important;
+  padding:12px 10px!important;border-color:rgba(255,216,61,.56)!important;
+  color:#ffd83d!important;font-size:clamp(12px,1.35vw,17px)!important;
+  line-height:1.25!important;letter-spacing:.035em!important;
+  white-space:normal!important;
+}
+#shd-wayans-page .way-title span{
+  color:#ffd83d!important;
+  text-shadow:0 3px 20px rgba(255,216,61,.2)!important;
+}
+#shd-wayans-page[data-theme="light"] .way-title span{
+  color:#a87300!important;
+  text-shadow:0 1px 0 rgba(255,255,255,.55),0 6px 20px rgba(168,115,0,.12)!important;
+}
+@media(max-width:700px){
+  #shd-wayans-page .way-hero-art{
+    min-height:330px!important;padding:52px 18px 88px!important;
+  }
+  #shd-wayans-page .way-hero-photo{max-height:190px!important;margin:10px 0 18px!important}
+  #shd-wayans-page .way-art-label{left:13px!important;right:13px!important;bottom:15px!important;font-size:clamp(12px,3.2vw,15px)!important}
 }
 </style>
