@@ -41,7 +41,6 @@ document.addEventListener('DOMContentLoaded',t_setvisRecs);}})();</script><scrip
 })();
 </script></head> <body class="t-body" style="margin:0;"> <!--allrecords--> <div id="allrecords" class="t-records" data-hook="blocks-collection-content-node" data-tilda-project-id="4452787" data-tilda-page-id="497234309" data-tilda-page-alias="bratya-wayans" data-tilda-formskey="2c1aaa165308698f2e2f1f69e5e46bad" data-tilda-lazy="yes" data-tilda-root-zone="com" data-tilda-project-headcode="yes" data-tilda-project-country="RU"> <div id="rec7180928301" class="r t-rec" style=" " data-animationappear="off" data-record-type="131"> <!-- T123 --> <div class="t123"> <div class="t-container_100 "> <div class="t-width t-width_100 "> <!-- nominify begin --> <style id="shd-wayans-page-styles">
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;800;900&subset=latin,cyrillic');
-html,body{overflow-x:hidden!important;overflow-x:clip!important}
 #shd-wayans-page{
   --wy-bg:#0d1520;--wy-bg2:#142338;--wy-panel:rgba(12,21,33,.79);--wy-panel-2:rgba(16,28,43,.9);
   --wy-text:#f6f1e7;--wy-muted:#c0cad4;--wy-line:rgba(255,255,255,.16);
@@ -199,8 +198,8 @@ html,body{overflow-x:hidden!important;overflow-x:clip!important}
 #shd-wayans-page .way-footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:18px;padding-top:14px;border-top:1px solid rgba(255,255,255,.1);color:#9eacba;font-size:9px}
 #shd-wayans-page .way-social{display:flex;gap:13px}
 #shd-wayans-page .way-social a{color:#c9d3dd}
-#way-backtop{position:fixed;right:22px;bottom:22px;z-index:9999;width:43px;height:43px;border:1px solid rgba(255,216,61,.6);border-radius:50%;background:rgba(8,16,26,.88);display:flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important;padding:0!important;-webkit-appearance:none!important;appearance:none!important;color:#ffd83d!important;font-family:Arial,Helvetica,sans-serif!important;line-height:1!important;font-size:22px!important;font-weight:900!important;box-shadow:0 10px 28px rgba(0,0,0,.3);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s ease,transform .2s ease,visibility .2s ease}
-#way-backtop.is-visible{opacity:1;visibility:visible;transform:translateY(0)}
+#shd-wayans-page .way-backtop{position:fixed;right:22px;bottom:22px;z-index:9999;width:43px;height:43px;border:1px solid rgba(255,216,61,.6);border-radius:50%;background:rgba(8,16,26,.88);display:flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important;padding:0!important;-webkit-appearance:none!important;appearance:none!important;color:#ffd83d!important;font-family:Arial,Helvetica,sans-serif!important;line-height:1!important;font-size:22px!important;font-weight:900!important;box-shadow:0 10px 28px rgba(0,0,0,.3);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s ease,transform .2s ease,visibility .2s ease}
+#shd-wayans-page .way-backtop.is-visible{opacity:1;visibility:visible;transform:translateY(0)}
 #shd-wayans-page a:focus-visible,#shd-wayans-page button:focus-visible,#shd-wayans-page summary:focus-visible{outline:3px solid var(--wy-yellow);outline-offset:3px;border-radius:6px}
 #shd-wayans-page[data-theme="light"]{
   --wy-text:#203247;--wy-muted:#4f6477;--wy-line:rgba(31,53,72,.16);
@@ -277,7 +276,8 @@ html,body{overflow-x:hidden!important;overflow-x:clip!important}
   #shd-wayans-page .way-episode-card:last-child .way-episode-cover{height:210px}
 }
 @media(max-width:700px){
-  #shd-wayans-page .way-hero-art:after{right:0!important}
+  /* Match Police page: clip poster decoration inside its own card. */
+  #shd-wayans-page .way-hero-art{overflow:hidden!important}
   #shd-wayans-page .way-wrap{width:calc(100% - 28px)}
   #shd-wayans-page .way-nav{gap:9px;padding:9px 0}
   #shd-wayans-page .way-brand img{width:43px;height:43px;flex-basis:43px}
@@ -318,7 +318,7 @@ html,body{overflow-x:hidden!important;overflow-x:clip!important}
   #shd-wayans-page .way-sponsor-grid{grid-template-columns:1fr}
   #shd-wayans-page .way-contact-grid{grid-template-columns:1fr}
   #shd-wayans-page .way-footer-links{gap:10px}
-  #way-backtop{right:13px;bottom:13px;width:39px;height:39px}
+  #shd-wayans-page .way-backtop{right:13px;bottom:13px;width:39px;height:39px}
 }
 @media(max-width:420px){
   #shd-wayans-page .way-nav{
@@ -549,7 +549,6 @@ html,body{overflow-x:hidden!important;overflow-x:clip!important}
   var icon=root.querySelector('#way-theme-icon');
   var label=root.querySelector('#way-theme-label');
   var backtop=root.querySelector('#way-backtop');
-  if(backtop&&document.body&&backtop.parentNode!==document.body)document.body.appendChild(backtop);
   var key='shd-wayans-theme';
   function readTheme(){
     try{return localStorage.getItem(key)==='light'?'light':'dark'}catch(e){return 'dark'}
@@ -793,7 +792,7 @@ html,body{overflow-x:hidden!important;overflow-x:clip!important}
   display:block!important;
   width:100%!important;
   height:100%!important;
-  max-width:none!important;
+  max-width:100%!important;
   border:0!important;
 }
 #shd-wayans-page .way-video-card-info{
