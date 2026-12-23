@@ -505,6 +505,31 @@ document.addEventListener('DOMContentLoaded',t_setvisRecs);}})();</script></head
   updateBacktop();
 })();
 </script>
+<script id="shd-wayans-disable-multitouch-v2">
+(function(){
+  var root=document.getElementById('shd-wayans-page');
+  if(!root||root.dataset.wayNoPinch==='1')return;
+  root.dataset.wayNoPinch='1';
+
+  function stopMultiTouchZoom(event){
+    if(event.touches&&event.touches.length>1){
+      event.preventDefault();
+    }
+  }
+
+  /* Chromium/Android and touch browsers: cancel only multi-finger gestures. */
+  document.addEventListener('touchstart',stopMultiTouchZoom,{capture:true,passive:false});
+  document.addEventListener('touchmove',stopMultiTouchZoom,{capture:true,passive:false});
+
+  /* Safari/iOS exposes pinch gestures through GestureEvents as well. */
+  function stopGestureZoom(event){
+    event.preventDefault();
+  }
+  ['gesturestart','gesturechange'].forEach(function(type){
+    document.addEventListener(type,stopGestureZoom,{capture:true,passive:false});
+  });
+})();
+</script>
  <style id="shd-wayans-nyc-backdrop-v7">
 /* High-contrast NYC scene is embedded so it cannot disappear because of an external SVG request. */
 #shd-wayans-page{
