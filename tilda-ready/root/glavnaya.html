@@ -830,53 +830,6 @@ document.addEventListener('DOMContentLoaded',t_setvisRecs);}})();</script></head
   Keep the existing /glavnaya content and section order unchanged.
 */
 
-/* Match Police: the page root owns its city background; no fixed pseudo layer. */
-#shd-viewer-root{
-  position:relative!important;
-  isolation:isolate!important;
-  display:block!important;
-  width:100%!important;
-  max-width:100%!important;
-  min-height:100vh!important;
-  margin:0 auto!important;
-  padding:0!important;
-  overflow:visible!important;
-  color:var(--text)!important;
-  background-color:#101a27!important;
-  background-image:
-    linear-gradient(90deg,rgba(4,8,15,.20),rgba(4,8,15,.08) 50%,rgba(4,8,15,.18)),
-    linear-gradient(0deg,rgba(5,10,17,.24),transparent 46%,rgba(5,10,17,.06)),
-    var(--city-night)!important;
-  background-position:center,center,center 52%!important;
-  background-repeat:no-repeat!important;
-  background-size:cover!important;
-  background-attachment:fixed!important;
-}
-#shd-viewer-root:before{
-  display:none!important;
-  content:none!important;
-}
-#shd-viewer-root main,
-#shd-viewer-root footer{
-  position:relative!important;
-  z-index:1!important;
-}
-#shd-viewer-root[data-theme="light"]{
-  background-color:#dbe5ed!important;
-  background-image:
-    linear-gradient(90deg,rgba(255,250,242,.12),rgba(255,250,242,.035) 50%,rgba(255,250,242,.14)),
-    linear-gradient(0deg,rgba(255,250,242,.18),transparent 48%,rgba(255,250,242,.08)),
-    var(--city-day)!important;
-  background-position:center,center,center 52%!important;
-  background-repeat:no-repeat!important;
-  background-size:cover!important;
-  background-attachment:fixed!important;
-}
-#shd-viewer-root[data-theme="light"]:before{
-  display:none!important;
-  content:none!important;
-}
-
 /* Same transparent Tilda wrappers as the working Chicago P.D. page. */
 html body .t-rec:has(#shd-viewer-root),
 html body .t-rec:has(#shd-viewer-root) .t123,
@@ -886,8 +839,54 @@ html body .t-rec:has(#shd-viewer-root) .t-width_100{
   background-image:none!important;
 }
 
-/* Tilda and page bounds: normal 100% width, without 100vw or negative margins. */
+/* Tilda and page bounds: normal 100% width, without viewport hacks. */
 @media(max-width:850px){
+  /* Match the working Police root/background model on mobile only. */
+  #shd-viewer-root{
+    position:relative!important;
+    isolation:isolate!important;
+    display:block!important;
+    width:100%!important;
+    max-width:100%!important;
+    min-height:100vh!important;
+    margin:0 auto!important;
+    padding:0!important;
+    overflow:visible!important;
+    color:var(--text)!important;
+    background-color:#101a27!important;
+    background-image:
+      linear-gradient(90deg,rgba(4,8,15,.20),rgba(4,8,15,.08) 50%,rgba(4,8,15,.18)),
+      linear-gradient(0deg,rgba(5,10,17,.24),transparent 46%,rgba(5,10,17,.06)),
+      var(--city-night)!important;
+    background-position:center,center,center 52%!important;
+    background-repeat:no-repeat!important;
+    background-size:cover!important;
+    background-attachment:fixed!important;
+  }
+  #shd-viewer-root:before{
+    display:none!important;
+    content:none!important;
+  }
+  #shd-viewer-root main,
+  #shd-viewer-root footer{
+    position:relative!important;
+    z-index:1!important;
+  }
+  #shd-viewer-root[data-theme="light"]{
+    background-color:#dbe5ed!important;
+    background-image:
+      linear-gradient(90deg,rgba(255,250,242,.12),rgba(255,250,242,.035) 50%,rgba(255,250,242,.14)),
+      linear-gradient(0deg,rgba(255,250,242,.18),transparent 48%,rgba(255,250,242,.08)),
+      var(--city-day)!important;
+    background-position:center,center,center 52%!important;
+    background-repeat:no-repeat!important;
+    background-size:cover!important;
+    background-attachment:fixed!important;
+  }
+  #shd-viewer-root[data-theme="light"]:before{
+    display:none!important;
+    content:none!important;
+  }
   html,
   body,
   #allrecords,
