@@ -1,0 +1,507 @@
+<style id="shd-wayans-page-styles">
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;800;900&subset=latin,cyrillic');
+#shd-wayans-page{
+  --wy-bg:#0d1520;--wy-bg2:#142338;--wy-panel:rgba(12,21,33,.79);--wy-panel-2:rgba(16,28,43,.9);
+  --wy-text:#f6f1e7;--wy-muted:#c0cad4;--wy-line:rgba(255,255,255,.16);
+  --wy-blue:#174f91;--wy-blue-2:#2868ae;--wy-yellow:#ffd83d;--wy-red:#d83d38;--wy-cream:#f2e6c7;
+  position:relative!important;isolation:isolate!important;width:100%!important;min-height:100vh!important;
+  margin:0 auto!important;padding:0!important;color:var(--wy-text)!important;
+  font-family:Arial,Helvetica,sans-serif!important;line-height:1.55!important;overflow:visible!important;
+  background:
+    radial-gradient(ellipse at 9% 12%,rgba(23,79,145,.29),transparent 31%),
+    radial-gradient(ellipse at 91% 28%,rgba(216,61,56,.13),transparent 27%),
+    radial-gradient(ellipse at 48% 80%,rgba(255,216,61,.07),transparent 31%),
+    linear-gradient(145deg,#0b121c 0%,#101b2a 52%,#0b1420 100%)!important;
+}
+#shd-wayans-page *{box-sizing:border-box}
+#shd-wayans-page a{color:inherit;text-decoration:none}
+#shd-wayans-page button{font:inherit}
+#shd-wayans-page img{display:block;max-width:100%}
+#shd-wayans-page .way-wrap{width:min(1160px,calc(100% - 44px));margin:0 auto}
+#shd-wayans-page .way-header{
+  position:sticky!important;top:0!important;z-index:10000!important;
+  background:rgba(6,13,22,.78)!important;border-bottom:1px solid rgba(255,216,61,.2)!important;
+  box-shadow:0 10px 34px rgba(0,0,0,.2)!important;
+  -webkit-backdrop-filter:blur(16px) saturate(1.2)!important;backdrop-filter:blur(16px) saturate(1.2)!important;
+}
+#shd-wayans-page .way-nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:9px 0}
+#shd-wayans-page .way-brand{display:flex;align-items:center;gap:11px;min-width:0;flex:0 1 auto}
+#shd-wayans-page .way-brand img{width:53px;height:53px;flex:0 0 53px;object-fit:contain;padding:3px;border:1px solid rgba(255,255,255,.55);border-radius:12px;background:rgba(255,255,255,.96);box-shadow:0 4px 16px rgba(0,0,0,.2)}
+#shd-wayans-page .way-brand-copy{display:block;min-width:0;color:#f6f1e7;font-family:Roboto,Arial,sans-serif;font-size:13px;font-weight:900;letter-spacing:.025em;line-height:1.2}
+#shd-wayans-page .way-brand-copy small{display:block;margin-top:5px;color:#c5cfda;font-size:9px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+#shd-wayans-page .way-nav-links{display:flex;align-items:center;justify-content:flex-end;gap:clamp(10px,1.6vw,20px);flex-wrap:wrap;color:#e5eaf0;font-family:Roboto,Arial,sans-serif;font-size:12px;font-weight:750}
+#shd-wayans-page .way-nav-links a{transition:color .18s ease}
+#shd-wayans-page .way-nav-links a:hover{color:var(--wy-yellow)}
+#shd-wayans-page .way-theme{
+  display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:7px 11px;
+  border:1px solid rgba(255,255,255,.2);border-radius:999px;background:rgba(255,255,255,.07);
+  color:#f6f1e7;font-size:11px;font-weight:800;cursor:pointer;white-space:nowrap;transition:transform .18s ease,border-color .18s ease;
+}
+#shd-wayans-page .way-theme:hover{transform:translateY(-1px);border-color:var(--wy-yellow)}
+#shd-wayans-page .way-nav-cta{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:8px 14px;border:1px solid var(--wy-yellow);border-radius:999px;background:var(--wy-yellow);color:#171b20!important;font-size:12px;font-weight:900;white-space:nowrap;transition:transform .18s ease,filter .18s ease}
+#shd-wayans-page .way-nav-cta:hover{transform:translateY(-2px);filter:brightness(1.05)}
+#shd-wayans-page .way-breadcrumbs{padding:18px 0 0;color:#bdc9d5;font-size:11px;letter-spacing:.025em}
+#shd-wayans-page .way-breadcrumbs a{color:var(--wy-yellow);border-bottom:1px solid rgba(255,216,61,.36)}
+#shd-wayans-page .way-breadcrumbs span{padding:0 8px;color:#8b9aaa}
+#shd-wayans-page .way-hero{display:grid;grid-template-columns:minmax(0,1.16fr) minmax(290px,.84fr);gap:clamp(18px,2.4vw,28px);align-items:stretch;padding:clamp(28px,4vw,48px) 0 clamp(42px,5vw,62px)}
+#shd-wayans-page .way-hero-copy{
+  position:relative;isolation:isolate;overflow:hidden;padding:clamp(25px,3.8vw,43px);
+  border:1px solid rgba(255,216,61,.28);border-radius:26px;
+  background:linear-gradient(122deg,rgba(7,15,25,.82),rgba(8,19,32,.68) 63%,rgba(23,52,84,.58));
+  box-shadow:0 25px 72px rgba(0,0,0,.34),inset 0 1px 0 rgba(255,255,255,.12);
+  -webkit-backdrop-filter:blur(12px) saturate(1.15);backdrop-filter:blur(12px) saturate(1.15);
+}
+#shd-wayans-page .way-hero-copy:before,#shd-wayans-page .way-panel:before{
+  content:"";position:absolute;left:8%;right:8%;top:0;height:3px;pointer-events:none;
+  background:linear-gradient(90deg,transparent 0%,var(--wy-red) 23%,var(--wy-yellow) 50%,#4c9bd0 77%,transparent 100%);opacity:.95;
+}
+#shd-wayans-page .way-hero-copy>*{position:relative;z-index:1}
+#shd-wayans-page .way-kicker{display:flex;align-items:center;gap:10px;color:var(--wy-yellow);font-family:Roboto,Arial,sans-serif;font-size:11px;font-weight:900;letter-spacing:.17em;text-transform:uppercase}
+#shd-wayans-page .way-kicker:before{content:"";width:27px;height:3px;flex:0 0 27px;background:linear-gradient(90deg,var(--wy-red) 0 50%,#4c9bd0 50% 100%);box-shadow:0 0 14px rgba(216,61,56,.25)}
+#shd-wayans-page .way-title{max-width:760px;margin:17px 0 16px;color:#fff;font-family:Impact,"Arial Narrow",Arial,sans-serif;font-size:clamp(48px,6.8vw,82px);font-weight:900;line-height:.91;letter-spacing:.012em;text-transform:uppercase;text-shadow:0 5px 28px rgba(0,0,0,.45)}
+#shd-wayans-page .way-title span{display:block;color:var(--wy-yellow);letter-spacing:.03em}
+#shd-wayans-page .way-lead{max-width:660px;margin:0;color:#e6edf3;font-size:clamp(16px,1.7vw,19px);line-height:1.58}
+#shd-wayans-page .way-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:21px}
+#shd-wayans-page .way-pill{display:inline-flex;align-items:center;min-height:29px;padding:6px 10px;border:1px solid rgba(255,255,255,.2);border-radius:999px;background:rgba(255,255,255,.075);color:#edf1f4;font-size:10px;font-weight:800;letter-spacing:.025em}
+#shd-wayans-page .way-actions{display:flex;flex-wrap:wrap;gap:11px;margin-top:27px}
+#shd-wayans-page .way-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:47px;padding:12px 19px;border:1px solid transparent;border-radius:999px;font-size:12px;font-weight:900;transition:transform .2s ease,box-shadow .2s ease,filter .2s ease}
+#shd-wayans-page .way-btn:hover{transform:translateY(-3px);filter:brightness(1.05)}
+#shd-wayans-page .way-btn-primary{color:#171b20!important;background:linear-gradient(135deg,#ffd83d,#ffe98a);border-color:rgba(255,242,179,.56);box-shadow:0 10px 26px rgba(0,0,0,.24)}
+#shd-wayans-page .way-btn-secondary{color:#f6f1e7!important;border-color:rgba(255,255,255,.3);background:rgba(5,12,20,.36);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+#shd-wayans-page .way-hero-art{
+  position:relative;isolation:isolate;display:flex;align-items:stretch;min-height:450px;overflow:hidden;
+  padding:13px;border:1px solid rgba(255,216,61,.37);border-radius:27px;
+  background:radial-gradient(ellipse at 90% 9%,rgba(216,61,56,.23),transparent 32%),linear-gradient(145deg,rgba(23,79,145,.68),rgba(8,17,29,.92) 68%);
+  box-shadow:0 28px 72px rgba(0,0,0,.34),inset 0 0 0 5px rgba(255,255,255,.035),inset 0 1px 0 rgba(255,255,255,.12);
+}
+#shd-wayans-page .way-hero-art:after{content:"";position:absolute;right:-65px;bottom:-80px;width:210px;height:210px;border:1px solid rgba(255,216,61,.32);border-radius:50%;box-shadow:0 0 0 20px rgba(255,216,61,.04),0 0 0 44px rgba(255,216,61,.025);pointer-events:none}
+#shd-wayans-page .way-hero-photo{position:relative;z-index:1;width:100%;height:100%;min-height:424px;object-fit:cover;object-position:center 25%;border-radius:17px;box-shadow:0 12px 35px rgba(0,0,0,.38)}
+#shd-wayans-page .way-art-label{position:absolute;z-index:2;left:25px;right:25px;bottom:25px;padding:12px 15px;border:1px solid rgba(255,216,61,.48);border-radius:11px;background:rgba(8,13,20,.82);color:var(--wy-yellow);font-family:Impact,"Arial Narrow",Arial,sans-serif;font-size:clamp(19px,2.4vw,27px);letter-spacing:.06em;text-align:center;text-transform:uppercase;box-shadow:0 8px 22px rgba(0,0,0,.3);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+#shd-wayans-page .way-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:0 auto 29px}
+#shd-wayans-page .way-fact{position:relative;overflow:hidden;min-width:0;padding:17px 19px;border:1px solid rgba(255,216,61,.2);border-radius:17px;background:linear-gradient(145deg,rgba(17,34,53,.86),rgba(9,18,29,.76));box-shadow:0 15px 35px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.08);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+#shd-wayans-page .way-fact strong{display:block;color:var(--wy-yellow);font-family:Roboto,Arial,sans-serif;font-size:19px;font-weight:900;line-height:1.1}
+#shd-wayans-page .way-fact span{display:block;margin-top:6px;color:#c5d0dc;font-size:10px;font-weight:700;line-height:1.45}
+#shd-wayans-page .way-section{position:relative;padding:17px 0 25px;scroll-margin-top:94px}
+#shd-wayans-page .way-panel{
+  position:relative;isolation:isolate;overflow:hidden;padding:clamp(21px,3.2vw,34px);
+  border:1px solid rgba(255,216,61,.22);border-radius:23px;
+  background:linear-gradient(140deg,rgba(12,23,36,.81),rgba(9,18,29,.77) 62%,rgba(18,39,62,.78));
+  box-shadow:0 24px 62px rgba(0,0,0,.28),inset 0 0 0 1px rgba(255,255,255,.025),inset 0 1px 0 rgba(255,255,255,.09);
+  -webkit-backdrop-filter:blur(13px) saturate(1.12);backdrop-filter:blur(13px) saturate(1.12);
+}
+#shd-wayans-page .way-panel>*{position:relative;z-index:1}
+#shd-wayans-page .way-panel:after{content:"";position:absolute;right:-96px;top:-112px;width:235px;height:235px;border:1px solid rgba(255,216,61,.11);border-radius:50%;box-shadow:0 0 0 23px rgba(255,216,61,.018),0 0 0 48px rgba(255,216,61,.012);pointer-events:none}
+#shd-wayans-page .way-panel-offset{transform:translateY(7px)}
+#shd-wayans-page .way-section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:20px;padding-bottom:15px;border-bottom:1px solid var(--wy-line)}
+#shd-wayans-page .way-section-head h2{margin:8px 0 0;color:#fff;font-family:Roboto,Arial,sans-serif;font-size:clamp(25px,3.2vw,36px);font-weight:950;line-height:1.08;letter-spacing:-.04em}
+#shd-wayans-page .way-section-head p{max-width:440px;margin:0;color:var(--wy-muted);font-size:12px;line-height:1.65}
+#shd-wayans-page .way-about-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(280px,.92fr);gap:22px;align-items:center}
+#shd-wayans-page .way-copy{color:#d9e2ea;font-size:14px;line-height:1.8}
+#shd-wayans-page .way-copy p{margin:0 0 13px}
+#shd-wayans-page .way-copy p:last-child{margin-bottom:0}
+#shd-wayans-page .way-poster-stack{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:center}
+#shd-wayans-page .way-poster-frame{overflow:hidden;padding:8px;border:1px solid rgba(255,216,61,.23);border-radius:17px;background:rgba(255,255,255,.07);box-shadow:0 17px 36px rgba(0,0,0,.26)}
+#shd-wayans-page .way-poster-frame:nth-child(2){transform:translateY(16px)}
+#shd-wayans-page .way-poster-frame img{width:100%;height:230px;object-fit:cover;border-radius:10px}
+#shd-wayans-page .way-poster-caption{margin-top:8px;color:#d4dde6;font-size:9px;font-weight:800;letter-spacing:.08em;text-align:center;text-transform:uppercase}
+#shd-wayans-page .way-episode-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+#shd-wayans-page .way-episode-card{position:relative;min-width:0;overflow:hidden;padding:11px;border:1px solid rgba(255,216,61,.2);border-radius:18px;background:linear-gradient(145deg,rgba(24,43,64,.82),rgba(10,20,32,.88));box-shadow:0 18px 40px rgba(0,0,0,.23),inset 0 1px 0 rgba(255,255,255,.08)}
+#shd-wayans-page .way-episode-cover{width:100%;height:174px;object-fit:cover;border-radius:11px;background:#172536}
+#shd-wayans-page .way-episode-code{display:inline-flex;margin:12px 0 7px;padding:5px 8px;border:1px solid rgba(255,216,61,.33);border-radius:6px;background:rgba(255,216,61,.08);color:var(--wy-yellow);font-size:9px;font-weight:900;letter-spacing:.1em}
+#shd-wayans-page .way-episode-card h3{margin:0 0 7px;color:#fff;font-family:Roboto,Arial,sans-serif;font-size:16px;font-weight:900;line-height:1.25}
+#shd-wayans-page .way-episode-card p{min-height:54px;margin:0 0 13px;color:#bdc9d4;font-size:11px;line-height:1.6}
+#shd-wayans-page .way-episode-thumbs{display:flex;gap:6px;margin:0 0 12px}
+#shd-wayans-page .way-episode-thumbs img{width:calc(33.333% - 4px);height:57px;object-fit:cover;border:1px solid rgba(255,255,255,.12);border-radius:6px}
+#shd-wayans-page .way-small-link{display:inline-flex;align-items:center;gap:7px;color:var(--wy-yellow);font-size:10px;font-weight:900;text-decoration:underline;text-underline-offset:3px}
+#shd-wayans-page .way-episode-card .way-small-link{margin-top:auto}
+#shd-wayans-page .way-episode-footnote{margin:15px 0 0;padding:13px 15px;border-left:3px solid var(--wy-red);border-radius:0 10px 10px 0;background:rgba(255,255,255,.055);color:#c6d0da;font-size:11px;line-height:1.65}
+#shd-wayans-page .way-sponsor-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(250px,.9fr);gap:20px;align-items:stretch}
+#shd-wayans-page .way-sponsor-message{padding:23px;border:1px solid rgba(255,216,61,.33);border-radius:18px;background:linear-gradient(125deg,rgba(23,79,145,.46),rgba(9,18,29,.7) 68%);box-shadow:0 14px 35px rgba(0,0,0,.19)}
+#shd-wayans-page .way-sponsor-message strong{display:block;margin:9px 0;color:#fff;font-family:Roboto,Arial,sans-serif;font-size:clamp(20px,2.5vw,27px);font-weight:950;line-height:1.15}
+#shd-wayans-page .way-sponsor-message p{margin:0;color:#d7e1eb;font-size:12px;line-height:1.7}
+#shd-wayans-page .way-donate-card{padding:23px;border:1px solid rgba(216,61,56,.34);border-radius:18px;background:linear-gradient(145deg,rgba(74,29,34,.43),rgba(14,22,32,.83));box-shadow:0 16px 38px rgba(0,0,0,.2)}
+#shd-wayans-page .way-donate-card h3{margin:0 0 9px;color:#fff;font-size:18px;font-weight:950}
+#shd-wayans-page .way-donate-card p{margin:0 0 16px;color:#d1dbe5;font-size:11px;line-height:1.7}
+#shd-wayans-page .way-donate-note{display:block;margin-top:12px;color:#b9c5d0;font-size:9px;line-height:1.55}
+#shd-wayans-page .way-contact-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+#shd-wayans-page .way-contact-card{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 17px;border:1px solid var(--wy-line);border-radius:14px;background:rgba(255,255,255,.055);transition:transform .18s ease,border-color .18s ease}
+#shd-wayans-page .way-contact-card:hover{transform:translateY(-2px);border-color:rgba(255,216,61,.4)}
+#shd-wayans-page .way-contact-card strong{display:block;color:#f2f4f6;font-size:12px;font-weight:900}
+#shd-wayans-page .way-contact-card span{display:block;margin-top:4px;color:#bac6d1;font-size:9px}
+#shd-wayans-page .way-contact-card b{color:var(--wy-yellow);font-size:18px}
+#shd-wayans-page .way-faq{display:grid;gap:9px}
+#shd-wayans-page .way-faq details{overflow:hidden;border:1px solid var(--wy-line);border-radius:14px;background:rgba(255,255,255,.055)}
+#shd-wayans-page .way-faq summary{position:relative;padding:15px 46px 15px 17px;color:#f2f4f6;font-size:12px;font-weight:900;line-height:1.5;cursor:pointer;list-style:none}
+#shd-wayans-page .way-faq summary::-webkit-details-marker{display:none}
+#shd-wayans-page .way-faq summary:after{content:"＋";position:absolute;right:17px;top:50%;transform:translateY(-50%);color:var(--wy-yellow);font-size:17px}
+#shd-wayans-page .way-faq details[open] summary:after{content:"−"}
+#shd-wayans-page .way-faq-answer{padding:0 17px 16px;color:#c3ced8;font-size:11px;line-height:1.7}
+#shd-wayans-page .way-faq-answer p{margin:0 0 8px}
+#shd-wayans-page .way-faq-answer p:last-child{margin-bottom:0}
+#shd-wayans-page .way-faq-answer a{color:var(--wy-yellow);text-decoration:underline;text-underline-offset:3px}
+#shd-wayans-page .way-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+#shd-wayans-page .way-gallery a{position:relative;display:block;overflow:hidden;min-width:0;border:1px solid rgba(255,216,61,.18);border-radius:13px;background:#0b1521;box-shadow:0 12px 26px rgba(0,0,0,.2)}
+#shd-wayans-page .way-gallery img{width:100%;height:145px;object-fit:cover;transition:transform .25s ease,filter .25s ease}
+#shd-wayans-page .way-gallery a:hover img{transform:scale(1.045);filter:saturate(1.08)}
+#shd-wayans-page .way-gallery-label{position:absolute;left:0;right:0;bottom:0;padding:20px 9px 8px;background:linear-gradient(0deg,rgba(4,8,14,.86),transparent);color:#fff;font-size:9px;font-weight:900;letter-spacing:.07em;text-transform:uppercase}
+#shd-wayans-page .way-footer{margin-top:29px;padding:25px 0 27px;border-top:3px solid transparent;border-image:linear-gradient(90deg,var(--wy-red) 0 33%,var(--wy-yellow) 50%,#4c9bd0 67% 100%) 1;background:rgba(5,10,17,.92)}
+#shd-wayans-page .way-footer-top{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+#shd-wayans-page .way-footer-brand{display:flex;align-items:center;gap:10px;color:#f4f2eb;font-size:11px;font-weight:900}
+#shd-wayans-page .way-footer-brand img{width:38px;height:38px;object-fit:contain;padding:2px;border-radius:8px;background:#fff}
+#shd-wayans-page .way-footer-links{display:flex;gap:13px;flex-wrap:wrap;color:#d0d8e1;font-size:10px;font-weight:800}
+#shd-wayans-page .way-footer-links a:hover{color:var(--wy-yellow)}
+#shd-wayans-page .way-footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:18px;padding-top:14px;border-top:1px solid rgba(255,255,255,.1);color:#9eacba;font-size:9px}
+#shd-wayans-page .way-social{display:flex;gap:13px}
+#shd-wayans-page .way-social a{color:#c9d3dd}
+#shd-wayans-page .way-backtop{position:fixed;right:22px;bottom:22px;z-index:9999;width:43px;height:43px;border:1px solid rgba(255,216,61,.6);border-radius:50%;background:rgba(8,16,26,.88);color:var(--wy-yellow);font-size:22px;font-weight:900;box-shadow:0 10px 28px rgba(0,0,0,.3);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s ease,transform .2s ease,visibility .2s ease}
+#shd-wayans-page .way-backtop.is-visible{opacity:1;visibility:visible;transform:translateY(0)}
+#shd-wayans-page a:focus-visible,#shd-wayans-page button:focus-visible,#shd-wayans-page summary:focus-visible{outline:3px solid var(--wy-yellow);outline-offset:3px;border-radius:6px}
+#shd-wayans-page[data-theme="light"]{
+  --wy-text:#203247;--wy-muted:#4f6477;--wy-line:rgba(31,53,72,.16);
+  background:
+    radial-gradient(ellipse at 7% 12%,rgba(23,79,145,.11),transparent 32%),
+    radial-gradient(ellipse at 94% 28%,rgba(216,61,56,.07),transparent 27%),
+    linear-gradient(145deg,#e8edf2 0%,#f4f2eb 54%,#e8eef3 100%)!important;
+  color:#203247!important;
+}
+#shd-wayans-page[data-theme="light"] .way-header{background:rgba(248,250,252,.86)!important;border-bottom-color:rgba(23,57,88,.17)!important;box-shadow:0 10px 30px rgba(31,52,72,.09)!important}
+#shd-wayans-page[data-theme="light"] .way-brand-copy{color:#203247!important}
+#shd-wayans-page[data-theme="light"] .way-brand-copy small{color:#5d7081!important}
+#shd-wayans-page[data-theme="light"] .way-nav-links{color:#29445b}
+#shd-wayans-page[data-theme="light"] .way-nav-links a{color:#29445b}
+#shd-wayans-page[data-theme="light"] .way-theme{border-color:rgba(31,53,72,.2);background:rgba(255,255,255,.75);color:#243d53}
+#shd-wayans-page[data-theme="light"] .way-hero-copy{background:linear-gradient(125deg,rgba(255,255,255,.91),rgba(245,248,250,.84) 64%,rgba(228,237,245,.87));border-color:rgba(23,79,145,.22);box-shadow:0 24px 60px rgba(26,47,66,.15),inset 0 1px 0 #fff}
+#shd-wayans-page[data-theme="light"] .way-kicker{color:#855a00}
+#shd-wayans-page[data-theme="light"] .way-title{color:#17334c;text-shadow:0 2px 6px rgba(255,255,255,.8)}
+#shd-wayans-page[data-theme="light"] .way-title span{color:#174f91}
+#shd-wayans-page[data-theme="light"] .way-lead{color:#2c455a}
+#shd-wayans-page[data-theme="light"] .way-pill{border-color:rgba(28,57,81,.17);background:rgba(255,255,255,.62);color:#29465e}
+#shd-wayans-page[data-theme="light"] .way-btn-secondary{color:#203b52!important;border-color:rgba(31,53,72,.28);background:rgba(255,255,255,.62)}
+#shd-wayans-page[data-theme="light"] .way-fact{background:linear-gradient(145deg,rgba(255,255,255,.93),rgba(232,239,244,.91));border-color:rgba(23,79,145,.18);box-shadow:0 14px 32px rgba(31,50,67,.1),inset 0 1px 0 #fff}
+#shd-wayans-page[data-theme="light"] .way-fact strong{color:#174f91}
+#shd-wayans-page[data-theme="light"] .way-fact span{color:#506578}
+#shd-wayans-page[data-theme="light"] .way-panel{background:linear-gradient(140deg,rgba(255,255,255,.88),rgba(241,245,248,.91) 62%,rgba(231,239,245,.91));border-color:rgba(23,79,145,.18);box-shadow:0 22px 52px rgba(31,50,67,.12),inset 0 1px 0 #fff}
+#shd-wayans-page[data-theme="light"] .way-section-head h2{color:#20364a}
+#shd-wayans-page[data-theme="light"] .way-section-head p{color:#50677b}
+#shd-wayans-page[data-theme="light"] .way-copy{color:#334e63}
+#shd-wayans-page[data-theme="light"] .way-poster-frame{background:rgba(255,255,255,.85);border-color:rgba(23,79,145,.18);box-shadow:0 15px 30px rgba(31,50,67,.12)}
+#shd-wayans-page[data-theme="light"] .way-poster-caption{color:#496175}
+#shd-wayans-page[data-theme="light"] .way-episode-card{background:linear-gradient(145deg,#fff,#eaf0f5);border-color:rgba(23,79,145,.17);box-shadow:0 16px 34px rgba(31,50,67,.11)}
+#shd-wayans-page[data-theme="light"] .way-episode-card h3{color:#20364a}
+#shd-wayans-page[data-theme="light"] .way-episode-card p{color:#53697c}
+#shd-wayans-page[data-theme="light"] .way-episode-footnote{background:rgba(23,79,145,.06);color:#445d72}
+#shd-wayans-page[data-theme="light"] .way-sponsor-message{background:linear-gradient(125deg,rgba(23,79,145,.11),rgba(255,255,255,.88) 68%);border-color:rgba(23,79,145,.21)}
+#shd-wayans-page[data-theme="light"] .way-sponsor-message strong{color:#20364a}
+#shd-wayans-page[data-theme="light"] .way-sponsor-message p{color:#50677b}
+#shd-wayans-page[data-theme="light"] .way-donate-card{background:linear-gradient(145deg,rgba(255,245,241,.97),rgba(255,255,255,.92));border-color:rgba(216,61,56,.24)}
+#shd-wayans-page[data-theme="light"] .way-donate-card h3{color:#20364a}
+#shd-wayans-page[data-theme="light"] .way-donate-card p{color:#50677b}
+#shd-wayans-page[data-theme="light"] .way-donate-note{color:#667a8b}
+#shd-wayans-page[data-theme="light"] .way-contact-card{background:rgba(255,255,255,.68);border-color:rgba(31,53,72,.15)}
+#shd-wayans-page[data-theme="light"] .way-contact-card strong{color:#243d53}
+#shd-wayans-page[data-theme="light"] .way-contact-card span{color:#5a7082}
+#shd-wayans-page[data-theme="light"] .way-faq details{background:rgba(255,255,255,.68);border-color:rgba(31,53,72,.15)}
+#shd-wayans-page[data-theme="light"] .way-faq summary{color:#243d53}
+#shd-wayans-page[data-theme="light"] .way-faq-answer{color:#526a7e}
+#shd-wayans-page[data-theme="light"] .way-faq-answer a{color:#174f91}
+#shd-wayans-page[data-theme="light"] .way-gallery a{border-color:rgba(23,79,145,.16);box-shadow:0 12px 25px rgba(31,50,67,.13)}
+#shd-wayans-page[data-theme="light"] .way-footer{background:rgba(12,22,34,.95)}
+@media(max-width:980px){
+  #shd-wayans-page .way-nav{flex-wrap:wrap;justify-content:space-between}
+  #shd-wayans-page .way-nav-links{order:3;width:100%;justify-content:center;padding:2px 0 7px}
+  #shd-wayans-page .way-hero{grid-template-columns:minmax(0,1fr) minmax(250px,.72fr)}
+  #shd-wayans-page .way-episode-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #shd-wayans-page .way-episode-card:last-child{grid-column:span 2}
+  #shd-wayans-page .way-episode-card:last-child .way-episode-cover{height:210px}
+}
+@media(max-width:700px){
+  #shd-wayans-page .way-wrap{width:calc(100% - 28px)}
+  #shd-wayans-page .way-nav{gap:9px;padding:9px 0}
+  #shd-wayans-page .way-brand img{width:43px;height:43px;flex-basis:43px}
+  #shd-wayans-page .way-brand-copy{font-size:11px}
+  #shd-wayans-page .way-brand-copy small{font-size:8px}
+  #shd-wayans-page .way-nav-cta{min-height:34px;padding:7px 10px;font-size:10px}
+  #shd-wayans-page .way-nav-links{justify-content:flex-start;gap:12px;overflow-x:auto;flex-wrap:nowrap;white-space:nowrap;padding:4px 0 9px;font-size:11px}
+  #shd-wayans-page .way-theme{min-height:32px;padding:6px 9px;font-size:10px}
+  #shd-wayans-page .way-hero{grid-template-columns:1fr;padding:20px 0 34px}
+  #shd-wayans-page .way-hero-copy{padding:23px 20px;border-radius:21px}
+  #shd-wayans-page .way-title{font-size:clamp(46px,13vw,66px)}
+  #shd-wayans-page .way-lead{font-size:15px}
+  #shd-wayans-page .way-hero-art{min-height:0;max-height:490px}
+  #shd-wayans-page .way-hero-photo{min-height:390px;max-height:460px;object-position:center 22%}
+  #shd-wayans-page .way-facts{grid-template-columns:1fr;gap:8px;margin-bottom:17px}
+  #shd-wayans-page .way-fact{display:flex;align-items:center;gap:13px;padding:12px 15px}
+  #shd-wayans-page .way-fact strong{min-width:96px;font-size:16px}
+  #shd-wayans-page .way-fact span{margin-top:0;font-size:10px}
+  #shd-wayans-page .way-section{padding:12px 0 18px}
+  #shd-wayans-page .way-panel{padding:21px 17px;border-radius:19px}
+  #shd-wayans-page .way-panel-offset{transform:none}
+  #shd-wayans-page .way-section-head{display:block}
+  #shd-wayans-page .way-section-head p{margin-top:10px}
+  #shd-wayans-page .way-about-grid{grid-template-columns:1fr;gap:19px}
+  #shd-wayans-page .way-poster-frame img{height:205px}
+  #shd-wayans-page .way-episode-grid{grid-template-columns:1fr}
+  #shd-wayans-page .way-episode-card:last-child{grid-column:auto}
+  #shd-wayans-page .way-episode-cover{height:210px}
+  #shd-wayans-page .way-episode-card:last-child .way-episode-cover{height:210px}
+  #shd-wayans-page .way-sponsor-grid{grid-template-columns:1fr}
+  #shd-wayans-page .way-contact-grid{grid-template-columns:1fr}
+  #shd-wayans-page .way-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  #shd-wayans-page .way-gallery img{height:125px}
+  #shd-wayans-page .way-footer-links{gap:10px}
+  #shd-wayans-page .way-backtop{right:13px;bottom:13px;width:39px;height:39px}
+}
+@media(prefers-reduced-motion:reduce){
+  #shd-wayans-page *,#shd-wayans-page *:before,#shd-wayans-page *:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}
+</style>
+
+<div id="shd-wayans-page" data-theme="dark">
+  <header class="way-header" id="way-top">
+    <div class="way-wrap way-nav">
+      <a class="way-brand" href="https://shadinsky.ru/glavnaya" aria-label="На главную сайта «Озвучено по версии Шадинского»">
+        <img src="https://optim.tildacdn.com/tila6264-6539-4163-b166-306530626535/-/resize/640x/-/format/webp/brand-logo.webp" alt="Логотип «Озвучено по версии Шадинского»" width="53" height="53" decoding="async">
+        <span class="way-brand-copy">Озвучено по версии Шадинского<small>Авторский проект · с 2008 года</small></span>
+      </a>
+      <nav class="way-nav-links" aria-label="Навигация по странице">
+        <a href="#way-about">О сериале</a>
+        <a href="#way-episodes">Серии</a>
+        <a href="#way-support">Поддержка</a>
+        <a href="#way-faq">ЧаВо</a>
+        <a href="https://shadinsky.ru/shadinsky">О студии</a>
+        <button class="way-theme" id="way-theme-toggle" type="button" aria-label="Включить светлую тему" aria-pressed="false"><span id="way-theme-icon" aria-hidden="true">☀</span><span id="way-theme-label">Светлая тема</span></button>
+      </nav>
+      <a class="way-nav-cta" href="https://shadinsky.ru/donate">Поддержать проект ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="way-wrap">
+      <nav class="way-breadcrumbs" aria-label="Хлебные крошки"><a href="https://shadinsky.ru/glavnaya">Главная</a><span>›</span>Братья Вайанс</nav>
+      <section class="way-hero" aria-labelledby="way-title">
+        <div class="way-hero-copy">
+          <div class="way-kicker">The Wayans Bros. · 1995–1999</div>
+          <h1 class="way-title" id="way-title">Братья <span>Вайанс</span></h1>
+          <p class="way-lead">Комедийный ситком о братьях Макаре и Жоре, их семье, работе и ежедневных приключениях</p>
+          <div class="way-meta"><span class="way-pill">The Wayans Bros.</span><span class="way-pill">Комедия</span><span class="way-pill">Русская озвучка</span><span class="way-pill">1995–1999</span></div>
+          <div class="way-actions">
+            <a class="way-btn way-btn-primary" href="#way-episodes">Перейти к сериям ↓</a>
+            <a class="way-btn way-btn-secondary" href="#way-about">О сериале</a>
+          </div>
+        </div>
+        <aside class="way-hero-art" aria-label="Промопостер сериала «Братья Вайанс»">
+          <img class="way-hero-photo" src="https://optim.tildacdn.com/tila3438-6236-4662-b264-373163376666/-/format/webp/cl1qSXjncid40bTUC3Th.jpg.webp" alt="Оригинальный промопостер сериала The Wayans Bros." width="900" height="1200" fetchpriority="high">
+          <div class="way-art-label">The Wayans Bros.</div>
+        </aside>
+      </section>
+
+      <div class="way-facts" aria-label="О сериале">
+        <div class="way-fact"><strong>1995–1999</strong><span>Годы выхода оригинального ситкома</span></div>
+        <div class="way-fact"><strong>Семья и работа</strong><span>Повседневные истории, комедия и приключения</span></div>
+        <div class="way-fact"><strong>По версии Шадинского</strong><span>Перевод и русская озвучка проекта</span></div>
+      </div>
+    </div>
+
+    <section class="way-section" id="way-about">
+      <div class="way-wrap">
+        <div class="way-panel way-panel-offset">
+          <div class="way-section-head">
+            <div><div class="way-kicker">Знакомство с сериалом</div><h2>Братья, семья и каждый день</h2></div>
+            <p>Оригинальный ситком 1990-х — с характером, семейными историями и узнаваемой атмосферой своего времени</p>
+          </div>
+          <div class="way-about-grid">
+            <div class="way-copy">
+              <p>«Братья Вайанс» — комедийная история о двух братьях, Макаре и Жоре. Работа, семья, друзья и обычные дела постоянно превращаются для них в череду неожиданных ситуаций</p>
+              <p>На этой странице собраны материалы сериала, кадры из отдельных эпизодов и информация о русской версии проекта «Озвучено по версии Шадинского»</p>
+              <p>Визуальная часть страницы опирается на оригинальные постеры и кадры сериала, а не на изображения из других ситкомов</p>
+            </div>
+            <div class="way-poster-stack" aria-label="Промоматериалы сериала">
+              <div class="way-poster-frame">
+                <img src="https://optim.tildacdn.com/tila6135-6632-4730-b432-313436326638/-/format/webp/kp6exViXbANzUXlx6qct.jpg.webp" alt="Промоматериал The Wayans Bros. с братьями" loading="lazy" width="700" height="900">
+                <div class="way-poster-caption">The Wayans Bros.</div>
+              </div>
+              <div class="way-poster-frame">
+                <img src="https://optim.tildacdn.com/tila3163-3738-4535-a434-346565373364/-/format/webp/NVJjwj4AewxFc69PyG1_.jpg.webp" alt="Портрет братьев из промоматериалов сериала" loading="lazy" width="700" height="900">
+                <div class="way-poster-caption">Братья Вайанс</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="way-section" id="way-episodes">
+      <div class="way-wrap">
+        <div class="way-panel">
+          <div class="way-section-head">
+            <div><div class="way-kicker">Материалы третьего сезона</div><h2>Серии и кадры</h2></div>
+            <p>Кадры сгруппированы по эпизодам. По наличию выпусков и ссылкам на просмотр можно уточнить в поддержке проекта</p>
+          </div>
+          <div class="way-episode-grid">
+            <article class="way-episode-card">
+              <img class="way-episode-cover" src="https://optim.tildacdn.com/tila3465-6231-4530-a264-323936316263/-/format/webp/TheWayansBrosS03E10G.jpg.webp" alt="Кадр из The Wayans Bros., сезон 3, серия 10" loading="lazy" width="900" height="620">
+              <span class="way-episode-code">СЕЗОН 3 · СЕРИЯ 10</span>
+              <h3>Эпизод 3×10</h3>
+              <p>Кадр из десятой серии третьего сезона</p>
+              <div class="way-episode-thumbs">
+                <img src="https://optim.tildacdn.com/tila6361-3963-4961-b361-663834303634/-/format/webp/TheWayansBrosS03E10G.jpg.webp" alt="Дополнительный кадр из серии 3×10" loading="lazy" width="300" height="200">
+              </div>
+              <a class="way-small-link" href="https://t.me/shadinsky_podpiska" target="_blank" rel="noopener">Уточнить о просмотре ↗</a>
+            </article>
+            <article class="way-episode-card">
+              <img class="way-episode-cover" src="https://optim.tildacdn.com/tila3738-3865-4162-a133-653061623564/-/format/webp/TheWayansBrosS03E12B.jpg.webp" alt="Кадр из The Wayans Bros., сезон 3, серия 12" loading="lazy" width="900" height="620">
+              <span class="way-episode-code">СЕЗОН 3 · СЕРИЯ 12</span>
+              <h3>«Парни в лесу»</h3>
+              <p>Boyz in the Woods — кадры из эпизода с героями сериала</p>
+              <div class="way-episode-thumbs">
+                <img src="https://optim.tildacdn.com/tila3038-6438-4437-b338-636561366163/-/format/webp/TheWayansBrosS03E12B.jpg.webp" alt="Дополнительный кадр из серии 3×12" loading="lazy" width="300" height="200">
+                <img src="https://optim.tildacdn.com/tila3063-6363-4165-b133-646264633764/-/format/webp/TheWayansBrosS03E12B.jpg.webp" alt="Ещё один кадр из серии 3×12" loading="lazy" width="300" height="200">
+                <img src="https://raw.githubusercontent.com/askosplace/shadinsky-backup/main/assets/wayans/The.Wayans.Bros.S03E12.Boyz.in.the.Woods.1080p.WEB-DL.DD2.0.H.264-squalor.mkv_snapshot_02.30.313.jpg" alt="Кадр из серии 3×12: сцена в кафе" loading="lazy" width="300" height="200">
+              </div>
+              <a class="way-small-link" href="https://t.me/shadinsky_podpiska" target="_blank" rel="noopener">Уточнить о просмотре ↗</a>
+            </article>
+            <article class="way-episode-card">
+              <img class="way-episode-cover" src="https://optim.tildacdn.com/tila6664-3266-4038-b163-303537623939/-/format/webp/TheWayansBrosS03E13L.jpg.webp" alt="Кадр из The Wayans Bros., сезон 3, серия 13" loading="lazy" width="900" height="620">
+              <span class="way-episode-code">СЕЗОН 3 · СЕРИЯ 13</span>
+              <h3>«Жизнь без Марлона»</h3>
+              <p>Life Without Marlon — кадр из эпизода тринадцатой серии</p>
+              <div class="way-episode-thumbs">
+                <img src="https://raw.githubusercontent.com/askosplace/shadinsky-backup/main/assets/wayans/The.Wayans.Bros.S03E13.Life.Without.Marlon.1080p.WEB-DL.DD2.0.H.264-squalor.mkv_snapshot_00.27.076.jpg" alt="Кадр из серии 3×13" loading="lazy" width="300" height="200">
+              </div>
+              <a class="way-small-link" href="https://t.me/shadinsky_podpiska" target="_blank" rel="noopener">Уточнить о просмотре ↗</a>
+            </article>
+          </div>
+          <div class="way-episode-footnote">Это подборка кадров, а не отметка о наличии готовой русской версии каждой серии. Перед просмотром уточните доступность конкретного выпуска в поддержке</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="way-section" id="way-gallery">
+      <div class="way-wrap">
+        <div class="way-panel">
+          <div class="way-section-head">
+            <div><div class="way-kicker">Оригинальные материалы</div><h2>Галерея сериала</h2></div>
+            <p>Постеры и кадры The Wayans Bros. Откройте изображение, чтобы посмотреть его в полном размере</p>
+          </div>
+          <div class="way-gallery">
+            <a href="https://optim.tildacdn.com/tila3033-3034-4139-a361-633864373533/-/format/webp/xmbV7HcX9hXvxSvd6WJD.jpg.webp" target="_blank" rel="noopener" aria-label="Открыть промопостер сериала"><img src="https://optim.tildacdn.com/tila3033-3034-4139-a361-633864373533/-/format/webp/xmbV7HcX9hXvxSvd6WJD.jpg.webp" alt="Промопостер The Wayans Bros." loading="lazy"><span class="way-gallery-label">Промопостер</span></a>
+            <a href="https://optim.tildacdn.com/tila3465-6231-4530-a264-323936316263/-/format/webp/TheWayansBrosS03E10G.jpg.webp" target="_blank" rel="noopener" aria-label="Открыть кадр из серии 3×10"><img src="https://optim.tildacdn.com/tila3465-6231-4530-a264-323936316263/-/format/webp/TheWayansBrosS03E10G.jpg.webp" alt="Кадр из серии 3×10" loading="lazy"><span class="way-gallery-label">Сезон 3 · серия 10</span></a>
+            <a href="https://optim.tildacdn.com/tila6361-3963-4961-b361-663834303634/-/format/webp/TheWayansBrosS03E10G.jpg.webp" target="_blank" rel="noopener" aria-label="Открыть дополнительный кадр из серии 3×10"><img src="https://optim.tildacdn.com/tila6361-3963-4961-b361-663834303634/-/format/webp/TheWayansBrosS03E10G.jpg.webp" alt="Дополнительный кадр из серии 3×10" loading="lazy"><span class="way-gallery-label">Сезон 3 · серия 10</span></a>
+            <a href="https://optim.tildacdn.com/tila3738-3865-4162-a133-653061623564/-/format/webp/TheWayansBrosS03E12B.jpg.webp" target="_blank" rel="noopener" aria-label="Открыть кадр из серии 3×12"><img src="https://optim.tildacdn.com/tila3738-3865-4162-a133-653061623564/-/format/webp/TheWayansBrosS03E12B.jpg.webp" alt="Кадр из серии 3×12" loading="lazy"><span class="way-gallery-label">Сезон 3 · серия 12</span></a>
+            <a href="https://optim.tildacdn.com/tila3038-6438-4437-b338-636561366163/-/format/webp/TheWayansBrosS03E12B.jpg.webp" target="_blank" rel="noopener" aria-label="Открыть дополнительный кадр из серии 3×12"><img src="https://optim.tildacdn.com/tila3038-6438-4437-b338-636561366163/-/format/webp/TheWayansBrosS03E12B.jpg.webp" alt="Дополнительный кадр из серии 3×12" loading="lazy"><span class="way-gallery-label">Сезон 3 · серия 12</span></a>
+            <a href="https://optim.tildacdn.com/tila3063-6363-4165-b133-646264633764/-/format/webp/TheWayansBrosS03E12B.jpg.webp" target="_blank" rel="noopener" aria-label="Открыть ещё один кадр из серии 3×12"><img src="https://optim.tildacdn.com/tila3063-6363-4165-b133-646264633764/-/format/webp/TheWayansBrosS03E12B.jpg.webp" alt="Ещё один кадр из серии 3×12" loading="lazy"><span class="way-gallery-label">Сезон 3 · серия 12</span></a>
+            <a href="https://raw.githubusercontent.com/askosplace/shadinsky-backup/main/assets/wayans/The.Wayans.Bros.S03E12.Boyz.in.the.Woods.1080p.WEB-DL.DD2.0.H.264-squalor.mkv_snapshot_02.42.028.jpg" target="_blank" rel="noopener" aria-label="Открыть кадр из серии 3×12"><img src="https://raw.githubusercontent.com/askosplace/shadinsky-backup/main/assets/wayans/The.Wayans.Bros.S03E12.Boyz.in.the.Woods.1080p.WEB-DL.DD2.0.H.264-squalor.mkv_snapshot_02.42.028.jpg" alt="Кадр из серии 3×12, герой в красной рубашке" loading="lazy"><span class="way-gallery-label">Сезон 3 · серия 12</span></a>
+            <a href="https://raw.githubusercontent.com/askosplace/shadinsky-backup/main/assets/wayans/The.Wayans.Bros.S03E12.Boyz.in.the.Woods.1080p.WEB-DL.DD2.0.H.264-squalor.mkv_snapshot_03.09.505.jpg" target="_blank" rel="noopener" aria-label="Открыть общий кадр из серии 3×12"><img src="https://raw.githubusercontent.com/askosplace/shadinsky-backup/main/assets/wayans/The.Wayans.Bros.S03E12.Boyz.in.the.Woods.1080p.WEB-DL.DD2.0.H.264-squalor.mkv_snapshot_03.09.505.jpg" alt="Общий кадр с героями в кафе из серии 3×12" loading="lazy"><span class="way-gallery-label">Сезон 3 · серия 12</span></a>
+            <a href="https://raw.githubusercontent.com/askosplace/shadinsky-backup/main/assets/wayans/The.Wayans.Bros.S03E13.Life.Without.Marlon.1080p.WEB-DL.DD2.0.H.264-squalor.mkv_snapshot_00.27.076.jpg" target="_blank" rel="noopener" aria-label="Открыть кадр из серии 3×13"><img src="https://raw.githubusercontent.com/askosplace/shadinsky-backup/main/assets/wayans/The.Wayans.Bros.S03E13.Life.Without.Marlon.1080p.WEB-DL.DD2.0.H.264-squalor.mkv_snapshot_00.27.076.jpg" alt="Кадр с братьями из серии 3×13" loading="lazy"><span class="way-gallery-label">Сезон 3 · серия 13</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="way-section" id="way-support">
+      <div class="way-wrap">
+        <div class="way-panel">
+          <div class="way-section-head">
+            <div><div class="way-kicker">Спасибо за поддержку</div><h2>Проект выходит при поддержке зрителей</h2></div>
+            <p>У «Братьев Вайанс» нет платной подписки. Поддержка проекта остаётся добровольной</p>
+          </div>
+          <div class="way-sponsor-grid">
+            <div class="way-sponsor-message">
+              <div class="way-kicker">Спонсор проекта</div>
+              <strong>Артём Пальчиков</strong>
+              <p>Проект выходит при поддержке Артёма Пальчикова. Спасибо за участие в проекте</p>
+            </div>
+            <div class="way-donate-card">
+              <h3>Хотите поддержать озвучку?</h3>
+              <p>Можно помочь проекту добровольным донатом. Это не подписка, не плата за просмотр и не обязательное условие доступа к сериалу</p>
+              <a class="way-btn way-btn-primary" href="https://shadinsky.ru/donate">Поддержать проект ↗</a>
+              <small class="way-donate-note">Решение о поддержке остаётся полностью добровольным</small>
+            </div>
+          </div>
+          <div class="way-contact-grid">
+            <a class="way-contact-card" href="https://t.me/shadinsky_podpiska" target="_blank" rel="noopener"><span><strong>Поддержка в Telegram</strong><span>Вопросы о сериях и работе проекта</span></span><b aria-hidden="true">↗</b></a>
+            <a class="way-contact-card" href="https://vk.ru/shadinsky" target="_blank" rel="noopener"><span><strong>Сообщество ВКонтакте</strong><span>Новости и материалы проекта</span></span><b aria-hidden="true">↗</b></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="way-section" id="way-faq">
+      <div class="way-wrap">
+        <div class="way-panel">
+          <div class="way-section-head">
+            <div><div class="way-kicker">Помощь зрителям</div><h2>Частые вопросы</h2></div>
+            <p>О сериале, просмотре, добровольной поддержке и связи с проектом</p>
+          </div>
+          <div class="way-faq">
+            <details><summary>Нужна ли подписка на «Братьев Вайанс»?</summary><div class="way-faq-answer"><p>Нет. Для этого проекта не предусмотрена платная подписка. Добровольная поддержка не является обязательным условием просмотра</p></div></details>
+            <details><summary>Где уточнить, какие серии доступны?</summary><div class="way-faq-answer"><p>Напишите в поддержку проекта в Telegram. Укажите сезон и номер серии — вам помогут уточнить наличие выпуска и актуальную ссылку на просмотр</p><p><a href="https://t.me/shadinsky_podpiska" target="_blank" rel="noopener">Написать в Telegram →</a></p></div></details>
+            <details><summary>Кто поддерживает выход проекта?</summary><div class="way-faq-answer"><p>Проект выходит при поддержке Артёма Пальчикова. Спасибо за участие в проекте</p></div></details>
+            <details><summary>Как можно поддержать студию?</summary><div class="way-faq-answer"><p>На странице поддержки собраны способы добровольного доната. Он не даёт отдельного платного доступа к «Братьям Вайанс» и остаётся делом вашего желания</p><p><a href="https://shadinsky.ru/donate" target="_blank" rel="noopener">Перейти на страницу поддержки →</a></p></div></details>
+            <details><summary>Куда сообщить об ошибке в озвучке или на странице?</summary><div class="way-faq-answer"><p>Напишите в Telegram-поддержку и коротко опишите проблему. При необходимости укажите номер серии и момент, где возникла ошибка</p><p><a href="https://t.me/shadinsky_podpiska" target="_blank" rel="noopener">Связаться с поддержкой →</a></p></div></details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="way-footer">
+    <div class="way-wrap">
+      <div class="way-footer-top">
+        <a class="way-footer-brand" href="https://shadinsky.ru/glavnaya"><img src="https://optim.tildacdn.com/tila6264-6539-4163-b166-306530626535/-/resize/640x/-/format/webp/brand-logo.webp" alt="" width="38" height="38">Озвучено по версии Шадинского</a>
+        <nav class="way-footer-links" aria-label="Другие страницы проекта">
+          <a href="https://shadinsky.ru/glavnaya">Главная</a>
+          <a href="https://shadinsky.ru/shadinsky">О студии</a>
+          <a href="https://shadinsky.ru/chicago_fire">Пожарные Чикаго</a>
+          <a href="https://shadinsky.ru/chicago_pd">Полиция Чикаго</a>
+          <a href="https://shadinsky.ru/donate">Добровольная поддержка</a>
+        </nav>
+      </div>
+      <div class="way-footer-bottom"><span>© 2008–2026 «Озвучено по версии Шадинского»</span><div class="way-social"><a href="https://t.me/shadinsky_podpiska" target="_blank" rel="noopener">Telegram</a><a href="https://vk.ru/shadinsky" target="_blank" rel="noopener">VK</a><a href="mailto:sha_d@mail.ru">Почта</a></div></div>
+    </div>
+  </footer>
+
+  <button class="way-backtop" id="way-backtop" type="button" aria-label="Наверх" title="Наверх"><span aria-hidden="true">↑</span></button>
+</div>
+
+<script>
+(function(){
+  var root=document.getElementById('shd-wayans-page');
+  if(!root||root.dataset.wayReady==='1')return;
+  root.dataset.wayReady='1';
+  var toggle=root.querySelector('#way-theme-toggle');
+  var icon=root.querySelector('#way-theme-icon');
+  var label=root.querySelector('#way-theme-label');
+  var backtop=root.querySelector('#way-backtop');
+  var key='shd-wayans-theme';
+  function readTheme(){
+    try{return localStorage.getItem(key)==='light'?'light':'dark'}catch(e){return 'dark'}
+  }
+  function applyTheme(theme){
+    var light=theme==='light';
+    root.setAttribute('data-theme',light?'light':'dark');
+    if(toggle){
+      toggle.setAttribute('aria-pressed',light?'true':'false');
+      toggle.setAttribute('aria-label',light?'Включить тёмную тему':'Включить светлую тему');
+    }
+    if(icon)icon.textContent=light?'☾':'☀';
+    if(label)label.textContent=light?'Тёмная тема':'Светлая тема';
+    try{localStorage.setItem(key,light?'light':'dark')}catch(e){}
+  }
+  applyTheme(readTheme());
+  if(toggle)toggle.addEventListener('click',function(){
+    applyTheme(root.getAttribute('data-theme')==='light'?'dark':'light');
+  });
+  function updateBacktop(){
+    if(backtop){
+      if(window.scrollY>440)backtop.classList.add('is-visible');
+      else backtop.classList.remove('is-visible');
+    }
+  }
+  if(backtop)backtop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+  window.addEventListener('scroll',updateBacktop,{passive:true});
+  updateBacktop();
+})();
+</script>
