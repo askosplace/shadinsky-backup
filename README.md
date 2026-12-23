@@ -49,6 +49,12 @@ Use the full-page export as the current reference. Use the five excerpts only wh
 
 The Chicago exports do not include their Tilda record IDs. Locate the corresponding custom HTML/T123 block by matching its existing contents in Tilda; do not infer a record ID.
 
+
+### Wayans Bros. series page — Tilda draft
+- `tilda-ready/wayans/wayans.html` — complete code for a standalone custom HTML/T123 block for the planned «Братья Вайанс» page. The Tilda page alias has not yet been assigned.
+- The page uses the supplied Wayans posters and episode stills. The four additional source stills are stored in `assets/wayans/`; nine other images are referenced from the user's Tilda CDN uploads.
+- The page is intentionally non-subscription-based: the project is credited to sponsor Артём Пальчиков, and the optional donation CTA links to `https://shadinsky.ru/donate`. A donation is not described as payment for access.
+
 ## Source and rollback
 
 - `tilda-ready/studio/shadinsky.html` and `tilda-ready/root/glavnaya.html` are the current full-page source exports for their respective pages.
