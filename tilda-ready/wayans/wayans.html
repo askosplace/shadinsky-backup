@@ -678,9 +678,10 @@
 #shd-wayans-page{
   background-color:#09121d!important;
   background-image:
-    radial-gradient(ellipse at 50% 0,rgba(23,79,145,.2),transparent 40%),
-    linear-gradient(160deg,#09121d 0%,#111d2a 48%,#09131f 100%)!important;
-  background-attachment:scroll!important;
+    linear-gradient(160deg,rgba(5,12,21,.58),rgba(7,15,25,.48) 48%,rgba(5,10,18,.66)),
+    url("https://raw.githubusercontent.com/askosplace/shadinsky-backup/main/assets/wayans/wayans-photo-underlay.svg")!important;
+  background-position:center,center 42%!important;background-size:cover!important;background-repeat:no-repeat!important;
+  background-attachment:fixed!important;
 }
 #shd-wayans-page .way-hero{
   position:relative!important;isolation:isolate!important;
@@ -762,8 +763,11 @@
 /* Light mode uses the same show stills, with a brighter photographic base. */
 #shd-wayans-page[data-theme="light"]{
   background-color:#e8edf2!important;
-  background-image:linear-gradient(145deg,#e8edf2 0%,#f4f1e8 50%,#e6edf3 100%)!important;
-  background-attachment:scroll!important;
+  background-image:
+    linear-gradient(160deg,rgba(238,243,247,.7),rgba(240,243,244,.58) 48%,rgba(235,240,244,.74)),
+    url("https://raw.githubusercontent.com/askosplace/shadinsky-backup/main/assets/wayans/wayans-photo-underlay.svg")!important;
+  background-position:center,center 42%!important;background-size:cover!important;background-repeat:no-repeat!important;
+  background-attachment:fixed!important;
 }
 #shd-wayans-page[data-theme="light"] .way-hero:before{
   background-image:
@@ -786,6 +790,7 @@
   backdrop-filter:blur(12px) saturate(1.12)!important;
 }
 @media(max-width:700px){
+  #shd-wayans-page,#shd-wayans-page[data-theme="light"]{background-attachment:scroll!important;background-position:center,center 42%!important}
   #shd-wayans-page .way-hero:before{background-position:center,center,55% 30%}
   #shd-wayans-page .way-section{padding:30px 0 38px!important}
   #shd-wayans-page .way-section:before{
