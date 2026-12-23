@@ -538,6 +538,25 @@
   });
   window.addEventListener('scroll',updateBacktop,{passive:true});
   updateBacktop();
+  /* Keep vertical document scrolling, but cancel one-finger horizontal page drags. */
+  var wayTouchStart=null;
+  window.addEventListener('touchstart',function(event){
+    if(event.touches&&event.touches.length===1){
+      wayTouchStart={x:event.touches[0].clientX,y:event.touches[0].clientY};
+    }else{
+      wayTouchStart=null;
+    }
+  },{capture:true,passive:true});
+  window.addEventListener('touchmove',function(event){
+    if(!wayTouchStart||!event.touches||event.touches.length!==1)return;
+    var dx=event.touches[0].clientX-wayTouchStart.x;
+    var dy=event.touches[0].clientY-wayTouchStart.y;
+    if(Math.abs(dx)>9&&Math.abs(dx)>Math.abs(dy)*1.15&&event.cancelable){
+      event.preventDefault();
+    }
+  },{capture:true,passive:false});
+  window.addEventListener('touchend',function(){wayTouchStart=null;},{capture:true,passive:true});
+  window.addEventListener('touchcancel',function(){wayTouchStart=null;},{capture:true,passive:true});
 })();
 </script>
 
@@ -793,5 +812,31 @@
   #shd-wayans-page .way-video-grid{grid-template-columns:minmax(0,1fr)!important;gap:14px!important}
   #shd-wayans-page .way-video-card{padding:9px!important}
   #shd-wayans-page .way-video-card-info{padding:10px 3px 2px!important}
+}
+</style>
+<style id="shd-wayans-final-mobile-overflow-v1">
+/* Authoritative last layer: all prior styles have already been loaded. */
+@media(max-width:980px){
+  html,body{
+    max-width:100%!important;
+    overflow-x:hidden!important;
+    overflow-x:clip!important;
+    overscroll-behavior-x:none!important;
+    touch-action:pan-y!important;
+  }
+  #allrecords,
+  .t-rec:has(#shd-wayans-page),
+  .t-rec:has(#shd-wayans-page) .t123,
+  .t-rec:has(#shd-wayans-page) .t-container_100,
+  .t-rec:has(#shd-wayans-page) .t-width_100,
+  #shd-wayans-page{
+    max-width:100%!important;
+    overflow-x:hidden!important;
+    overflow-x:clip!important;
+    overscroll-behavior-x:none!important;
+    touch-action:pan-y!important;
+  }
+  /* v13 previously overrode the earlier mobile overflow rule; this one is last. */
+  #shd-wayans-page .way-hero-art{overflow:hidden!important}
 }
 </style>
