@@ -8,6 +8,8 @@ Canonical source repository: https://github.com/askosplace/shadinsky-backup
 - `/shadinsky` — studio and author homepage. Current full-page export: `tilda-ready/studio/shadinsky.html`.
 - `/chicago_fire` — Chicago Fire page.
 - `/chicago_pd` — Chicago P.D. page.
+
+The Chicago Fire and Chicago P.D. pages cross-link to each other in both the top navigation and the footer, making the two current series easy to discover from either page.
 - `/donate` — payment methods and final payment instructions.
 - `/` — the earlier standalone viewer T123 implementation is retained separately in `tilda-ready/root/root-viewer-tilda-package.zip`; do not confuse it with the current `/glavnaya` export.
 
