@@ -52,10 +52,10 @@ The Chicago exports do not include their Tilda record IDs. Locate the correspond
 
 ### Wayans Bros. series page — Tilda draft
 - `tilda-ready/wayans/wayans.html` — complete code for a standalone custom HTML/T123 block for the planned `/bratya-wayans` page.
-- The current source uses the uploaded Wayans posters and episode stills: all 13 unique supplied images are referenced. Four stills are in `assets/wayans/`; nine are referenced from the user's Tilda CDN uploads.
-- The layout uses the Shadinsky floating-panel system: separated glass panels, deep shadows, visible city background, staggered section elevations, and mobile overrides.
+- Uses the supplied Wayans posters and episode stills: all 13 unique supplied images are referenced. Four stills are in `assets/wayans/`; nine are referenced from the user's Tilda CDN uploads.
+- The photographic underlay behind the floating glass panels uses actual show stills in each major section. It intentionally does not use Chicago city backgrounds, palm trees, generic city images, or unrelated sitcom imagery.
+- The layout retains the Shadinsky floating-panel system, translucent glass surfaces, deep shadows, alternating section elevation, and mobile overrides.
 - The project is not subscription-based: it credits sponsor Артём Пальчиков; an optional donation CTA links to `https://shadinsky.ru/donate` and is not described as payment for access.
-
 
 ## Source and rollback
 
