@@ -51,9 +51,11 @@ The Chicago exports do not include their Tilda record IDs. Locate the correspond
 
 
 ### Wayans Bros. series page — Tilda draft
-- `tilda-ready/wayans/wayans.html` — complete code for a standalone custom HTML/T123 block for the planned «Братья Вайанс» page. The Tilda page alias has not yet been assigned.
-- The page uses the supplied Wayans posters and episode stills. The four additional source stills are stored in `assets/wayans/`; nine other images are referenced from the user's Tilda CDN uploads.
-- The page is intentionally non-subscription-based: the project is credited to sponsor Артём Пальчиков, and the optional donation CTA links to `https://shadinsky.ru/donate`. A donation is not described as payment for access.
+- `tilda-ready/wayans/wayans.html` — complete code for a standalone custom HTML/T123 block for the planned `/bratya-wayans` page.
+- The current source uses the uploaded Wayans posters and episode stills: all 13 unique supplied images are referenced. Four stills are in `assets/wayans/`; nine are referenced from the user's Tilda CDN uploads.
+- The layout uses the Shadinsky floating-panel system: separated glass panels, deep shadows, visible city background, staggered section elevations, and mobile overrides.
+- The project is not subscription-based: it credits sponsor Артём Пальчиков; an optional donation CTA links to `https://shadinsky.ru/donate` and is not described as payment for access.
+
 
 ## Source and rollback
 
