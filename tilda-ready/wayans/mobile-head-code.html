@@ -1,0 +1,39 @@
+<script id="shd-wayans-mobile-viewport-guard">
+(function(){
+  if(window.__shdWayansMobileViewportGuard)return;
+  window.__shdWayansMobileViewportGuard=true;
+
+  var viewportContent='width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no';
+
+  function applyViewport(){
+    var metas=document.querySelectorAll('meta[name="viewport"]');
+    var meta=metas.length?metas[0]:null;
+    if(!meta){
+      meta=document.createElement('meta');
+      meta.name='viewport';
+      (document.head||document.documentElement).appendChild(meta);
+    }
+    meta.setAttribute('content',viewportContent);
+    for(var i=1;i<metas.length;i++){
+      if(metas[i].parentNode)metas[i].parentNode.removeChild(metas[i]);
+    }
+  }
+  applyViewport();
+
+  /* Safari/iOS pinch gestures. */
+  function cancelGesture(event){
+    if(event.cancelable)event.preventDefault();
+  }
+  window.addEventListener('gesturestart',cancelGesture,{capture:true,passive:false});
+  window.addEventListener('gesturechange',cancelGesture,{capture:true,passive:false});
+
+  /* Multi-touch fallback for Android and embedded mobile browsers. */
+  function cancelMultiTouch(event){
+    if(event.touches&&event.touches.length>1&&event.cancelable){
+      event.preventDefault();
+    }
+  }
+  window.addEventListener('touchstart',cancelMultiTouch,{capture:true,passive:false});
+  window.addEventListener('touchmove',cancelMultiTouch,{capture:true,passive:false});
+})();
+</script>
