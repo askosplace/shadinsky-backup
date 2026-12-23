@@ -52,9 +52,9 @@ The Chicago exports do not include their Tilda record IDs. Locate the correspond
 
 ### Wayans Bros. series page — Tilda draft
 - `tilda-ready/wayans/wayans.html` — complete code for a standalone custom HTML/T123 block for the planned `/bratya-wayans` page.
-- `assets/wayans/wayans-brooklyn-urban-shadinsky-v1.svg` — current premium urban New York backdrop: Brooklyn Bridge, Manhattan high-rises, blue-hour atmosphere and the readable `ШАДИНСКИЙ` graffiti mural on a foreground brick wall.
-- `assets/wayans/wayans-nyc-90s-backdrop-v6.svg` — previous New York 1990s diner/taxi background, retained as a rollback option.
-- The current urban mural is loaded as a versioned SVG URL so the standalone Tilda block stays compact; dark and light themes share the same city scene.
+- `assets/wayans/светлый.jpg` and `assets/wayans/темный.jpg` — current photographic backdrops for light and dark themes respectively; both depict the Brooklyn Bridge, Manhattan skyline and `ШАДИНСКИЙ` graffiti.
+- `assets/wayans/wayans-brooklyn-urban-shadinsky-v1.svg` and `assets/wayans/wayans-nyc-90s-backdrop-v6.svg` — earlier vector concepts, retained as rollback options.
+- The page loads the matching photographic asset per theme via raw GitHub URLs; the standalone Tilda block stays compact and both modes retain their separate floating-panel treatments.
 - The current page uses this one themed background across the page, with the original show posters and stills retained inside content sections. The former still-photo collage underlay is not used.
 - Background visibility was increased by removing duplicate dark overlays and reducing glass-panel opacity/blur, while preserving readable text and both themes.
 - The layout retains the Shadinsky floating-panel system, staggered section elevation, and mobile overrides.
