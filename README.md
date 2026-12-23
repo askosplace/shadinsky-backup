@@ -52,7 +52,8 @@ The Chicago exports do not include their Tilda record IDs. Locate the correspond
 
 ### Wayans Bros. series page — Tilda draft
 - `tilda-ready/wayans/wayans.html` — complete code for a standalone custom HTML/T123 block for the planned `/bratya-wayans` page.
-- `assets/wayans/wayans-nyc-90s-backdrop.svg` — original vector backdrop, designed for the Wayans page: Harlem / New York street in a 1990s sitcom atmosphere, brick buildings, fire escapes, a corner diner, vintage yellow cab, and neon signage.
+- `assets/wayans/wayans-nyc-90s-backdrop-v6.svg` — vivid, high-contrast original New York 1990s street illustration; this is the current background asset used by the page.
+- The background is loaded as a versioned SVG URL so the standalone Tilda block stays compact; dark and light themes share the same visible city scene.
 - The current page uses this one themed background across the page, with the original show posters and stills retained inside content sections. The former still-photo collage underlay is not used.
 - Background visibility was increased by removing duplicate dark overlays and reducing glass-panel opacity/blur, while preserving readable text and both themes.
 - The layout retains the Shadinsky floating-panel system, staggered section elevation, and mobile overrides.
