@@ -482,6 +482,10 @@
         <a href="#fire-archive">Архив</a>
         <a href="#fire-howto">Как смотреть</a>
         <a href="#fire-access">Подписка</a>
+        
+        <a href="#fire-faq">ЧаВо</a>
+        <a href="https://shadinsky.ru/chicago_pd">Полиция Чикаго</a>
+        <a href="https://shadinsky.ru/shadinsky">О студии</a>
         <a class="fire-menu-cta" href="https://shadinsky.ru/donate">Оформить доступ ↗</a>
         <button class="fire-theme-toggle" type="button" id="fire-theme-toggle" aria-label="Включить светлую тему" aria-pressed="false" title="Переключить тему"><span class="fire-theme-icon" aria-hidden="true">☀</span><span class="fire-theme-label">Светлая тема</span></button>
       </nav>
@@ -782,5 +786,26 @@ html body .t-rec:has(#shd-fire-page) .t-container_100,
 html body .t-rec:has(#shd-fire-page) .t-width_100{
   background:transparent!important;
   background-image:none!important;
+}
+</style>
+
+<style id="fire-faq-flag-stripes-v1">
+/* Match the red-blue vertical FAQ accent used on /shadinsky. */
+#shd-fire-page .fire-faq details{
+  position:relative!important;
+}
+#shd-fire-page .fire-faq details:before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:0;
+  bottom:0;
+  width:3px;
+  background:linear-gradient(180deg,#e34d4e 0 48%,#4c9bd0 52% 100%);
+  pointer-events:none;
+  z-index:2;
+}
+#shd-fire-page .fire-faq summary{
+  padding-left:27px!important;
 }
 </style>
