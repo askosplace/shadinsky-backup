@@ -672,24 +672,24 @@
 </script>
 
 
-<style id="shd-wayans-nyc-backdrop-v4">
-/* Original illustrated Harlem / New York 1990s backdrop. */
+<style id="shd-wayans-nyc-backdrop-v5">
+/* The NYC scene is the visible stage. Avoid stacking dark overlays over it. */
 #shd-wayans-page{
-  background-color:#091421!important;
+  background-color:#101a27!important;
   background-image:
-    linear-gradient(180deg,rgba(5,12,22,.58),rgba(6,14,24,.46) 47%,rgba(5,11,19,.66)),
+    linear-gradient(180deg,rgba(5,12,22,.10),rgba(6,14,24,.08) 47%,rgba(5,11,19,.14)),
     url("https://raw.githubusercontent.com/askosplace/shadinsky-backup/main/assets/wayans/wayans-nyc-90s-backdrop.svg")!important;
   background-position:center,center 43%!important;
   background-size:cover!important;background-repeat:no-repeat!important;
   background-attachment:fixed!important;
 }
+/* Do not dim the artwork a second time inside each section. */
 #shd-wayans-page .way-hero{
   position:relative!important;isolation:isolate!important;background:transparent!important;
 }
 #shd-wayans-page .way-hero:before{
   content:""!important;position:absolute!important;z-index:0!important;
-  inset:0 -50vw!important;pointer-events:none!important;
-  background:linear-gradient(90deg,rgba(5,11,19,.12),rgba(5,11,19,.23) 50%,rgba(5,11,19,.12))!important;
+  inset:0 -50vw!important;pointer-events:none!important;background:transparent!important;
 }
 #shd-wayans-page .way-hero>*{position:relative!important;z-index:1!important}
 #shd-wayans-page .way-section{
@@ -698,10 +698,7 @@
 }
 #shd-wayans-page .way-section:before{
   content:""!important;position:absolute!important;z-index:0!important;
-  inset:0 -50vw!important;pointer-events:none!important;
-  background:
-    linear-gradient(90deg,rgba(5,11,19,.14),rgba(5,11,19,.31) 18%,rgba(5,11,19,.31) 82%,rgba(5,11,19,.14)),
-    linear-gradient(180deg,rgba(5,11,19,.12),transparent 30%,transparent 70%,rgba(5,11,19,.18))!important;
+  inset:0 -50vw!important;pointer-events:none!important;background:transparent!important;
 }
 #shd-wayans-page .way-section:after{
   content:""!important;position:absolute!important;z-index:0!important;
@@ -711,46 +708,66 @@
 }
 #shd-wayans-page .way-section>.way-wrap{position:relative!important;z-index:1!important}
 
-/* Floating glass panels sit visibly above the illustrated street scene. */
+/* Glass is now visibly transparent: the background should read through it. */
 #shd-wayans-page .way-panel{
-  background:linear-gradient(142deg,rgba(9,20,34,.78),rgba(7,16,28,.72) 58%,rgba(14,32,51,.8))!important;
-  border-color:rgba(255,216,61,.36)!important;
-  box-shadow:0 36px 86px rgba(0,0,0,.53),0 12px 30px rgba(0,0,0,.3),
-    inset 0 1px 0 rgba(255,255,255,.17),inset 0 0 0 1px rgba(255,255,255,.035)!important;
-  -webkit-backdrop-filter:blur(13px) saturate(1.2)!important;
-  backdrop-filter:blur(13px) saturate(1.2)!important;
+  background:linear-gradient(142deg,rgba(9,20,34,.58),rgba(7,16,28,.48) 58%,rgba(14,32,51,.59))!important;
+  border-color:rgba(255,216,61,.39)!important;
+  box-shadow:0 36px 86px rgba(0,0,0,.49),0 12px 30px rgba(0,0,0,.25),
+    inset 0 1px 0 rgba(255,255,255,.2),inset 0 0 0 1px rgba(255,255,255,.035)!important;
+  -webkit-backdrop-filter:blur(7px) saturate(1.23)!important;
+  backdrop-filter:blur(7px) saturate(1.23)!important;
 }
-#shd-wayans-page #way-about .way-panel{max-width:1075px!important;margin:0 auto 0 8px!important}
-#shd-wayans-page #way-episodes .way-panel{max-width:1090px!important;margin:0 8px 0 auto!important}
-#shd-wayans-page #way-gallery .way-panel{max-width:1055px!important;margin:0 auto 0 0!important}
-#shd-wayans-page #way-support .way-panel{max-width:1080px!important;margin:0 0 0 auto!important}
-#shd-wayans-page #way-faq .way-panel{max-width:1065px!important;margin:0 auto!important}
+#shd-wayans-page .way-hero-copy{
+  background:linear-gradient(125deg,rgba(7,15,25,.73),rgba(9,22,37,.62) 62%,rgba(23,52,84,.58))!important;
+  box-shadow:0 34px 88px rgba(0,0,0,.44),0 10px 24px rgba(0,0,0,.2),
+    inset 0 1px 0 rgba(255,255,255,.16)!important;
+  -webkit-backdrop-filter:blur(7px) saturate(1.2)!important;backdrop-filter:blur(7px) saturate(1.2)!important;
+}
+#shd-wayans-page .way-fact{
+  background:linear-gradient(145deg,rgba(17,34,53,.77),rgba(8,18,30,.7))!important;
+  -webkit-backdrop-filter:blur(6px) saturate(1.2)!important;backdrop-filter:blur(6px) saturate(1.2)!important;
+}
+#shd-wayans-page .way-episode-card{
+  background:linear-gradient(145deg,rgba(25,46,68,.86),rgba(8,19,31,.82))!important;
+  -webkit-backdrop-filter:blur(5px) saturate(1.18)!important;backdrop-filter:blur(5px) saturate(1.18)!important;
+}
+#shd-wayans-page .way-poster-frame{
+  background:linear-gradient(145deg,rgba(31,53,76,.78),rgba(9,18,29,.72))!important;
+}
+#shd-wayans-page .way-sponsor-message{
+  background:linear-gradient(125deg,rgba(23,79,145,.65),rgba(9,18,29,.67) 68%)!important;
+}
+#shd-wayans-page .way-donate-card{
+  background:linear-gradient(145deg,rgba(74,29,34,.63),rgba(14,22,32,.73))!important;
+}
 
-/* Light theme keeps the same NYC artwork, softened behind pale glass. */
+/* Light mode also shows the same backdrop, rather than washing it out. */
 #shd-wayans-page[data-theme="light"]{
   background-color:#dbe3eb!important;
   background-image:
-    linear-gradient(180deg,rgba(238,244,249,.79),rgba(239,243,246,.72) 47%,rgba(232,239,245,.83)),
+    linear-gradient(180deg,rgba(238,244,249,.25),rgba(239,243,246,.18) 47%,rgba(232,239,245,.3)),
     url("https://raw.githubusercontent.com/askosplace/shadinsky-backup/main/assets/wayans/wayans-nyc-90s-backdrop.svg")!important;
   background-position:center,center 43%!important;
   background-size:cover!important;background-repeat:no-repeat!important;
   background-attachment:fixed!important;
 }
-#shd-wayans-page[data-theme="light"] .way-hero:before{
-  background:linear-gradient(90deg,rgba(241,246,250,.1),rgba(241,246,250,.2) 50%,rgba(241,246,250,.1))!important;
-}
-#shd-wayans-page[data-theme="light"] .way-section:before{
-  background:
-    linear-gradient(90deg,rgba(240,245,249,.18),rgba(240,245,249,.38) 18%,rgba(240,245,249,.38) 82%,rgba(240,245,249,.18)),
-    linear-gradient(180deg,rgba(240,245,249,.12),transparent 30%,transparent 70%,rgba(240,245,249,.2))!important;
-}
+#shd-wayans-page[data-theme="light"] .way-hero:before,
+#shd-wayans-page[data-theme="light"] .way-section:before{background:transparent!important}
 #shd-wayans-page[data-theme="light"] .way-panel{
-  background:linear-gradient(142deg,rgba(255,255,255,.88),rgba(247,250,252,.84) 58%,rgba(236,243,248,.88))!important;
-  border-color:rgba(23,79,145,.24)!important;
-  box-shadow:0 32px 76px rgba(31,50,67,.23),0 10px 24px rgba(31,50,67,.12),
+  background:linear-gradient(142deg,rgba(255,255,255,.76),rgba(247,250,252,.68) 58%,rgba(236,243,248,.73))!important;
+  border-color:rgba(23,79,145,.25)!important;
+  box-shadow:0 32px 76px rgba(31,50,67,.2),0 10px 24px rgba(31,50,67,.1),
     inset 0 1px 0 #fff!important;
-  -webkit-backdrop-filter:blur(14px) saturate(1.12)!important;
-  backdrop-filter:blur(14px) saturate(1.12)!important;
+  -webkit-backdrop-filter:blur(8px) saturate(1.14)!important;backdrop-filter:blur(8px) saturate(1.14)!important;
+}
+#shd-wayans-page[data-theme="light"] .way-hero-copy{
+  background:linear-gradient(125deg,rgba(255,255,255,.8),rgba(243,247,250,.72) 64%,rgba(225,237,246,.75))!important;
+}
+#shd-wayans-page[data-theme="light"] .way-fact{
+  background:linear-gradient(145deg,rgba(255,255,255,.8),rgba(232,239,244,.72))!important;
+}
+#shd-wayans-page[data-theme="light"] .way-episode-card{
+  background:linear-gradient(145deg,rgba(255,255,255,.87),rgba(234,240,245,.8))!important;
 }
 @media(max-width:700px){
   #shd-wayans-page,#shd-wayans-page[data-theme="light"]{
@@ -762,15 +779,5 @@
   #shd-wayans-page #way-gallery .way-panel,
   #shd-wayans-page #way-support .way-panel,
   #shd-wayans-page #way-faq .way-panel{max-width:none!important;margin:0!important}
-  #shd-wayans-page .way-section:before{
-    background:
-      linear-gradient(90deg,rgba(5,11,19,.26),rgba(5,11,19,.47) 12%,rgba(5,11,19,.47) 88%,rgba(5,11,19,.26)),
-      linear-gradient(180deg,rgba(5,11,19,.22),transparent 30%,transparent 70%,rgba(5,11,19,.28))!important;
-  }
-  #shd-wayans-page[data-theme="light"] .way-section:before{
-    background:
-      linear-gradient(90deg,rgba(240,245,249,.28),rgba(240,245,249,.53) 12%,rgba(240,245,249,.53) 88%,rgba(240,245,249,.28)),
-      linear-gradient(180deg,rgba(240,245,249,.2),transparent 30%,transparent 70%,rgba(240,245,249,.28))!important;
-  }
 }
 </style>
