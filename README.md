@@ -53,10 +53,10 @@ The Chicago exports do not include their Tilda record IDs. Locate the correspond
 ### Wayans Bros. series page — Tilda draft
 - `tilda-ready/wayans/wayans.html` — complete code for a standalone custom HTML/T123 block for the planned `/bratya-wayans` page.
 - `assets/wayans/светлый.jpg` and `assets/wayans/темный.jpg` — current photographic backdrops for light and dark themes respectively; both depict the Brooklyn Bridge, Manhattan skyline and `ШАДИНСКИЙ` graffiti.
-- `assets/wayans/logo-bv-cropped.svg` — the uploaded «лого БВ» with the outer blue field cropped; used in the upper-right hero card with the Russian studio caption.
+- `assets/wayans/logo-bv-cropped.svg` — the uploaded «лого БВ» with the blue outer field cropped while preserving the complete yellow-red border; displayed above the original brothers-and-father promotional photo in the hero card.
 - `assets/wayans/wayans-brooklyn-urban-shadinsky-v1.svg` and `assets/wayans/wayans-nyc-90s-backdrop-v6.svg` — earlier vector concepts, retained as rollback options.
 - The page loads the matching photographic asset per theme via raw GitHub URLs; the standalone Tilda block stays compact and both modes retain their separate floating-panel treatments.
-- The upper-right hero card uses the cropped Russian «Братья Вайанс» logo instead of the English promotional poster; its bottom caption reads «Озвучено по версии Шадинского». The hero heading highlights «Вайанс» in yellow/gold in both themes. Original show posters and stills remain in content sections.
+- The upper-right hero card stacks the cropped Russian «Братья Вайанс» logo above the original photo of the brothers and their father; the bottom caption reads «Озвучено по версии Шадинского». The hero heading retains its previous colors: white/yellow in dark mode and dark blue in light mode.
 - Background visibility was increased by removing duplicate dark overlays and reducing glass-panel opacity/blur, while preserving readable text and both themes.
 - The layout retains the Shadinsky floating-panel system, staggered section elevation, and mobile overrides.
 - The project is not subscription-based: it credits sponsor Артём Пальчиков; an optional donation CTA links to `https://shadinsky.ru/donate` and is not described as payment for access.
