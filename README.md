@@ -52,9 +52,9 @@ The Chicago exports do not include their Tilda record IDs. Locate the correspond
 
 ### Wayans Bros. series page — Tilda draft
 - `tilda-ready/wayans/wayans.html` — complete code for a standalone custom HTML/T123 block for the planned `/bratya-wayans` page.
-- `assets/wayans/wayans-photo-underlay.svg` — 16:9 photographic collage made only from four user-supplied episode stills; used as the page-wide underlay and viewable as a standalone image in GitHub.
-- The hero and each major content section also use original Wayans show imagery behind the floating glass panels. No Chicago city background, palm trees, generic city image, or unrelated sitcom imagery is used.
-- The layout retains the Shadinsky floating-panel system, translucent glass surfaces, deep shadows, visible photo texture, staggered section elevation, and mobile overrides.
+- `assets/wayans/wayans-nyc-90s-backdrop.svg` — original vector backdrop, designed specifically for the Wayans page: Harlem / New York street in a 1990s sitcom atmosphere, brick buildings, fire escapes, a corner diner, vintage yellow cab, and neon signage. No palm trees, generic Chicago skyline, or unrelated sitcom photos.
+- The backdrop is used behind the floating glass panels across the page, with dark and light theme treatment. The panels remain separate HTML elements above the background.
+- The 13 supplied show images remain in the page for posters, episode cards, and gallery. The previous photo-collage underlay is no longer used.
 - The project is not subscription-based: it credits sponsor Артём Пальчиков; an optional donation CTA links to `https://shadinsky.ru/donate` and is not described as payment for access.
 
 ## Source and rollback
