@@ -1043,6 +1043,41 @@ document.addEventListener('DOMContentLoaded',t_setvisRecs);}})();</script><scrip
   }
 }
 </style>
+<style id="shd-wayans-facts-bounce-v1">
+/* The three intro fact cards keep their existing staggered positions; motion is layered on top. */
+#shd-wayans-page .way-fact{
+  position:relative!important;
+  transition:translate .18s ease,scale .18s ease,box-shadow .18s ease!important;
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  @keyframes shdWayFactBounce{
+    0%{translate:0 0;scale:1}
+    30%{translate:0 -14px;scale:1.025}
+    52%{translate:0 -4px;scale:1.01}
+    72%{translate:0 -9px;scale:1.018}
+    100%{translate:0 0;scale:1}
+  }
+  #shd-wayans-page .way-fact:hover{
+    animation:shdWayFactBounce .58s cubic-bezier(.2,.8,.25,1);
+    z-index:5!important;
+    border-color:rgba(255,216,61,.56)!important;
+  }
+}
+@media(hover:none) and (pointer:coarse) and (prefers-reduced-motion:no-preference){
+  #shd-wayans-page .way-fact{
+    touch-action:manipulation;
+    -webkit-tap-highlight-color:transparent;
+  }
+  #shd-wayans-page .way-fact:active{
+    translate:0 -9px;
+    scale:1.015;
+    z-index:5!important;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  #shd-wayans-page .way-fact{transition:none!important;animation:none!important}
+}
+</style>
 <style id="shd-wayans-title-spacing-v1">
 /* Separate the second title line slightly so the letters no longer touch. */
 #shd-wayans-page .way-title span{
