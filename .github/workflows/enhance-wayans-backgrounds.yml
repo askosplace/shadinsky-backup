@@ -27,12 +27,14 @@ jobs:
           python -m pip install numpy==1.26.4 opencv-python-headless==4.9.0.80
           python -m pip install torch==2.1.2 torchvision==0.16.2 --index-url https://download.pytorch.org/whl/cpu
           python -m pip install realesrgan==0.3.0
+          python -m pip uninstall -y opencv-python opencv-python-headless
+          python -m pip install --no-deps numpy==1.26.4 opencv-python-headless==4.9.0.80
 
       - name: Download upscaling model
         run: |
           mkdir -p weights
           curl -L --fail --retry 3 \
-            https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.5.0/RealESRGAN_x4plus.pth \
+            https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth \
             -o weights/RealESRGAN_x4plus.pth
 
       - name: Upscale light and dark backgrounds
@@ -82,4 +84,4 @@ jobs:
           git commit -m "Enhance Wayans theme backgrounds"
           git push
 
-# Trigger processing run
+# Correct model release asset and keep NumPy/OpenCV compatible
