@@ -50,16 +50,13 @@ Use the full-page export as the current reference. Use the five excerpts only wh
 The Chicago exports do not include their Tilda record IDs. Locate the corresponding custom HTML/T123 block by matching its existing contents in Tilda; do not infer a record ID.
 
 
-### Wayans Bros. series page — Tilda draft
-- `tilda-ready/wayans/wayans.html` — complete code for a standalone custom HTML/T123 block for the planned `/bratya-wayans` page.
-- `assets/wayans/светлый.jpg` and `assets/wayans/темный.jpg` — current photographic backdrops for light and dark themes respectively; both depict the Brooklyn Bridge, Manhattan skyline and `ШАДИНСКИЙ` graffiti.
-- `assets/wayans/logo-bv-cropped.svg` — the uploaded «лого БВ» with the complete yellow-red border retained; overlaid inside the original hero photo to cover the English show title.
-- `assets/wayans/BV.jpg` — source portrait poster; `assets/wayans/Лого БВ чистый.jpg` — source clean Russian logo; `assets/wayans/BV-poster-rus-v2.svg` — the assembled poster with the English title plate replaced by the Russian logo inside the original frame.
-- `assets/wayans/wayans-brooklyn-urban-shadinsky-v1.svg` and `assets/wayans/wayans-nyc-90s-backdrop-v6.svg` — earlier vector concepts, retained as rollback options.
-- The page loads the matching photographic asset per theme via raw GitHub URLs; the standalone Tilda block stays compact and both modes retain their separate floating-panel treatments.
-- The upper-right hero card displays one finished 2:3 poster image. The original brothers-and-father photo is preserved; only the top title plate is replaced by the clean Russian «Братья Вайанс» logo, aligned to the sign frame. The caption below reads «Озвучено по версии Шадинского». The main heading retains its original white/yellow dark-theme and dark-blue light-theme colors.
-- Background visibility was increased by removing duplicate dark overlays and reducing glass-panel opacity/blur, while preserving readable text and both themes.
-- The layout retains the Shadinsky floating-panel system, staggered section elevation, and mobile overrides.
+### Wayans Bros. series page — current implementation
+- `tilda-ready/wayans/wayans-t123-block.html` — compact code for the single T123 block on `/bratya-wayans`.
+- `tilda-ready/wayans/wayans.html` — full page source export; `tilda-ready/wayans/mobile-head-code.html` — separate mobile head code.
+- `assets/wayans/БВ на русском.jpg` — the standalone Russian poster used in the upper-right hero area; no logo overlay is applied.
+- `assets/wayans/темный.jpg` and `assets/wayans/светлый.jpg` — photographic backdrops for dark and light themes.
+- Other JPG files and episode stills in `assets/wayans/` are retained as source/reference material; they are not referenced by the current page code.
+- The page loads its three visual assets from raw GitHub URLs. The page retains the Shadinsky floating-panel system, staggered section elevation, theme contrast, and mobile overrides.
 - The project is not subscription-based: it credits sponsor Артём Пальчиков; an optional donation CTA links to `https://shadinsky.ru/donate` and is not described as payment for access.
 
 ## Source and rollback
