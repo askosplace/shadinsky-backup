@@ -492,7 +492,55 @@ document.addEventListener('DOMContentLoaded',t_setvisRecs);}})();</script><scrip
 @media(prefers-reduced-motion:reduce){
   #shd-wayans-page .way-episode-card,#shd-wayans-page .way-poster-frame{transition:none!important}
 }
-</style> <div id="shd-wayans-page" data-theme="dark"> <header class="way-header" id="way-top"> <div class="way-wrap way-nav"> <a class="way-brand" href="https://shadinsky.ru/glavnaya" aria-label="На главную сайта «Озвучено по версии Шадинского»"> <img src="https://optim.tildacdn.com/tila6264-6539-4163-b166-306530626535/-/resize/640x/-/format/webp/brand-logo.webp" alt="Логотип «Озвучено по версии Шадинского»" width="53" height="53" decoding="async"> <span class="way-brand-copy">Озвучено по версии Шадинского<small>Авторский проект · с 2008 года</small></span> </a> <nav class="way-nav-links" aria-label="Навигация по странице"> <a href="https://shadinsky.ru/glavnaya">Главная</a> <a href="#way-about">О сериале</a> <a href="#way-episodes">Серии</a> <a href="#way-support">Поддержка</a> <a href="#way-faq">ЧаВо</a> <a href="https://shadinsky.ru/shadinsky">О студии</a> <button class="way-theme" id="way-theme-toggle" type="button" aria-label="Включить светлую тему" aria-pressed="false"><span id="way-theme-icon" aria-hidden="true">☀</span><span id="way-theme-label">Светлая тема</span></button> </nav> <a class="way-nav-cta" href="https://shadinsky.ru/donate">Поддержать проект ↗</a> </div> </header> <main> <div class="way-wrap">  <section class="way-hero" aria-labelledby="way-title"> <div class="way-hero-copy"> <div class="way-kicker">The Wayans Bros. · 1995–1999</div> <h1 class="way-title" id="way-title">Братья <span>Вайанс</span></h1> <p class="way-lead">Комедийный ситком о братьях Макаре и Жоре, их отце, семье, работе и ежедневных приключениях</p> <div class="way-meta"><span class="way-pill">The Wayans Bros.</span><span class="way-pill">Комедия</span><span class="way-pill">Русская озвучка</span><span class="way-pill">Шадинский</span></div> <div class="way-actions"> <a class="way-btn way-btn-primary" href="#way-episodes">Перейти к сериям ↓</a> <a class="way-btn way-btn-secondary" href="#way-about">О сериале</a> </div> </div> <aside class="way-hero-art" aria-label="Оригинальный постер сериала «Братья Вайанс» с русским названием"> <img class="way-hero-photo" src="https://raw.githubusercontent.com/askosplace/shadinsky-backup/main/assets/wayans/%D0%91%D0%92%20%D0%BD%D0%B0%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%BC.jpg" alt="Постер «Братья Вайанс»: братья и их отец с русским названием вместо английского" width="2000" height="3000" fetchpriority="high"> <div class="way-art-label">Озвучено по версии Шадинского</div> </aside> </section> <div class="way-facts" aria-label="О сериале"> <div class="way-fact"><strong>1995–1999</strong><span>Пять сезонов и 101 серия</span></div> <div class="way-fact"><strong>Жора, Макар и Папа</strong><span>В каждой серии — новая уморительная история</span></div> <div class="way-fact"><strong>Русская версия сериала</strong><span>Перевод, адаптация и авторская озвучка</span></div> </div> </div> <section class="way-section" id="way-about"> <div class="way-wrap"> <div class="way-panel way-panel-offset"> <div class="way-section-head"> <div><div class="way-kicker">Знакомство с сериалом</div><h2>Братья, семья и каждый день</h2></div> <p>Оригинальный ситком 1990-х — с характером, семейными историями и узнаваемой атмосферой своего времени</p> </div> <div class="way-about-grid"> <div class="way-copy"> <p>«Братья Вайанс» — комедийная история о двух братьях, Макаре и Жоре.</p>
+
+<style id="shd-wayans-easter-egg-v1">
+#shd-wayans-page .way-easter-overlay{
+  position:fixed!important;inset:0!important;z-index:2147483000!important;
+  display:none!important;align-items:center!important;justify-content:center!important;
+  box-sizing:border-box!important;padding:clamp(14px,3vw,34px)!important;
+  background:rgba(2,7,14,.94)!important;
+  -webkit-backdrop-filter:blur(12px)!important;backdrop-filter:blur(12px)!important;
+}
+#shd-wayans-page .way-easter-overlay.is-open{display:flex!important}
+#shd-wayans-page .way-easter-overlay[hidden]{display:none!important}
+#shd-wayans-page .way-easter-dialog{
+  position:relative!important;display:flex!important;flex-direction:column!important;align-items:center!important;
+  width:min(100%,1120px)!important;max-height:94vh!important;max-height:94dvh!important;
+  padding:12px!important;border:1px solid rgba(255,216,61,.56)!important;border-radius:20px!important;
+  background:linear-gradient(145deg,rgba(18,30,45,.98),rgba(6,13,23,.98))!important;
+  box-shadow:0 28px 90px rgba(0,0,0,.62),inset 0 1px 0 rgba(255,255,255,.1)!important;
+}
+#shd-wayans-page .way-easter-photo{
+  display:block!important;width:auto!important;height:auto!important;max-width:100%!important;
+  max-height:calc(94vh - 92px)!important;max-height:calc(94dvh - 92px)!important;
+  object-fit:contain!important;border-radius:12px!important;
+}
+#shd-wayans-page .way-easter-close{
+  position:absolute!important;z-index:2!important;top:18px!important;right:18px!important;
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  width:42px!important;height:42px!important;padding:0!important;
+  border:1px solid rgba(255,216,61,.72)!important;border-radius:50%!important;
+  background:rgba(5,12,21,.9)!important;color:#ffd83d!important;
+  font:700 25px/1 Arial,Helvetica,sans-serif!important;cursor:pointer!important;
+  box-shadow:0 5px 18px rgba(0,0,0,.38)!important;
+}
+#shd-wayans-page .way-easter-caption{
+  margin:11px 48px 2px!important;color:#f1e7cd!important;
+  font:800 11px/1.45 Roboto,Arial,sans-serif!important;letter-spacing:.11em!important;
+  text-align:center!important;text-transform:uppercase!important;
+}
+#shd-wayans-page .way-easter-close:focus-visible{
+  outline:3px solid #fff!important;outline-offset:3px!important;
+}
+@media(max-width:700px){
+  #shd-wayans-page .way-easter-overlay{padding:9px!important}
+  #shd-wayans-page .way-easter-dialog{width:100%!important;padding:8px!important;border-radius:15px!important}
+  #shd-wayans-page .way-easter-photo{max-height:calc(88vh - 72px)!important;max-height:calc(88dvh - 72px)!important}
+  #shd-wayans-page .way-easter-close{top:12px!important;right:12px!important;width:38px!important;height:38px!important}
+  #shd-wayans-page .way-easter-caption{font-size:9px!important;margin-top:8px!important}
+}
+</style>
+ </style> <div id="shd-wayans-page" data-theme="dark"> <header class="way-header" id="way-top"> <div class="way-wrap way-nav"> <a class="way-brand" href="https://shadinsky.ru/glavnaya" aria-label="На главную сайта «Озвучено по версии Шадинского»"> <img src="https://optim.tildacdn.com/tila6264-6539-4163-b166-306530626535/-/resize/640x/-/format/webp/brand-logo.webp" alt="Логотип «Озвучено по версии Шадинского»" width="53" height="53" decoding="async"> <span class="way-brand-copy">Озвучено по версии Шадинского<small>Авторский проект · с 2008 года</small></span> </a> <nav class="way-nav-links" aria-label="Навигация по странице"> <a href="https://shadinsky.ru/glavnaya">Главная</a> <a href="#way-about">О сериале</a> <a href="#way-episodes">Серии</a> <a href="#way-support">Поддержка</a> <a href="#way-faq">ЧаВо</a> <a href="https://shadinsky.ru/shadinsky">О студии</a> <button class="way-theme" id="way-theme-toggle" type="button" aria-label="Включить светлую тему" aria-pressed="false"><span id="way-theme-icon" aria-hidden="true">☀</span><span id="way-theme-label">Светлая тема</span></button> </nav> <a class="way-nav-cta" href="https://shadinsky.ru/donate">Поддержать проект ↗</a> </div> </header> <main> <div class="way-wrap">  <section class="way-hero" aria-labelledby="way-title"> <div class="way-hero-copy"> <div class="way-kicker">The Wayans Bros. · 1995–1999</div> <h1 class="way-title" id="way-title">Братья <span>Вайанс</span></h1> <p class="way-lead">Комедийный ситком о братьях Макаре и Жоре, их отце, семье, работе и ежедневных приключениях</p> <div class="way-meta"><span class="way-pill">The Wayans Bros.</span><span class="way-pill">Комедия</span><span class="way-pill">Русская озвучка</span><span class="way-pill">Шадинский</span></div> <div class="way-actions"> <a class="way-btn way-btn-primary" href="#way-episodes">Перейти к сериям ↓</a> <a class="way-btn way-btn-secondary" href="#way-about">О сериале</a> </div> </div> <aside class="way-hero-art" aria-label="Оригинальный постер сериала «Братья Вайанс» с русским названием"> <img class="way-hero-photo" src="https://raw.githubusercontent.com/askosplace/shadinsky-backup/main/assets/wayans/%D0%91%D0%92%20%D0%BD%D0%B0%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%BC.jpg" alt="Постер «Братья Вайанс»: братья и их отец с русским названием вместо английского" width="2000" height="3000" fetchpriority="high"> <div class="way-art-label">Озвучено по версии Шадинского</div> </aside> </section> <div class="way-facts" aria-label="О сериале"> <div class="way-fact"><strong>1995–1999</strong><span>Пять сезонов и 101 серия</span></div> <div class="way-fact"><strong>Жора, Макар и Папа</strong><span>В каждой серии — новая уморительная история</span></div> <div class="way-fact"><strong>Русская версия сериала</strong><span>Перевод, адаптация и авторская озвучка</span></div> </div> </div> <section class="way-section" id="way-about"> <div class="way-wrap"> <div class="way-panel way-panel-offset"> <div class="way-section-head"> <div><div class="way-kicker">Знакомство с сериалом</div><h2>Братья, семья и каждый день</h2></div> <p>Оригинальный ситком 1990-х — с характером, семейными историями и узнаваемой атмосферой своего времени</p> </div> <div class="way-about-grid"> <div class="way-copy"> <p>«Братья Вайанс» — комедийная история о двух братьях, Макаре и Жоре.</p>
 
 <p>Жора и Макар умеют превратить самый обычный день в настоящее приключение. Работа, друзья, отношения и семейные дела постоянно подбрасывают им новые поводы для споров, шуток и нелепых ситуаций. А когда в дело вмешивается Папа, спокойной жизни точно не жди. Здесь юмор рождается из характеров героев, их привычек и отношений друг с другом — поэтому за ними интересно наблюдать серию за серией.</p>
 
@@ -540,7 +588,15 @@ document.addEventListener('DOMContentLoaded',t_setvisRecs);}})();</script><scrip
   </div>
 </article>
 </div> <div class="way-episode-footnote">Полные выпуски третьего сезона в русской озвучке выходят в сообществе Шадинского во <a class="way-footnote-link" href="https://vk.ru/shadinsky" target="_blank" rel="noopener">ВКонтакте</a></div> </div> </div> </section>  <section class="way-section" id="way-support"> <div class="way-wrap"> <div class="way-panel"> <div class="way-section-head"> <div><div class="way-kicker">Спасибо за поддержку</div><h2>Поддержка проекта и благодарность спонсору</h2></div> <p>У «Братьев Вайанс» нет платной подписки. Поддержка проекта остаётся добровольной. Спасибо всем донатерам!</p> </div> <div class="way-sponsor-grid"> <div class="way-sponsor-message"> <div class="way-kicker">Спонсор проекта</div> <strong>Артём Пальчиков</strong> <p>Проект выходит при поддержке Артёма Пальчикова.
-Спасибо за участие в проекте!</p> </div> <div class="way-donate-card"> <h3>Хотите поддержать озвучку?</h3> <p>Можно помочь проекту добровольным донатом. Это не подписка, не плата за просмотр и не обязательное условие доступа к сериалу</p> <a class="way-btn way-btn-primary" href="https://shadinsky.ru/donate">Поддержать проект ↗</a> <small class="way-donate-note">Решение о поддержке остаётся полностью добровольным</small> </div> </div> <div class="way-contact-grid"> <a class="way-contact-card" href="https://t.me/shadinsky_podpiska" target="_blank" rel="noopener"><span><strong>Поддержка в Telegram</strong><span>Вопросы о сериях и работе проекта</span></span><b aria-hidden="true">↗</b></a> <a class="way-contact-card" href="https://vk.ru/shadinsky" target="_blank" rel="noopener"><span><strong>Сообщество ВКонтакте</strong><span>Новости и материалы проекта</span></span><b aria-hidden="true">↗</b></a> </div> </div> </div> </section> <section class="way-section" id="way-faq"> <div class="way-wrap"> <div class="way-panel"> <div class="way-section-head"> <div><div class="way-kicker">Помощь зрителям</div><h2>Частые вопросы</h2></div> <p>О сериале, просмотре, добровольной поддержке и связи с проектом</p> </div> <div class="way-faq"> <details><summary>Нужна ли подписка на «Братьев Вайанс»?</summary><div class="way-faq-answer"><p>Нет. Для этого проекта не предусмотрена платная подписка. Добровольная поддержка не является обязательным условием просмотра</p></div></details> <details><summary>Где уточнить, какие серии доступны?</summary><div class="way-faq-answer"><p>Напишите в поддержку проекта в ВК. Укажите сезон и номер серии — вам помогут уточнить наличие выпуска и актуальную ссылку на просмотр. Все серии выходят в сообществе Шадинского в ВК</p><p><a href="https://vk.me/shadinsky" target="_blank" rel="noopener">Написать в ВК →</a></p></div></details> <details><summary>Кто поддерживает выход проекта?</summary><div class="way-faq-answer"><p>Проект выходит при поддержке Артёма Пальчикова. Спасибо за участие в проекте!</p></div></details> <details><summary>Хочу услышать своё имя в сериале</summary><div class="way-faq-answer"><p>На странице поддержки собраны способы добровольного доната. При донате за конкретную серию в ней прозвучат слова благодарности и ваше имя</p><p><a href="https://shadinsky.ru/donate" target="_blank" rel="noopener">Перейти на страницу поддержки →</a></p></div></details> <details><summary>Нужно ли смотреть сериал с первой серии?</summary><div class="way-faq-answer"><p>Знакомство с героями лучше начать с первых серий, чтобы увидеть, как складываются их характеры и отношения. Но юмор и ситуации в каждом эпизоде позволяют получать удовольствие от просмотра и отдельно взятых историй</p><p><a href="https://vk.ru/shadinsky" target="_blank" rel="noopener">Смотреть серии в ВК →</a></p></div></details> </div> </div> </div> </section> </main> <footer class="way-footer"> <div class="way-wrap"> <div class="way-footer-top"> <a class="way-footer-brand" href="https://shadinsky.ru/glavnaya"><img src="https://optim.tildacdn.com/tila6264-6539-4163-b166-306530626535/-/resize/640x/-/format/webp/brand-logo.webp" alt="" width="38" height="38">Озвучено по версии Шадинского</a> <nav class="way-footer-links" aria-label="Другие страницы проекта"> <a href="https://shadinsky.ru/glavnaya">Главная</a> <a href="https://shadinsky.ru/shadinsky">О студии</a> <a href="https://shadinsky.ru/chicago_fire">Пожарные Чикаго</a> <a href="https://shadinsky.ru/chicago_pd">Полиция Чикаго</a> <a href="https://shadinsky.ru/donate">Добровольная поддержка</a> </nav> </div> <div class="way-footer-bottom"><span>© 2008–2026 «Озвучено по версии Шадинского»</span><div class="way-social"><a href="https://t.me/shadinsky_podpiska" target="_blank" rel="noopener">Telegram</a><a href="https://vk.ru/shadinsky" target="_blank" rel="noopener">VK</a><a href="mailto:sha_d@mail.ru">Почта</a></div></div> </div> </footer> <button class="way-backtop" id="way-backtop" type="button" aria-label="Наверх" title="Наверх"><span aria-hidden="true">↑</span></button> </div> <script>
+Спасибо за участие в проекте!</p> </div> <div class="way-donate-card"> <h3>Хотите поддержать озвучку?</h3> <p>Можно помочь проекту добровольным донатом. Это не подписка, не плата за просмотр и не обязательное условие доступа к сериалу</p> <a class="way-btn way-btn-primary" href="https://shadinsky.ru/donate">Поддержать проект ↗</a> <small class="way-donate-note">Решение о поддержке остаётся полностью добровольным</small> </div> </div> <div class="way-contact-grid"> <a class="way-contact-card" href="https://t.me/shadinsky_podpiska" target="_blank" rel="noopener"><span><strong>Поддержка в Telegram</strong><span>Вопросы о сериях и работе проекта</span></span><b aria-hidden="true">↗</b></a> <a class="way-contact-card" href="https://vk.ru/shadinsky" target="_blank" rel="noopener"><span><strong>Сообщество ВКонтакте</strong><span>Новости и материалы проекта</span></span><b aria-hidden="true">↗</b></a> </div> </div> </div> </section> <section class="way-section" id="way-faq"> <div class="way-wrap"> <div class="way-panel"> <div class="way-section-head"> <div><div class="way-kicker">Помощь зрителям</div><h2>Частые вопросы</h2></div> <p>О сериале, просмотре, добровольной поддержке и связи с проектом</p> </div> <div class="way-faq"> <details><summary>Нужна ли подписка на «Братьев Вайанс»?</summary><div class="way-faq-answer"><p>Нет. Для этого проекта не предусмотрена платная подписка. Добровольная поддержка не является обязательным условием просмотра</p></div></details> <details><summary>Где уточнить, какие серии доступны?</summary><div class="way-faq-answer"><p>Напишите в поддержку проекта в ВК. Укажите сезон и номер серии — вам помогут уточнить наличие выпуска и актуальную ссылку на просмотр. Все серии выходят в сообществе Шадинского в ВК</p><p><a href="https://vk.me/shadinsky" target="_blank" rel="noopener">Написать в ВК →</a></p></div></details> <details><summary>Кто поддерживает выход проекта?</summary><div class="way-faq-answer"><p>Проект выходит при поддержке Артёма Пальчикова. Спасибо за участие в проекте!</p></div></details> <details><summary>Хочу услышать своё имя в сериале</summary><div class="way-faq-answer"><p>На странице поддержки собраны способы добровольного доната. При донате за конкретную серию в ней прозвучат слова благодарности и ваше имя</p><p><a href="https://shadinsky.ru/donate" target="_blank" rel="noopener">Перейти на страницу поддержки →</a></p></div></details> <details><summary>Нужно ли смотреть сериал с первой серии?</summary><div class="way-faq-answer"><p>Знакомство с героями лучше начать с первых серий, чтобы увидеть, как складываются их характеры и отношения. Но юмор и ситуации в каждом эпизоде позволяют получать удовольствие от просмотра и отдельно взятых историй</p><p><a href="https://vk.ru/shadinsky" target="_blank" rel="noopener">Смотреть серии в ВК →</a></p></div></details> </div> </div> </div> </section> </main> <footer class="way-footer"> <div class="way-wrap"> <div class="way-footer-top"> <a class="way-footer-brand" href="https://shadinsky.ru/glavnaya"><img src="https://optim.tildacdn.com/tila6264-6539-4163-b166-306530626535/-/resize/640x/-/format/webp/brand-logo.webp" alt="" width="38" height="38">Озвучено по версии Шадинского</a> <nav class="way-footer-links" aria-label="Другие страницы проекта"> <a href="https://shadinsky.ru/glavnaya">Главная</a> <a href="https://shadinsky.ru/shadinsky">О студии</a> <a href="https://shadinsky.ru/chicago_fire">Пожарные Чикаго</a> <a href="https://shadinsky.ru/chicago_pd">Полиция Чикаго</a> <a href="https://shadinsky.ru/donate">Добровольная поддержка</a> </nav> </div> <div class="way-footer-bottom"><span>© 2008–2026 «Озвучено по версии Шадинского»</span><div class="way-social"><a href="https://t.me/shadinsky_podpiska" target="_blank" rel="noopener">Telegram</a><a href="https://vk.ru/shadinsky" target="_blank" rel="noopener">VK</a><a href="mailto:sha_d@mail.ru">Почта</a></div></div> </div> </footer> <button class="way-backtop" id="way-backtop" type="button" aria-label="Наверх" title="Наверх"><span aria-hidden="true">↑</span></button> </div> 
+<div class="way-easter-overlay" id="way-easter-overlay" hidden aria-hidden="true">
+  <div class="way-easter-dialog" role="dialog" aria-modal="true" aria-label="Секретная фотография">
+    <button class="way-easter-close" id="way-easter-close" type="button" aria-label="Закрыть фотографию">×</button>
+    <img class="way-easter-photo" src="https://raw.githubusercontent.com/askosplace/shadinsky-backup/main/assets/wayans/%D0%9F%D0%B0%D0%BB%D1%8C%D1%87%D0%B8%D0%BA%D0%B8%20crew.png" alt="Пальчики crew" decoding="async">
+    <div class="way-easter-caption">Ты нашёл то, чего здесь вроде бы нет</div>
+  </div>
+</div>
+<script>
 (function(){
   var root=document.getElementById('shd-wayans-page');
   if(!root||root.dataset.wayReady==='1')return;
@@ -579,6 +635,90 @@ document.addEventListener('DOMContentLoaded',t_setvisRecs);}})();</script><scrip
   });
   window.addEventListener('scroll',updateBacktop,{passive:true});
   updateBacktop();
+
+  /* Hidden Easter egg: three quick clicks on the Shadinsky graffiti in the page backdrop. */
+  var easterOverlay=root.querySelector('#way-easter-overlay');
+  var easterClose=root.querySelector('#way-easter-close');
+  var easterPhoto=root.querySelector('.way-easter-photo');
+  var easterClickCount=0;
+  var easterLastClick=0;
+  var easterPreviousOverflow='';
+  var easterPreviousFocus=null;
+  function openEasterEgg(){
+    if(!easterOverlay)return;
+    easterPreviousFocus=document.activeElement;
+    easterPreviousOverflow=document.body.style.overflow;
+    document.body.style.overflow='hidden';
+    easterOverlay.hidden=false;
+    easterOverlay.setAttribute('aria-hidden','false');
+    easterOverlay.classList.add('is-open');
+    if(easterPhoto)easterPhoto.setAttribute('fetchpriority','high');
+    if(easterClose)easterClose.focus();
+  }
+  function closeEasterEgg(){
+    if(!easterOverlay)return;
+    easterOverlay.classList.remove('is-open');
+    easterOverlay.hidden=true;
+    easterOverlay.setAttribute('aria-hidden','true');
+    document.body.style.overflow=easterPreviousOverflow;
+    if(easterPreviousFocus&&typeof easterPreviousFocus.focus==='function')easterPreviousFocus.focus();
+  }
+  function getGraffitiHitbox(){
+    var imageWidth=2048,imageHeight=1152;
+    var css=window.getComputedStyle(root);
+    var isFixed=css.backgroundAttachment.indexOf('fixed')!==-1;
+    var boxWidth,boxHeight,boxLeft,boxTop;
+    if(isFixed){
+      boxWidth=window.innerWidth;
+      boxHeight=window.innerHeight;
+      var fixedScale=Math.max(boxWidth/imageWidth,boxHeight/imageHeight);
+      boxLeft=(boxWidth-imageWidth*fixedScale)*.5;
+      boxTop=(boxHeight-imageHeight*fixedScale)*.43;
+    }else{
+      var rootRect=root.getBoundingClientRect();
+      boxWidth=root.clientWidth;
+      boxHeight=root.scrollHeight;
+      var scrollScale=Math.max(boxWidth/imageWidth,boxHeight/imageHeight);
+      boxLeft=rootRect.left+(boxWidth-imageWidth*scrollScale)*.5;
+      boxTop=rootRect.top+(boxHeight-imageHeight*scrollScale)*.43;
+    }
+    var scale=isFixed?Math.max(window.innerWidth/imageWidth,window.innerHeight/imageHeight):Math.max(root.clientWidth/imageWidth,root.scrollHeight/imageHeight);
+    return {
+      left:boxLeft+imageWidth*scale*.035,
+      right:boxLeft+imageWidth*scale*.39,
+      top:boxTop+imageHeight*scale*.56,
+      bottom:boxTop+imageHeight*scale*.83
+    };
+  }
+  function handleEasterEggClick(event){
+    if(!easterOverlay||easterOverlay.classList.contains('is-open'))return;
+    if(event.button!==0)return;
+    var target=event.target;
+    if(target&&target.closest&&target.closest('#way-easter-overlay,a,button,input,select,textarea,iframe,video,[contenteditable="true"]')){
+      easterClickCount=0;return;
+    }
+    var hit=getGraffitiHitbox();
+    var inGraffiti=event.clientX>=hit.left&&event.clientX<=hit.right&&event.clientY>=hit.top&&event.clientY<=hit.bottom;
+    var mobileFallback=window.matchMedia&&window.matchMedia('(max-width:700px)').matches&&target&&target.closest&&target.closest('.way-art-label');
+    if(!inGraffiti&&!mobileFallback){easterClickCount=0;return;}
+    var now=Date.now();
+    if(now-easterLastClick>1100)easterClickCount=0;
+    easterClickCount++;
+    easterLastClick=now;
+    if(easterClickCount>=3){
+      easterClickCount=0;
+      openEasterEgg();
+    }
+  }
+  root.addEventListener('click',handleEasterEggClick);
+  if(easterClose)easterClose.addEventListener('click',closeEasterEgg);
+  if(easterOverlay)easterOverlay.addEventListener('click',function(event){
+    if(event.target===easterOverlay)closeEasterEgg();
+  });
+  document.addEventListener('keydown',function(event){
+    if(event.key==='Escape'&&easterOverlay&&easterOverlay.classList.contains('is-open'))closeEasterEgg();
+  });
+
   /* Keep vertical document scrolling, but cancel one-finger horizontal page drags. */
   var wayTouchStart=null;
   window.addEventListener('touchstart',function(event){
