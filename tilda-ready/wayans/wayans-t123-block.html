@@ -644,8 +644,7 @@
     if(target.closest('#way-easter-overlay,a,button,input,select,textarea,iframe,video,[contenteditable="true"]')){
       easterClickCount=0;return;
     }
-    /* Count clicks on the page surface, including translucent panels over the backdrop.
-       Do not calculate guessed image coordinates: mobile uses a scrolling background. */
+    /* Only clicks on the sponsor's name count; unrelated page clicks reset the sequence. */
     var now=Date.now();
     if(now-easterLastClick>1300)easterClickCount=0;
     easterClickCount++;
