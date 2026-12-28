@@ -560,6 +560,9 @@
 (function(){
   var root=document.getElementById('shd-wayans-page');
   if(!root||root.dataset.wayReady==='1')return;
+  /* The modal markup is emitted immediately before this script by Tilda; move it inside the page root so scoped CSS and root.querySelector can find it. */
+  var detachedEasterOverlay=document.getElementById('way-easter-overlay');
+  if(detachedEasterOverlay&&!root.contains(detachedEasterOverlay))root.appendChild(detachedEasterOverlay);
   root.dataset.wayReady='1';
   var toggle=root.querySelector('#way-theme-toggle');
   var icon=root.querySelector('#way-theme-icon');
@@ -633,28 +636,19 @@
   function getGraffitiHitbox(){
     var imageWidth=2048,imageHeight=1152;
     var css=window.getComputedStyle(root);
-    var isFixed=css.backgroundAttachment.indexOf('fixed')!==-1;
-    var boxWidth,boxHeight,boxLeft,boxTop;
-    if(isFixed){
-      boxWidth=window.innerWidth;
-      boxHeight=window.innerHeight;
-      var fixedScale=Math.max(boxWidth/imageWidth,boxHeight/imageHeight);
-      boxLeft=(boxWidth-imageWidth*fixedScale)*.5;
-      boxTop=(boxHeight-imageHeight*fixedScale)*.43;
-    }else{
-      var rootRect=root.getBoundingClientRect();
-      boxWidth=root.clientWidth;
-      boxHeight=root.scrollHeight;
-      var scrollScale=Math.max(boxWidth/imageWidth,boxHeight/imageHeight);
-      boxLeft=rootRect.left+(boxWidth-imageWidth*scrollScale)*.5;
-      boxTop=rootRect.top+(boxHeight-imageHeight*scrollScale)*.43;
-    }
-    var scale=isFixed?Math.max(window.innerWidth/imageWidth,window.innerHeight/imageHeight):Math.max(root.clientWidth/imageWidth,root.scrollHeight/imageHeight);
+    if(css.backgroundAttachment.indexOf('fixed')===-1)return null;
+    var viewportWidth=window.innerWidth;
+    var viewportHeight=window.innerHeight;
+    var scale=Math.max(viewportWidth/imageWidth,viewportHeight/imageHeight);
+    var renderedWidth=imageWidth*scale;
+    var renderedHeight=imageHeight*scale;
+    var imageLeft=(viewportWidth-renderedWidth)*.5;
+    var imageTop=(viewportHeight-renderedHeight)*.43;
     return {
-      left:boxLeft+imageWidth*scale*.035,
-      right:boxLeft+imageWidth*scale*.39,
-      top:boxTop+imageHeight*scale*.56,
-      bottom:boxTop+imageHeight*scale*.83
+      left:imageLeft+renderedWidth*.025,
+      right:imageLeft+renderedWidth*.48,
+      top:imageTop+renderedHeight*.48,
+      bottom:imageTop+renderedHeight*.94
     };
   }
   function handleEasterEggClick(event){
@@ -665,9 +659,10 @@
       easterClickCount=0;return;
     }
     var hit=getGraffitiHitbox();
-    var inGraffiti=event.clientX>=hit.left&&event.clientX<=hit.right&&event.clientY>=hit.top&&event.clientY<=hit.bottom;
-    var mobileFallback=window.matchMedia&&window.matchMedia('(max-width:700px)').matches&&target&&target.closest&&target.closest('.way-art-label');
-    if(!inGraffiti&&!mobileFallback){easterClickCount=0;return;}
+    var inGraffiti=!!hit&&event.clientX>=hit.left&&event.clientX<=hit.right&&event.clientY>=hit.top&&event.clientY<=hit.bottom;
+    /* Reliable alternative on every screen size: the caption over the hero poster. */
+    var posterCaption=target&&target.closest&&target.closest('.way-art-label');
+    if(!inGraffiti&&!posterCaption){easterClickCount=0;return;}
     var now=Date.now();
     if(now-easterLastClick>1100)easterClickCount=0;
     easterClickCount++;
