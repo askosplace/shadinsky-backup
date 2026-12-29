@@ -1101,7 +1101,7 @@
     for(var i=0;i<count;i++)flakes.push(makeFlake(true));
   }
   function drawFlake(flake,lightTheme,time){
-    var alpha=flake.alpha*(lightTheme?.58:1);
+    var alpha=flake.alpha*(lightTheme ? 0.58 : 1);
     ctx.globalAlpha=alpha;
     ctx.strokeStyle=lightTheme?'rgba(75,105,132,.78)':'rgba(255,255,255,.96)';
     ctx.fillStyle=lightTheme?'rgba(75,105,132,.72)':'rgba(255,255,255,.92)';
