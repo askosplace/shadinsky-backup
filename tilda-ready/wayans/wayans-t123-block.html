@@ -1170,3 +1170,30 @@
   start();
 })();
 </script>
+<style id="shd-wayans-hero-equal-height-v1">
+/* Align the two hero panels on one baseline and stretch them to the same grid-row height. */
+@media(min-width:701px){
+  #shd-wayans-page .way-hero{
+    align-items:stretch!important;
+  }
+  #shd-wayans-page .way-hero-copy,
+  #shd-wayans-page .way-hero-art{
+    align-self:stretch!important;
+    transform:none!important;
+    box-sizing:border-box!important;
+  }
+  #shd-wayans-page .way-hero-copy{
+    display:flex!important;
+    flex-direction:column!important;
+  }
+  #shd-wayans-page .way-hero-copy .way-actions{
+    margin-top:auto!important;
+    padding-top:27px!important;
+  }
+  #shd-wayans-page .way-hero-art{
+    min-height:0!important;
+    height:auto!important;
+  }
+}
+</style>
+
